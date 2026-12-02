@@ -1,338 +1,341 @@
 {
-  "generated_at": "2026-11-28T14:41:23.315577+00:00",
-  "fetched": 722,
+  "generated_at": "2026-12-02T00:37:41.426325+00:00",
+  "fetched": 736,
   "stories": [
     {
-      "id": "13a9ebc0f88131ea",
-      "title": "2000+ design inspirations and AI coding tools - Open-source coding agent dashboard - 25 free coding agent skills - Open-source AI code auditing - Turn software i",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE12U1E3alQzSmxvMXBGMm5qMGlTWWk4di1yeW9sTFp3czFVLS1CX1pPNnF3RWRhUG1XVU01YWVKdUd4UURuOTg2WUMyM0pvZy1xT3pHWWNYNlZYUGFlbmppdGF3?oc=5",
-      "source": "x",
-      "topic": "devtools",
-      "published": "2026-11-28T07:48:25+00:00",
-      "summary": "2000+ design inspirations and AI coding tools https://t.co/ZIxTCx3Gia - Open-source coding agent dashboard https://t.co/k3fQVEFNGw - 25 free coding agent skills https://t.co/aNcvR4jBCa - Open-source AI code auditing https://t.co/gIMwc5ip7O - Turn software i X",
-      "engagement": 0.0,
-      "score": 63.69,
-      "niche_hits": [],
-      "meta": {
-        "query": "site:x.com (developer OR coding OR IDE OR compiler) when:3d",
-        "taste": 0.7684
-      },
-      "title_ar": "أكثر من 2000 مصدر إلهام للتصميم وأدوات برمجة بالذكاء الاصطناعي ولوحة تحكم مفتوحة المصدر",
-      "ar": "تجميع موارد تشمل أكثر من 2000 مصدر إلهام للتصميم، وأدوات برمجة مدعومة بالذكاء الاصطناعي، ولوحة تحكم مفتوحة المصدر لوكلاء البرمجة، بالإضافة إلى 25 مهارة مجانية وأدوات تدقيق كود مفتوحة المصدر.",
-      "sources": [
-        "x"
-      ],
-      "taste": 0.768
-    },
-    {
-      "id": "533f9e7182219290",
-      "title": "Gumroad MCP is early (3.6% creators use it) but growing very quickly",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE12OHUxaUZ5UGdMT1p5Z3FNZ2NOcm9ULWs1TGVscjhUcXdUcHdNczhaUTF0UVpOeVU0TFRfVVBtR1pPSEVicmNFUnYxaERNMHBlOVhHbG9IalhVUFYt?oc=5",
-      "source": "x",
-      "topic": "agents",
-      "published": "2026-11-28T14:10:51+00:00",
-      "summary": "Gumroad MCP is early (3.6% creators use it) but growing very quickly X",
-      "engagement": 0.0,
-      "score": 62.38,
-      "niche_hits": [],
-      "meta": {
-        "query": "site:x.com (agent OR agents OR agentic OR MCP) when:3d",
-        "taste": 0.6996
-      },
-      "title_ar": "Gumroad MCP في مراحله الأولى لكن نموها سريع جداً",
-      "ar": "يستخدم 3.6% فقط من المبدعين أداة Gumroad MCP حالياً، مما يشير إلى أنها لا تزال في مراحلها المبكرة، لكنها تشهد نمواً سريعاً.",
-      "sources": [
-        "x"
-      ],
-      "taste": 0.7
-    },
-    {
-      "id": "ca0c44f9f61c5d86",
-      "title": "Source 🔗: github. com/DeadInternetStudios/100x-engineer-skill",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5mYmxXRjNEeVdkOG1IUm9tczEtUnBTWF9mMF9PandHWjJVUDlHQ1pCbHVMVDN1TFZad3dYN1J2eV9CTWdzOG01TW16QVNYay1DeDhsUlpUUWtaNEV3cDFv?oc=5",
-      "source": "x",
-      "topic": "harness",
-      "published": "2026-11-27T20:46:17+00:00",
-      "summary": "Source 🔗: github. com/DeadInternetStudios/100x-engineer-skill X",
-      "engagement": 0.0,
-      "score": 62.11,
-      "niche_hits": [],
-      "meta": {
-        "query": "site:x.com (harness OR \"coding agent\" OR skill OR \"agent skills\") when:3d",
-        "taste": 0.9442
-      },
-      "title_ar": "مصدر: مستودع 100x-engineer-skill على GitHub",
-      "ar": "إشارة إلى مستودع مفتوح المصدر على GitHub يحمل اسم 100x-engineer-skill، دون تفاصيل إضافية في النص المقدم.",
-      "sources": [
-        "x"
-      ],
-      "taste": 0.944
-    },
-    {
-      "id": "6e1690b6807c26e8",
-      "title": "Audible removes download option for purchased audiobooks",
-      "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+      "id": "982c31265ae3000c",
+      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+      "url": "https://www.aboutamazon.com/amazon-ergo",
       "source": "hackernews",
       "topic": "dev",
-      "published": "2026-11-28T11:51:27+00:00",
+      "published": "2026-12-01T17:52:30+00:00",
       "summary": "",
-      "engagement": 107.0,
-      "score": 60.81,
+      "engagement": 872.0,
+      "score": 82.08,
       "niche_hits": [],
       "meta": {
-        "points": 107,
-        "comments": 33,
-        "hn_url": "https://news.ycombinator.com/item?id=50676723",
-        "taste": 0.6889
+        "points": 872,
+        "comments": 368,
+        "hn_url": "https://news.ycombinator.com/item?id=50718402",
+        "taste": 0.7526
       },
-      "title_ar": "Audible تلغي خيار التنزيل للكتب الصوتية المشتراة",
-      "ar": "أعلنت منصة Audible عن إزالة إمكانية تنزيل الكتب الصوتية التي تم شراؤها مسبقاً، مما يغير طريقة وصول المستخدمين إلى مكتباتهم.",
+      "title_ar": "Amazon Ergo: نموذج مفتوح الأوزان سريع وفعّال من حيث التكلفة",
+      "ar": "أطلقت أمازون نموذجها الجديد Ergo، وهو نموذج مفتوح الأوزان يركز على السرعة وتقليل التكاليف، مما يجعله خياراً اقتصادياً للمطورين.",
       "sources": [
-        "hackernews"
+        "hackernews",
+        "news"
       ],
-      "taste": 0.689
+      "taste": 0.847
     },
     {
-      "id": "1f1dc03007525ced",
-      "title": "GigaChat 4 is now open source under the MIT licence 🔥 ​ Sber's 708B model has a 1M token context window and both instant and reasoning modes",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE85Sk1SdGdtdXZwQlhZWVNub1BWVE03bm01VEJ1WndGbFhlYzlhNlRDblU0WDhoeE5yQWg3YUtDcUpQcnA2YzM3S0t2UmhWQXN3THZkek5OUU4xdXUwOV9nZ0lTeDU?oc=5",
+      "id": "d66b9dbda0a3a703",
+      "title": "Introducing Amazon Ergo, our new frontier open weight model for software engineering and agentic workflows. Ergo ranks first among U.S. open weight models on all seven coding benchmarks we report, including 74.2% on DeepSWE. The weights are now a",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ock4ta1pBeEMwdHN3VDc5SXc1dm5kSWxuWUxoN1VWMEhEX1RGVFltZlhjbmY3dllnMXZaa0x2V2xtUHFnNHZ6ZkpacnR0OEVRTjFURkZzWXNRbFB5?oc=5",
       "source": "x",
       "topic": "opensource",
-      "published": "2026-11-28T05:47:22+00:00",
-      "summary": "GigaChat 4 is now open source under the MIT licence 🔥 ​ Sber's 708B model has a 1M token context window and both instant and reasoning modes X",
+      "published": "2026-12-01T22:22:24+00:00",
+      "summary": "Introducing Amazon Ergo, our new frontier open weight model for software engineering and agentic workflows. Ergo ranks first among U.S. open weight models on all seven coding benchmarks we report, including 74.2% on DeepSWE. The weights are now a X",
       "engagement": 0.0,
-      "score": 60.42,
+      "score": 72.48,
       "niche_hits": [],
       "meta": {
         "query": "site:x.com (\"open source\" OR \"open-source\" OR \"self-hosted\") when:3d",
-        "taste": 0.7794
+        "taste": 0.9521
       },
-      "title_ar": "GigaChat 4 يصبح مفتوح المصدر تحت رخصة MIT",
-      "ar": "أصبح نموذج GigaChat 4 من شركة Sber مفتوح المصدر تحت رخصة MIT، ويتميز بنافذة سياق تصل إلى مليون توكن ويدعم وضعي الاستجابة الفورية والاستدلال.",
+      "title_ar": "إطلاق Amazon Ergo، نموذج الأوزان المفتوحة الجديد للهندسة البرمجية وسير العمل الوكيلية",
+      "ar": "أعلنت أمازون عن إطلاق نموذج Ergo، الذي يحتل المرتبة الأولى بين نماذج الأوزان المفتوحة الأمريكية في سبع اختبارات برمجية، محققاً نسبة 74.2% في اختبار DeepSWE، مع إتاحة أوزانه للاستخدام.",
       "sources": [
         "x"
       ],
-      "taste": 0.779
+      "taste": 0.952
     },
     {
-      "id": "49432a25ad947430",
-      "title": "OpenCode (Rune) : le prochain client desktop d'OpenCode, réécrit en Rust sur leur framework natif, sans Electron ni Chromium",
-      "url": "https://mastodon.social/@camilleroux/117694191219201497",
-      "source": "mastodon",
-      "topic": "community",
-      "published": "2026-11-28T13:00:37.702000+00:00",
-      "summary": "OpenCode (Rune) : le prochain client desktop d'OpenCode, réécrit en Rust sur leur framework natif, sans Electron ni Chromium. Impressionnant : l'ouverture est vraiment instantanée ! Version de dev dispo sur macOS, Windows et Linux. ⬇️ https:// github.com/anomalyco/opencode- rune # Rust # Linux # macOS # Programming # WebDev 📬 Ma veille dev, chaque vendredi par email → https:// l.camilleroux.com/si",
-      "engagement": 4.0,
-      "score": 58.09,
-      "niche_hits": [],
-      "meta": {
-        "account": "camilleroux",
-        "taste": 0.8443
-      },
-      "title_ar": "OpenCode (Rune): عميل سطح مكتب جديد مكتوب بلغة Rust",
-      "ar": "أعيد كتابة عميل سطح المكتب OpenCode (Rune) بلغة Rust باستخدام إطار عمل أصلي، دون الاعتماد على Electron أو Chromium، مما يوفر فتحاً فورياً وتوفره حالياً كنسخة تطويرية لأنظمة macOS وWindows وLinux.",
-      "sources": [
-        "mastodon"
-      ],
-      "taste": 0.844
-    },
-    {
-      "id": "ab5a550b6eb58bbe",
-      "title": "OpenAI just launched Businesses in ChatGPT - claim your business, upload products, see how people discover you. Google → ChatGPT is the shift. A website is still what both of them read. Not a guarantee. Still a pretty big deal 👇",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAyWk5kcndTcllDcU44Y0xCQzVYSmRETjkwTTVEWDhyLUY4V2t0aGctVUdWSGpwcm1YUHNEZkRVejhQVF9sd2MwbTcwSjBXMzZVeDZKa3N3UUpoemkxREtN?oc=5",
+      "id": "5a25dce3d7f15375",
+      "title": "$DXY Open source code for the ATR trailing stop in the post below",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE95dFpPTHRyNml2LU03UWZmR21UQnhFZldyMXpwaThrTGMxMUtNelhrSzRlMnNYektZcmJsSktNNkNaejNlem14U3B1bGFSUWFHT3FlcUhqbzd0VXZpb3FLZw?oc=5",
       "source": "x",
-      "topic": "launch",
-      "published": "2026-11-28T14:00:58+00:00",
-      "summary": "OpenAI just launched Businesses in ChatGPT - claim your business, upload products, see how people discover you. Google → ChatGPT is the shift. A website is still what both of them read. Not a guarantee. Still a pretty big deal 👇 X",
+      "topic": "opensource",
+      "published": "2026-12-01T19:25:56+00:00",
+      "summary": "$DXY Open source code for the ATR trailing stop in the post below X",
       "engagement": 0.0,
-      "score": 57.02,
+      "score": 70.73,
       "niche_hits": [],
       "meta": {
-        "query": "site:x.com (\"open source alternative\" OR \"just launched\" OR \"now available\" OR \"v1.0\") when:3d",
-        "taste": 0.4256
+        "query": "site:x.com (\"open source\" OR \"open-source\" OR \"self-hosted\") when:3d",
+        "taste": 0.9232
+      },
+      "title_ar": "كود مفتوح المصدر لوقف الخسارة المتتبع ATR",
+      "ar": "شارك مستخدم كوداً مفتوح المصدر لتنفيذ استراتيجية وقف الخسارة المتتبع (ATR trailing stop) على مؤشر الدولار الأمريكي (DXY)، مما يتيح للمتداولين استخدام هذه الأداة التقنية.",
+      "sources": [
+        "x"
+      ],
+      "taste": 0.923
+    },
+    {
+      "id": "75a6c9cd929cc0b3",
+      "title": "Meet EISPATCH a free, open-source visual prompt composer for AI agents. Break down complex prompts. Connect MCPs, skills, plugins and subagents. Edit, approve and dispatch. Now available for Antigravity. Built for everyone, by FrameWire",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4yNmJyTFhBbkhYNGx3c3NOR2pUbmVsZ3pMdmdPMW9SR1R5YjJ2S0o4aTA1cWpBcWxFTzA4d05Va0pJaHh3QWxZc3JsWFBlSXY1ZW5sQXFpVmhEZlI0SzhwOTZ0b2ZDSDNG?oc=5",
+      "source": "x",
+      "topic": "opensource",
+      "published": "2026-12-01T19:35:41+00:00",
+      "summary": "Meet EISPATCH a free, open-source visual prompt composer for AI agents. Break down complex prompts. Connect MCPs, skills, plugins and subagents. Edit, approve and dispatch. Now available for Antigravity. Built for everyone, by FrameWire https://t.co/LZu X",
+      "engagement": 0.0,
+      "score": 69.7,
+      "niche_hits": [],
+      "meta": {
+        "query": "site:x.com (\"open source\" OR \"open-source\" OR \"self-hosted\") when:3d",
+        "taste": 0.8225
+      },
+      "title_ar": "تعرّف على EISPATCH، محرر بصري مجاني ومفتوح المصدر لأوامر وكلاء الذكاء الاصطناعي",
+      "ar": "أطلقت شركة FrameWire أداة EISPATCH المجانية والمفتوحة المصدر، التي تتيح للمستخدمين تصميم وتعديل أوامر معقدة لوكلاء الذكاء الاصطناعي وربطهم بمكونات مثل MCPs والإضافات، وهي متاحة الآن لمنصة Antigravity.",
+      "sources": [
+        "x"
+      ],
+      "taste": 0.823
+    },
+    {
+      "id": "37a28e494199d672",
+      "title": "Announcing NitroUI: A next-generation framework to build native mobile apps with React and JavaScript.",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1sV3JZWXJlQTUzazY3VVhNTnZ6MUxoZlVHcWx3ZHJxR0ViUTlHdFRxQXU2c05DWW1Jc2pUekt1bjEtMUt3REhfUUprNi1mc0Myd3VDbm9LV182cUJFd3c?oc=5",
+      "source": "x",
+      "topic": "mobile",
+      "published": "2026-12-01T17:56:36+00:00",
+      "summary": "Announcing NitroUI: A next-generation framework to build native mobile apps with React and JavaScript. X",
+      "engagement": 0.0,
+      "score": 68.82,
+      "niche_hits": [],
+      "meta": {
+        "query": "site:x.com (Flutter OR \"React Native\" OR Expo OR Android) when:7d",
+        "taste": 0.9487
+      },
+      "title_ar": "إعلان عن NitroUI: إطار عمل من الجيل التالي لبناء تطبيقات جوال أصلية باستخدام React وJavaScript",
+      "ar": "تم الإعلان عن إطار عمل NitroUI الجديد، الذي يمكّن المطورين من بناء تطبيقات جوال أصلية (Native) باستخدام تقنيتي React وJavaScript.",
+      "sources": [
+        "x"
+      ],
+      "taste": 0.949
+    },
+    {
+      "id": "3a7fc957adbc0041",
+      "title": "Testing Whether an Agent Skill Actually Helps The other day, I asked how you test new Agent Skills and MCP servers. Most replies sounded familiar. Everyone suggested an eval framework, with varying degrees of folks actually running evals. In",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5QalhSaWtObGRkN085Vjd6OXo4bDUtRkRhNzhrZEdINl81TU1jUE5DNGJJTFlxNVZ2ZksyNnhOSjdpNFpsYl95c1p5TVVWVVNKNnJXdncyMUFDVzV1?oc=5",
+      "source": "x",
+      "topic": "harness",
+      "published": "2026-12-01T17:48:29+00:00",
+      "summary": "Testing Whether an Agent Skill Actually Helps The other day, I asked how you test new Agent Skills and MCP servers. Most replies sounded familiar. Everyone suggested an eval framework, with varying degrees of folks actually running evals. In X",
+      "engagement": 0.0,
+      "score": 68.81,
+      "niche_hits": [],
+      "meta": {
+        "query": "site:x.com (harness OR \"coding agent\" OR skill OR \"agent skills\") when:3d",
+        "taste": 0.6338
+      },
+      "title_ar": "اختبار ما إذا كانت مهارة الوكيل (Agent Skill) تساعد فعلياً",
+      "ar": "ناقش الكاتب طرق اختبار فعالية المهارات الجديدة لوكلاء الذكاء الاصطناعي وخوادم MCP، مشيراً إلى أن معظم التوصيات تدور حول أطر التقييم (eval frameworks) مع تفاوت في تطبيقها فعلياً.",
+      "sources": [
+        "x"
+      ],
+      "taste": 0.634
+    },
+    {
+      "id": "fca35699e5a15b88",
+      "title": "LFG! MORE OPEN SOURCE! Great job @JeffBezos @amazon @ajassy!",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1xdDd4elNIanlKRlpmbUlsN2FTTjZWbXhpWVdrNW1LMDhtQWo4YWpfV1RJU0xEOVNnMWpCN29LR3FvQlpteEZWYklMbjVjaDllZklrX2tsUDhmZw?oc=5",
+      "source": "x",
+      "topic": "opensource",
+      "published": "2026-12-01T19:22:52+00:00",
+      "summary": "LFG! MORE OPEN SOURCE! Great job @JeffBezos @amazon @ajassy! X",
+      "engagement": 0.0,
+      "score": 67.72,
+      "niche_hits": [],
+      "meta": {
+        "query": "site:x.com (\"open source\" OR \"open-source\" OR \"self-hosted\") when:3d",
+        "taste": 0.8481
       },
       "title_ar": "",
       "ar": "",
       "sources": [
         "x"
       ],
-      "taste": 0.426
+      "taste": 0.848
     },
     {
-      "id": "a916dc26092f33f5",
-      "title": "JetBrains' latest Mellum coding model uses 45% fewer tokens. It got there by not thinking.",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB1SklsakluRXNNaXZGUFBuVHE3YmUzRV9YV2M4S3ZFT3g0dkxrS3UzZ1A0ZkFDZEFHWHlXSUowODZBdlFRcmlMZjhXXzE0YnpqNU1YbDdJeHFCVUZiODFuek5B?oc=5",
+      "id": "224096a5afab3620",
+      "title": "Ty 1.0: Fast Python type checker and language server",
+      "url": "https://astral.sh/blog/ty-1.0",
+      "source": "hackernews",
+      "topic": "dev",
+      "published": "2026-12-01T16:55:20+00:00",
+      "summary": "",
+      "engagement": 403.0,
+      "score": 67.16,
+      "niche_hits": [],
+      "meta": {
+        "points": 403,
+        "comments": 96,
+        "hn_url": "https://news.ycombinator.com/item?id=50717444",
+        "taste": 0.8987
+      },
+      "title_ar": "",
+      "ar": "",
+      "sources": [
+        "hackernews"
+      ],
+      "taste": 0.899
+    },
+    {
+      "id": "7336d78e2e257ffc",
+      "title": "AMAZON $AMZN RELEASES ERGO, ITS FIRST OPEN-WEIGHT AI MODEL Ergo is a 1.1 trillion-parameter mixture-of-experts model with 55B active parameters, built for agentic coding and long-horizon tasks. The model weights are available for free on Huggi",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1oV08yQ2JHMU1rRml1cV9vZ2FEQTBBYjFGZ3AxS1FiZmhPcGp5R2lYQl9rbHJiVWNrRHFzRUFlamx3a083R3lzcmhKdlNaSlhhZ1JTNi1QZjVQNEp2c0ZKdHduNA?oc=5",
       "source": "x",
       "topic": "devtools",
-      "published": "2026-11-28T05:00:21+00:00",
-      "summary": "JetBrains' latest Mellum coding model uses 45% fewer tokens. It got there by not thinking. https://t.co/MENC3iSEBo X",
+      "published": "2026-12-01T17:54:30+00:00",
+      "summary": "AMAZON $AMZN RELEASES ERGO, ITS FIRST OPEN-WEIGHT AI MODEL Ergo is a 1.1 trillion-parameter mixture-of-experts model with 55B active parameters, built for agentic coding and long-horizon tasks. The model weights are available for free on Huggi X",
       "engagement": 0.0,
-      "score": 56.25,
+      "score": 67.03,
       "niche_hits": [],
       "meta": {
         "query": "site:x.com (developer OR coding OR IDE OR compiler) when:3d",
-        "taste": 0.7486
+        "taste": 0.8453
       },
       "title_ar": "",
       "ar": "",
       "sources": [
         "x"
       ],
-      "taste": 0.749
+      "taste": 0.845
     },
     {
-      "id": "f8ff29fcd3e2f198",
-      "title": "Again thank God Arsenal banter era came before AI, Imagine wenger as a bricklayer 😭😭😭",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE13SUJzTDItOXdoeGptRVF2OTlMUUZDUDMzUXVCYUpDY2V5OE9zRklaNzdydWVaQ2NQSGMwbW1WTVBKcVlkYjQxNzIxZlNmRGRoSXdidjI5M1o1VXNDMWlJ?oc=5",
+      "id": "a9b3d42cfc6f37b2",
+      "title": "Build a custom model. Set new benchmarks. Release open weights. @adaption_ai x @Hack_Culture's Adaptive Intelligence Challenge is live: → ₹6 Lakh+ prize pool → ₹50K weekly challenges → Free credits to build → 100% online, open globally Closes D",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBLVmNnd1ZUWjlOeG40Wk9QeGZERWF3dThMbi1ram1NMVNqTHlYQXlVNjMydEhJWGhNUWVfR0F3TmF5eU9PbkVfOXZ4MkVsemw5U3BTLWJxd1Y0MXdMOGxpaG5BVXpXQQ?oc=5",
+      "source": "x",
+      "topic": "free",
+      "published": "2026-12-01T12:27:11+00:00",
+      "summary": "Build a custom model. Set new benchmarks. Release open weights. @adaption_ai x @Hack_Culture's Adaptive Intelligence Challenge is live: → ₹6 Lakh+ prize pool → ₹50K weekly challenges → Free credits to build → 100% online, open globally Closes D X",
+      "engagement": 0.0,
+      "score": 66.67,
+      "niche_hits": [],
+      "meta": {
+        "query": "site:x.com (\"free tier\" OR \"free credits\" OR \"free trial\" OR \"no API key\" OR \"free plan\") when:7d",
+        "taste": 0.8935
+      },
+      "title_ar": "",
+      "ar": "",
+      "sources": [
+        "x"
+      ],
+      "taste": 0.893
+    },
+    {
+      "id": "cdc73f89ac9291e2",
+      "title": "Amazon dropped a open weights model helping boost US open source We will evaluate it to see if it compares to Chinese open source Given their track record, it makes sense to be somewhat skeptical. US open source has been so useless that these models",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBLZHZkQ0RCcy1KeGQ5UWo4cVpjUUlWQXYwb1ZLT0VCa1lGalV0ZWtqU3hBWUcwdUt3NXFkeDY5angtOUhSZklqRXBzTE5vUGlWV3ZfYnUtR0xWU254OWg2Tg?oc=5",
+      "source": "x",
+      "topic": "opensource",
+      "published": "2026-12-01T19:35:44+00:00",
+      "summary": "Amazon dropped a open weights model helping boost US open source We will evaluate it to see if it compares to Chinese open source Given their track record, it makes sense to be somewhat skeptical. US open source has been so useless that these models X",
+      "engagement": 0.0,
+      "score": 66.61,
+      "niche_hits": [],
+      "meta": {
+        "query": "site:x.com (\"open source\" OR \"open-source\" OR \"self-hosted\") when:3d",
+        "taste": 0.8203
+      },
+      "title_ar": "",
+      "ar": "",
+      "sources": [
+        "x"
+      ],
+      "taste": 0.82
+    },
+    {
+      "id": "8a81ceafb29d1e06",
+      "title": "Amazon just dropped open-weights coding model Ergo 74.2% on DeepSWE ahead of Opus 5.5 and GPT-6 Astra. and you can run locally. Ergo leads every U.S. open-weights benchmark.",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8xUUM2Xzhicml4SzF2YmhuMU5yUk9LdlJHRkhzbEpYS0dwNVJoRThZMVRxSWdPczZKRVQtRUNJNkJwSkRpZk1OMkZaenQ2TFllTWR1bTVBUEViMHJiTDZIVWd3?oc=5",
+      "source": "x",
+      "topic": "devtools",
+      "published": "2026-12-01T19:13:03+00:00",
+      "summary": "Amazon just dropped open-weights coding model Ergo 74.2% on DeepSWE ahead of Opus 5.5 and GPT-6 Astra. and you can run locally. Ergo leads every U.S. open-weights benchmark. - https://t.co/09OTGMILIq X",
+      "engagement": 0.0,
+      "score": 65.77,
+      "niche_hits": [],
+      "meta": {
+        "query": "site:x.com (developer OR coding OR IDE OR compiler) when:3d",
+        "taste": 0.8217
+      },
+      "title_ar": "",
+      "ar": "",
+      "sources": [
+        "x"
+      ],
+      "taste": 0.822
+    },
+    {
+      "id": "ebe6dfd13442f9f0",
+      "title": "Spent a bunch of time testing pretty much every way to evaluate agent traces at scale (it was a lot of fun!) Found a setup matching full-trace LLM reads on complex questions at ~80% lower token cost. Wrote a guide on when to use what:",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9nbGRZOXprYVM1dFI5VDVMR3VTZzQ1ZlVtQ01OaVlxdHlwY01QQXBXRlVlYUJsbE5MUHJpVTZfbFZoT0NNbDRVLWdWMHJDcXNzdFpyVlNNdTJJSDBh?oc=5",
+      "source": "x",
+      "topic": "agents",
+      "published": "2026-12-01T16:26:13+00:00",
+      "summary": "Spent a bunch of time testing pretty much every way to evaluate agent traces at scale (it was a lot of fun!) Found a setup matching full-trace LLM reads on complex questions at ~80% lower token cost. Wrote a guide on when to use what: https://t.co/URdT6tfSQO X",
+      "engagement": 0.0,
+      "score": 64.23,
+      "niche_hits": [],
+      "meta": {
+        "query": "site:x.com (agent OR agents OR agentic OR MCP) when:3d",
+        "taste": 0.8329
+      },
+      "title_ar": "",
+      "ar": "",
+      "sources": [
+        "x"
+      ],
+      "taste": 0.833
+    },
+    {
+      "id": "6b15e32277813612",
+      "title": "Amazon is joining the open-source AI game with Ergo, at the frontier for software engineering and agentic workflow no less. Let's go! 🔥🔥🔥 Open weights on HF:",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE85YXNHSnQxSU1aUk5sRlBYTktzbUkwR2pUMkxDbU9VTjh6SlcyLVJWWUpWQXlJSWtwS3NDVFo5cTlBLWN2aWtCRlNYLVpuREhXN1l6MlZya1NoZjdWZXhWcXZZVFlGejg?oc=5",
       "source": "x",
       "topic": "ai",
-      "published": "2026-11-28T09:59:54+00:00",
-      "summary": "Again thank God Arsenal banter era came before AI, Imagine wenger as a bricklayer 😭😭😭 X",
+      "published": "2026-12-01T18:37:31+00:00",
+      "summary": "Amazon is joining the open-source AI game with Ergo, at the frontier for software engineering and agentic workflow no less. Let's go! 🔥🔥🔥 Open weights on HF: https://t.co/nkQJTofyyw X",
       "engagement": 0.0,
-      "score": 56.04,
+      "score": 64.12,
       "niche_hits": [],
       "meta": {
         "query": "site:x.com (AI OR LLM OR \"language model\" OR OpenAI OR Anthropic) when:3d",
-        "taste": 0.601
+        "taste": 0.743
       },
       "title_ar": "",
       "ar": "",
       "sources": [
         "x"
       ],
-      "taste": 0.601
+      "taste": 0.743
     },
     {
-      "id": "bd63aa0dd84f6cf5",
-      "title": "pierridotite/mobile-agent-testers: 20 AI testers on 20 different phones, in parallel, on GitHub's free runners: Claude Code agents on iOS Simulators and Android emulators that find broken flows, translation, layout and accessib...",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1jZzdZSWxqeDZuR1RUNV92Z1BacFllWkNDSmlPZUN1YlNYVnJFODREZkZwcDNMQk02VlVBbUhMWVEwUlFXOXlPTWhZMVI1cVJZd0ZnQzcxSWl5WXc?oc=5",
+      "id": "b5ed60bb9c9a6b33",
+      "title": "Two models have now solved Zero Energy, AISI's hardest cyber range to date: GPT-6 Astra and GPT-6.2 Astra. 🧵",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB3aEVMS1BMQTl5WWZvRHhnUDBKbGxCRi1ITXVFT1JoSkZCZ3ZkbkRxV1lpbUJYZnlQU3ptZVVmRG1WTEN0RHh1WS1IRUJDcmRHOHFhUHY2Rl83Q1RsRFNhdnFDeFdUQQ?oc=5",
       "source": "x",
-      "topic": "agents",
-      "published": "2026-11-28T13:44:11+00:00",
-      "summary": "pierridotite/mobile-agent-testers: 20 AI testers on 20 different phones, in parallel, on GitHub's free runners: Claude Code agents on iOS Simulators and Android emulators that find broken flows, translation, layout and accessib... https://t.co/0KWI08wVqE X",
+      "topic": "ai",
+      "published": "2026-12-01T16:00:43+00:00",
+      "summary": "Two models have now solved Zero Energy, AISI's hardest cyber range to date: GPT-6 Astra and GPT-6.2 Astra. 🧵 X",
       "engagement": 0.0,
-      "score": 55.43,
+      "score": 62.96,
       "niche_hits": [],
       "meta": {
-        "query": "site:x.com (agent OR agents OR agentic OR MCP) when:3d",
-        "taste": 0.5258
+        "query": "site:x.com (AI OR LLM OR \"language model\" OR OpenAI OR Anthropic) when:3d",
+        "taste": 0.8772
       },
       "title_ar": "",
       "ar": "",
       "sources": [
         "x"
       ],
-      "taste": 0.526
-    },
-    {
-      "id": "fe32526739af22ea",
-      "title": "introducing rsrc let your agents read x, reddit, and 5 other sites web search misses free and open source. cli + agent skill",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE04U0EtckNQVTBRd0JBWDZHeFFLVl9aTjNMQm5CcjlFUVJlZFk2TnJkTHlBUVBZcmlRc3VSVllvNXR6LU9BVTBsU0oxWmRiX1cxbFNQUlFob3V4dDE0MDhaYzJvWQ?oc=5",
-      "source": "x",
-      "topic": "agents",
-      "published": "2026-11-27T15:49:37+00:00",
-      "summary": "introducing rsrc let your agents read x, reddit, and 5 other sites web search misses free and open source. cli + agent skill X",
-      "engagement": 0.0,
-      "score": 55.28,
-      "niche_hits": [],
-      "meta": {
-        "query": "site:x.com (agent OR agents OR agentic OR MCP) when:3d",
-        "taste": 0.9816
-      },
-      "title_ar": "",
-      "ar": "",
-      "sources": [
-        "x"
-      ],
-      "taste": 0.982
-    },
-    {
-      "id": "45b16d3d4e97c45d",
-      "title": "RE: https:// mastodon.green/@gerrymcgovern/ 117694337792516669 Psst...it warms the air around the # ai # datacenters # ButlerianJihadNow",
-      "url": "https://universeodon.com/@SrRochardBunson/117694545166540202",
-      "source": "mastodon",
-      "topic": "community",
-      "published": "2026-11-28T14:30:38+00:00",
-      "summary": "RE: https:// mastodon.green/@gerrymcgovern/ 117694337792516669 Psst...it warms the air around the # ai # datacenters # ButlerianJihadNow",
-      "engagement": 2.0,
-      "score": 54.99,
-      "niche_hits": [],
-      "meta": {
-        "account": "SrRochardBunson@universeodon.com",
-        "taste": 0.7385
-      },
-      "title_ar": "",
-      "ar": "",
-      "sources": [
-        "mastodon"
-      ],
-      "taste": 0.739
-    },
-    {
-      "id": "55ac4d258194d228",
-      "title": "Lokale Spracheingabe für # macOS : # OpenSource -App Dictly diktiert direkt ins aktive Textfeld 🎤🗣️✨ https://…",
-      "url": "https://mastodon.social/@tchgdns/117694583423131282",
-      "source": "mastodon",
-      "topic": "community",
-      "published": "2026-11-28T14:40:22.254000+00:00",
-      "summary": "Lokale Spracheingabe für # macOS : # OpenSource -App Dictly diktiert direkt ins aktive Textfeld 🎤🗣️✨ https:// tchgdns.de/lokale-spracheingab e-fuer-mac-open-source-app-dictly-diktiert-direkt-ins-aktive-textfeld/",
-      "engagement": 0.0,
-      "score": 54.34,
-      "niche_hits": [],
-      "meta": {
-        "account": "tchgdns",
-        "taste": 0.7841
-      },
-      "title_ar": "",
-      "ar": "",
-      "sources": [
-        "mastodon"
-      ],
-      "taste": 0.784
-    },
-    {
-      "id": "da9feb34d11f1ad0",
-      "title": "Example why you need to review and cross-check your code with a DIFFERENT agent. It's not (that much) about Claude or Neon. It's about the fact that AI agents may make SILENT decisions on your behalf during agentic session and you won't even see them,",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBvcm5mS0NlbkdYRjFCaHlsWWVnRFpXTS1VckU4MFJUSGFRYWlNZlduREFYS0pad0d1RHU0d080eXVTVURaeFkwU25zNzZKV0wyUFBiWEFubDhabXotcUx3UVgtQQ?oc=5",
-      "source": "x",
-      "topic": "devtools",
-      "published": "2026-11-28T08:36:00+00:00",
-      "summary": "Example why you need to review and cross-check your code with a DIFFERENT agent. It's not (that much) about Claude or Neon. It's about the fact that AI agents may make SILENT decisions on your behalf during agentic session and you won't even see them, X",
-      "engagement": 0.0,
-      "score": 53.74,
-      "niche_hits": [],
-      "meta": {
-        "query": "site:x.com (developer OR coding OR IDE OR compiler) when:3d",
-        "taste": 0.4873
-      },
-      "title_ar": "",
-      "ar": "",
-      "sources": [
-        "x"
-      ],
-      "taste": 0.487
-    },
-    {
-      "id": "fc3d3c492264cdb4",
-      "title": "Introducing @v2video, GitHub for agentic video editing. Free and open source. Within 18 months, the main video editor will be an agent: Claude Code, Codex, Antigravity. v2 stores every version of your video with the prompts, files and comments behind it, so y",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE95UW94ZThQd1R2VlI3N2JheFJvNGJlRDdVUkIzS3ItLTFYa2F5ZG5uQ0hpZ2YtNHFFM3BjREhRQ0p5RVZYTXJTZE5qTXRpSmhLaW95dDhXRFhFUmpFOVk0Vg?oc=5",
-      "source": "x",
-      "topic": "agents",
-      "published": "2026-11-27T21:41:56+00:00",
-      "summary": "Introducing @v2video, GitHub for agentic video editing. Free and open source. Within 18 months, the main video editor will be an agent: Claude Code, Codex, Antigravity. v2 stores every version of your video with the prompts, files and comments behind it, so y X",
-      "engagement": 0.0,
-      "score": 53.34,
-      "niche_hits": [],
-      "meta": {
-        "query": "site:x.com (agent OR agents OR agentic OR MCP) when:3d",
-        "taste": 0.7959
-      },
-      "title_ar": "",
-      "ar": "",
-      "sources": [
-        "x"
-      ],
-      "taste": 0.796
+      "taste": 0.877
     }
   ]
 }
