@@ -1,27 +1,7 @@
 {
-  "generated_at": "2026-12-02T00:37:42.714425+00:00",
+  "generated_at": "2026-12-04T14:09:25.380130+00:00",
   "days": 3,
   "stories": [
-    {
-      "id": "241011747e6a0924",
-      "title": "Expo open-sourced Exact: a cross-platform app runtime with no webview and no JS bridge. One app runs natively on web, iOS, macOS and Linux, and a coding agent can build, tap and test it on each. Pre-1.0, but as a mobile dev I'm curious :)",
-      "title_ar": "Expo تطلق Exact: بيئة تشغيل تطبيقات متعددة المنصات بدون WebView أو JS Bridge",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ERFA4M2kzU3o4NkgxNHJTYnEyblpRa1l5YWx2VDBHOUpoc2FPWklKYjNMYWo5WHR3NUlDa1lleFlzbGxhQUYtMTV3QlRUYnhmZlR1aWE1VHFsSUJpOE5Z?oc=5",
-      "topic": "harness",
-      "sources": [
-        "x"
-      ],
-      "topics": [
-        "harness"
-      ],
-      "days": 1,
-      "score": 116.19,
-      "taste": 0.902,
-      "ar": "أطلقت شركة Expo مشروع Exact مفتوح المصدر، وهو بيئة تشغيل تتيح لتطبيق واحد العمل بشكل أصلي على الويب وiOS وmacOS وLinux دون الحاجة إلى WebView أو جسر JavaScript. المشروع ما زال في مرحلة ما قبل الإصدار 1.0، مما أثار فضول المطورين حول قدراته.",
-      "meta": {
-        "query": "site:x.com (harness OR \"coding agent\" OR skill OR \"agent skills\") when:3d"
-      }
-    },
     {
       "id": "982c31265ae3000c",
       "title": "Amazon Ergo: A fast, cost-effective open-weights model",
@@ -47,316 +27,6 @@
       }
     },
     {
-      "id": "e627a49c8bc1601c",
-      "title": "I stopped juggling Claude Code, Codex, and other coding agents after finding this open-source app",
-      "title_ar": "توقفت عن التعامل مع عدة وكلاء برمجة مثل Claude Code وCodex بعد اكتشاف هذه التطبيق مفتوح المصدر",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE84WTV1QUhpTjdfT2pnaWNsaHdlV0kzQVVfeERMeHc1VUJ2eDk3a2tqYWxDaS1xbi1ndmEwYnIwVXJZV3FOdWFKaGV0cE04NnlEakpmY25ON1pudllNSGF6SDZONmo?oc=5",
-      "topic": "agents",
-      "sources": [
-        "news",
-        "x"
-      ],
-      "topics": [
-        "agents",
-        "dev",
-        "devtools"
-      ],
-      "days": 1,
-      "score": 112.85,
-      "taste": 0.707,
-      "ar": "يصف المستخدم كيف ساعده تطبيق مفتوح المصدر على تبسيط عملية استخدام وكلاء البرمجة المتعددين، مما خفف عنه عبء إدارة عدة أدوات في آن واحد.",
-      "meta": {
-        "query": "site:x.com (agent OR agents OR agentic OR MCP) when:3d"
-      }
-    },
-    {
-      "id": "d58d6f682240120c",
-      "title": "4 open-source F-Droid apps that replace the Samsung and Google apps I never wanted",
-      "title_ar": "4 تطبيقات مفتوحة المصدر على F-Droid تحل محل تطبيقات سامسونج وغوغل التي لم أكن أريدها",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBXSllLbjR5dUlWSVJWMW5KNFBFR3ptYlgxU21kcE96aEpHSGNiUDcxd3QxV2FFaVRoQ0o5MXN6cURzZTBfajJucU9GaG8yT3Y2M0JwTGRsYTlON0w0WFZN?oc=5",
-      "topic": "opensource",
-      "sources": [
-        "news",
-        "x"
-      ],
-      "topics": [
-        "dev",
-        "opensource"
-      ],
-      "days": 1,
-      "score": 109.92,
-      "taste": 0.761,
-      "ar": "يقدم المقال قائمة بأربعة تطبيقات مفتوحة المصدر متاحة على متجر F-Droid، وتُعد بديلاً عن التطبيقات الافتراضية من سامسونج وغوغل التي يفضل المستخدمون تجنبها.",
-      "meta": {
-        "query": "site:x.com (\"open source\" OR \"open-source\" OR \"self-hosted\") when:3d"
-      }
-    },
-    {
-      "id": "3bab2d863d482e58",
-      "title": "JUST IN: China's DeepSeek launches \"Super-Agent,\" a new open-source AI coding agent designed to rival Anthropic's Claude Code.",
-      "title_ar": "الصين تطلق \"Super-Agent\"، وكيل برمجة مفتوح المصدر من DeepSeek يتحدى Claude Code",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE43WUZwYk1NRDlWdDJ2N0ZqTGlGY1NzaVAzZUUxdnVhLUxfRFVyWmszYWdZaE9qSEo3T3ZjSHBNb3FXZEZndHROQ3hUT1BoNDVUa05QeXJFZWU1UFJvSE1QcQ?oc=5",
-      "topic": "ai",
-      "sources": [
-        "news",
-        "x"
-      ],
-      "topics": [
-        "ai",
-        "dev"
-      ],
-      "days": 1,
-      "score": 109.68,
-      "taste": 0.715,
-      "ar": "أطلقت شركة DeepSeek الصينية وكيل برمجة جديدًا مفتوح المصدر باسم \"Super-Agent\"، ويهدف إلى منافسة أداة Claude Code من شركة Anthropic في مجال البرمجة بالذكاء الاصطناعي.",
-      "meta": {
-        "query": "site:x.com (AI OR LLM OR \"language model\" OR OpenAI OR Anthropic) when:3d"
-      }
-    },
-    {
-      "id": "0b42ca342dedb884",
-      "title": "Here are 10 new free AI agent skills that turn your coding agent into a specialist, even if you've never installed one.",
-      "title_ar": "10 مهارات ذكاء اصطناعي مجانية جديدة تحول وكيل البرمجة الخاص بك إلى متخصص",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBMQWt3UEZVUXZEUF9VWE1nMlh6NFc0YWJfY0ZhSU1VNnF6S19ybzBsQ1psVWFRQlR6d1pTWmFCZkk0MjczSjB4Mlo1N2ZENFRjeTJPM1QyTDlja1VmaDhVeA?oc=5",
-      "topic": "harness",
-      "sources": [
-        "x"
-      ],
-      "topics": [
-        "harness"
-      ],
-      "days": 1,
-      "score": 109.64,
-      "taste": 0.846,
-      "ar": "يُسلط الضوء على عشر مهارات مجانية جديدة يمكن إضافتها لوكلاء البرمجة، مما يجعلهم متخصصين في مهام محددة حتى للمستخدمين الذين لم يثبّتوا وكلاء برمجة من قبل.",
-      "meta": {
-        "query": "site:x.com (harness OR \"coding agent\" OR skill OR \"agent skills\") when:3d"
-      }
-    },
-    {
-      "id": "94f8576756d767a0",
-      "title": "Game assets from your coding agent — but check the repo before installing. mcp-game-asset-forge is a public GitHub repo documenting a Python MCP server for developers generating game assets through AI coding clients. It outlines how to go from prompts",
-      "title_ar": "أصول ألعاب من وكيل البرمجة الخاص بك، لكن تحقق من المستودع قبل التثبيت",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9FYzlGMGMxQ2dUTnpPOUYxX1Q3RW5Hcy1pNmRqZHRFV3RsUVAxZ0NpQWlyV2c5b1picmxPZzd1WXM5VElfSTdQVlBSc05xRWx1d3FkRHNSY0VMaDJlVTJF?oc=5",
-      "topic": "harness",
-      "sources": [
-        "x"
-      ],
-      "topics": [
-        "harness"
-      ],
-      "days": 1,
-      "score": 108.58,
-      "taste": 0.766,
-      "ar": "يُوثق مستودع GitHub العام \"mcp-game-asset-forge\" خادم MCP بلغة Python لتوليد أصول الألعاب عبر وكلاء البرمجة، مع تنبيه للمطورين بالتحقق من الكود قبل التثبيت.",
-      "meta": {
-        "query": "site:x.com (harness OR \"coding agent\" OR skill OR \"agent skills\") when:3d"
-      }
-    },
-    {
-      "id": "7971df394517c629",
-      "title": "145B parameters. A coding agent running locally. No cloud token bill. @Edge0_AI just released Edge0-145B and Edge0-120B: > open weights on @huggingface > offline inference on supported hardware > openAI- and Anthropic-compatible local APIs > a re",
-      "title_ar": "نموذج Edge0-145B: وكيل برمجة محلي بـ 145 مليار معامل دون فواتير سحابة",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE01TzJ6bGhnQm5qSXJqNnQ0UW1uc1BhVXg2M1hHazRUbGx0N1o5dXo0ZXZaWG40LUlnNEFFRU03dFNPblpKT2JGWUYxY29QN2tqUEZURWs0RThIVTZubnc?oc=5",
-      "topic": "harness",
-      "sources": [
-        "x"
-      ],
-      "topics": [
-        "harness"
-      ],
-      "days": 1,
-      "score": 107.2,
-      "taste": 0.927,
-      "ar": "أطلقت Edge0_AI نماذج Edge0-145B وEdge0-120B بوزن مفتوح، تتيح تشغيل وكيل برمجة محليًا دون الحاجة إلى سحابة أو دفع رسوم رموز، مع دعم واجهات API متوافقة مع OpenAI وAnthropic.",
-      "meta": {
-        "query": "site:x.com (harness OR \"coding agent\" OR skill OR \"agent skills\") when:3d"
-      }
-    },
-    {
-      "id": "1694aa235530dbc9",
-      "title": "Questions swirl around FAA's new SMART AI system, though officials say no link to ground stop",
-      "title_ar": "أسئلة حول نظام SMART AI الجديد في إدارة الطيران، رغم نفي أي صلة بإيقاف الإقلاع",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1mNDFBRnY1U294aU1BNzZLSDFFRmxJeWNBbVJoczQ2QURqcUsxVGJKMnluU3dOWE9Na0xSMnk5b0c2cXNrNkJlM3ZxNHVSblR2eEtYLVg3bjAxaExVQ2syMA?oc=5",
-      "topic": "ai",
-      "sources": [
-        "news",
-        "x"
-      ],
-      "topics": [
-        "ai"
-      ],
-      "days": 1,
-      "score": 105.39,
-      "taste": 0.749,
-      "ar": "تتداول تساؤلات حول نظام الذكاء الاصطناعي الجديد SMART التابع لإدارة الطيران الفيدرالية (FAA)، لكن المسؤولين نفوا وجود أي ارتباط بين النظام وحادث إيقاف الإقلاع الأخير. التفاصيل المحددة حول طبيعة النظام وأسئلة المجتمع تقنيًا محدودة في النص المقدم.",
-      "meta": {
-        "query": "site:x.com (AI OR LLM OR \"language model\" OR OpenAI OR Anthropic) when:3d"
-      }
-    },
-    {
-      "id": "a2c7291c78edd7b3",
-      "title": "This GitHub repository contains 112 reusable AI agent skills",
-      "title_ar": "مستودع GitHub يحتوي على 112 مهارة قابلة لإعادة الاستخدام لوكلاء الذكاء الاصطناعي",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ET1VmTGNxRmZnYXM3UExVaUoxYWM1T1lBMm9VY0VDS0NjWFdDMmVzbUg4Ty1fV244dEJsMFdFaDJ5ei1pSm5waEs2bVhtdjc5dnUtRHQwY3J5TWo2VGh1cnRn?oc=5",
-      "topic": "harness",
-      "sources": [
-        "x"
-      ],
-      "topics": [
-        "harness"
-      ],
-      "days": 1,
-      "score": 103.34,
-      "taste": 0.755,
-      "ar": "ظهر مستودع جديد على GitHub يضم 112 مهارة قابلة لإعادة الاستخدام، مصممة لتحسين قدرات وكلاء الذكاء الاصطناعي (AI Agents) وتوسيع نطاق تطبيقاتهم.",
-      "meta": {
-        "query": "site:x.com (harness OR \"coding agent\" OR skill OR \"agent skills\") when:3d"
-      }
-    },
-    {
-      "id": "b598d21f2ddd00f5",
-      "title": "I gave a coding agent the Python scripts I wrote at university, and watching it fix them taught me more than the course did",
-      "title_ar": "أعطيت وكيل البرمجة سكربتات بايثون من الجامعة، وتصحيحها علّمني أكثر من الدرس",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE84Q19XVmttbXUyTXc0aWNrM2JOcC1nTzVhWER3cFI5alIxRnoyU0FFVFhnMkwzUWliWUk0TXc3ZEtKM0k4bUw3OHQwWVJwbzBXa3Fiamd4cThFSXFPcTAzR1EtWjk?oc=5",
-      "topic": "harness",
-      "sources": [
-        "x"
-      ],
-      "topics": [
-        "harness"
-      ],
-      "days": 1,
-      "score": 101.52,
-      "taste": 0.708,
-      "ar": "شارك المستخدم تجربته في استخدام وكيل برمجة لتصحيح سكربتات بايثون قديمة من أيام الجامعة، معتبرًا أن عملية التصحيح أضافت له معرفة تقنية تفوق ما تعلمه في المقرر الدراسي.",
-      "meta": {
-        "query": "site:x.com (harness OR \"coding agent\" OR skill OR \"agent skills\") when:3d"
-      }
-    },
-    {
-      "id": "a06fa2d6113f96fa",
-      "title": "Alibaba unveils new flagship AI model in challenge to US rivals",
-      "title_ar": "علي بابا تكشف عن نموذج ذكاء اصطناعي رئيسي جديد في تحدٍّ للمنافسين الأمريكيين",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBIdXVTaElCWkU4aW1PNzJCMFdadF9pY19ucGRFZ2p3Tng2ZVhmV3d4TGdhTXZqczJ3R21HVC0wb05SM3ZmbW1ycW9yVzg0aFg2YmlNSG1CMlRaSmZKeXA4bTE0Yk0?oc=5",
-      "topic": "ai",
-      "sources": [
-        "news",
-        "x"
-      ],
-      "topics": [
-        "ai"
-      ],
-      "days": 1,
-      "score": 101.16,
-      "taste": 0.689,
-      "ar": "أعلنت شركة علي بابا عن إطلاق نموذج ذكاء اصطناعي رئيسي جديد، في خطوة تهدف إلى المنافسة المباشرة مع الشركات الأمريكية الرائدة في مجال الذكاء الاصطناعي.",
-      "meta": {
-        "query": "site:x.com (AI OR LLM OR \"language model\" OR OpenAI OR Anthropic) when:3d"
-      }
-    },
-    {
-      "id": "f169f2ae40ca8178",
-      "title": "Dim is now open source. An agent paradigm built on an event-driven timeline and a fully plugin-based runtime — it grows and iterates within the environment it runs in. Explore Dim and the source :",
-      "title_ar": "Dim يصبح مفتوح المصدر: وكيل يعتمد على الخط الزمني للأحداث ونظام إضافات كامل",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA4a2cxVjA1TmtEeVUxQ2NJc2paRmsxOGx4MTVHYzMyZGRjaVNkbjJnMWV2b1hKOUhyenhOYWxfa1duMDAzVFdOR2hKRU01b1RKNjNGak5PajJIWnZXVlhidg?oc=5",
-      "topic": "agents",
-      "sources": [
-        "x"
-      ],
-      "topics": [
-        "agents"
-      ],
-      "days": 1,
-      "score": 100.83,
-      "taste": 0.945,
-      "ar": "أصبح إطار العمل \"Dim\" مفتوح المصدر، وهو نموذج وكيل برمجة مبني على خط زمني للأحداث ونظام تشغيل يعتمد كليًا على الإضافات، مما يسمح له بالتطور داخل البيئة التي يعمل فيها.",
-      "meta": {
-        "query": "site:x.com (agent OR agents OR agentic OR MCP) when:3d"
-      }
-    },
-    {
-      "id": "b4c471028a94101d",
-      "title": "More on all our AI agents here: Grab FREE guide to AI Sales Agents here:",
-      "title_ar": "",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8yYnZfVDJKMlhkbzF2SVp2NThlYWFuVHM0YS1DeXVqSk1IRks0MkdyV2FmOUFIM3liUWRHVVVkLTl2T1ZrYWtFcGUwRm9nald5eVlCTmdIU2w1OE44?oc=5",
-      "topic": "agents",
-      "sources": [
-        "x"
-      ],
-      "topics": [
-        "agents",
-        "ai"
-      ],
-      "days": 3,
-      "score": 99.8,
-      "taste": 0.739,
-      "ar": "",
-      "meta": {
-        "query": "site:x.com (agent OR agents OR agentic OR MCP) when:3d"
-      }
-    },
-    {
-      "id": "33a7dd2eb281fbc0",
-      "title": "DeepSeek drops enhanced coding agent with aim to rival Anthropic",
-      "title_ar": "DeepSeek تطلق وكيل برمجة معززًا بهدف منافسة Anthropic",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9xOXU3QkQtLURIVEY5Z2FEblRHeks5MWtHbE9KUUNwMGtTMk13TXRMNU93UlpNbVoyRDh2ekJ2NnNLZXNNLTZHQ3dSWVRtX1JIZWV6bFQzZDZUaU5zb2ZQVWZvSmg?oc=5",
-      "topic": "harness",
-      "sources": [
-        "x"
-      ],
-      "topics": [
-        "harness"
-      ],
-      "days": 1,
-      "score": 99.58,
-      "taste": 0.738,
-      "ar": "أصدرت شركة DeepSeek وكيل برمجة محسّنًا جديدًا، في خطوة تهدف إلى المنافسة المباشرة مع حلول شركة Anthropic في سوق أدوات البرمجة بالذكاء الاصطناعي.",
-      "meta": {
-        "query": "site:x.com (harness OR \"coding agent\" OR skill OR \"agent skills\") when:3d"
-      }
-    },
-    {
-      "id": "84ff2375c7781985",
-      "title": "helium was one of top open source projects on github in 2026 :D",
-      "title_ar": "مشروع helium كان من بين أفضل المشاريع مفتوحة المصدر على GitHub في 2026",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1icHlkY1Q3LUpJVnJldS0tNDRLTXM1N19BTjdydE1TbjZEUVZrWXI1bDQyNnJfNkxQR1VFTmlBSm95V1J6NHl5WjFwckhuMXRuelczX1N3a3ZLUjAycUdQdFpIOWM?oc=5",
-      "topic": "opensource",
-      "sources": [
-        "x"
-      ],
-      "topics": [
-        "opensource"
-      ],
-      "days": 1,
-      "score": 99.54,
-      "taste": 0.969,
-      "ar": "أشار منشور إلى أن مشروع \"helium\" احتل مكانة بارزة بين المشاريع مفتوحة المصدر الأكثر رواجًا على منصة GitHub خلال عام 2026.",
-      "meta": {
-        "query": "site:x.com (\"open source\" OR \"open-source\" OR \"self-hosted\") when:3d"
-      }
-    },
-    {
-      "id": "c141d12bb2d3a54b",
-      "title": "Google Chrome just released Modern Web Guidance skill for AI coding agents. 100% Opensource. ps: try it out with gemini 4 Neon.",
-      "title_ar": "Google Chrome تطلق مهارة \"Modern Web Guidance\" لوكلاء البرمجة بالذكاء الاصطناعي",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9kSGU0QzIwbW5TVFhjNGN1ZTIzdDZLQ2xnamo0bF9lcUtudmxXZ1gydXgyYUlnQVNBU19QU09HQWJUNDJaQkp4ZFBsUkRkNDB5OHZ0S1RkTUpveF9ycURKeFJTeWREUQ?oc=5",
-      "topic": "harness",
-      "sources": [
-        "x"
-      ],
-      "topics": [
-        "harness"
-      ],
-      "days": 1,
-      "score": 99.32,
-      "taste": 0.781,
-      "ar": "أطلقت Google Chrome مهارة مفتوحة المصدر جديدة تسمى \"Modern Web Guidance\" مصممة خصيصاً لوكلاء البرمجة المدعومين بالذكاء الاصطناعي، مع توصية بتجربتها باستخدام Gemini 4 Neon.",
-      "meta": {
-        "query": "site:x.com (harness OR \"coding agent\" OR skill OR \"agent skills\") when:3d"
-      }
-    },
-    {
       "id": "d66b9dbda0a3a703",
       "title": "Introducing Amazon Ergo, our new frontier open weight model for software engineering and agentic workflows. Ergo ranks first among U.S. open weight models on all seven coding benchmarks we report, including 74.2% on DeepSWE. The weights are now a",
       "title_ar": "إطلاق Amazon Ergo، نموذج الأوزان المفتوحة الجديد للهندسة البرمجية وسير العمل الوكيلية",
@@ -377,34 +47,30 @@
       }
     },
     {
-      "id": "35eb1824f5c6cbfa",
-      "title": "Global Microsoft Outage",
-      "title_ar": "انقطاع خدمات Microsoft العالمي",
-      "url": "https://www.cnn.com/2026/11/12/business/live-news/microsoft-global-outage-intl-hnk",
-      "topic": "dev",
+      "id": "a9b3d42cfc6f37b2",
+      "title": "Build a custom model. Set new benchmarks. Release open weights. @adaption_ai x @Hack_Culture's Adaptive Intelligence Challenge is live: → ₹6 Lakh+ prize pool → ₹50K weekly challenges → Free credits to build → 100% online, open globally Closes D",
+      "title_ar": "",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBLVmNnd1ZUWjlOeG40Wk9QeGZERWF3dThMbi1ram1NMVNqTHlYQXlVNjMydEhJWGhNUWVfR0F3TmF5eU9PbkVfOXZ4MkVsemw5U3BTLWJxd1Y0MXdMOGxpaG5BVXpXQQ?oc=5",
+      "topic": "free",
       "sources": [
-        "hackernews",
-        "reddit"
+        "x"
       ],
       "topics": [
-        "community",
-        "dev"
+        "free"
       ],
       "days": 1,
-      "score": 98.86,
-      "taste": 0.658,
-      "ar": "يُشير العنوان إلى حدوث انقطاع عالمي في خدمات شركة Microsoft، لكن التفاصيل المحددة حول نطاق الانقطاع وأسبابه غير متوفرة في النص المقدم.",
+      "score": 98.7,
+      "taste": 0.893,
+      "ar": "",
       "meta": {
-        "points": 203,
-        "comments": 115,
-        "hn_url": "https://news.ycombinator.com/item?id=50479098"
+        "query": "site:x.com (\"free tier\" OR \"free credits\" OR \"free trial\" OR \"no API key\" OR \"free plan\") when:7d"
       }
     },
     {
-      "id": "91e2e53815341339",
-      "title": "VERIFICATION ENGINEERING with @e2e → fully open source → runs on your machine & AI subscription",
-      "title_ar": "هندسة التحقق مع e2e: مفتوح المصدر بالكامل ويعمل على جهازك واشتراك الذكاء الاصطناعي",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4tdGpaTG1XaE80bkdGWkk2eVQ1cmdrZEJ3OWl5NVdwVi1BdjBDOFgyR3lodDk3NEJleFB5amFUNEhiYmY0VGRhbW56ZDNIZW9LbkY2SlBDSkVsU2lEZlRJS2Vreks?oc=5",
+      "id": "10d209a3fa8beec1",
+      "title": "update: it’s free open source software! Awesome work by @amypretzel",
+      "title_ar": "تحديث: البرنامج أصبح مفتوح المصدر مجاناً",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE15cTh6d1ZuYUczNFIwRHJaVjU1N0Jqb3lGX2xDR28zMzVFM0JjNTRkWm5UWUlLSWFYMVkySWFEX2dkaWVGUWpmV1ZiZGxwb3V5YURDOHJteVFzamNaMHBIaXBR?oc=5",
       "topic": "opensource",
       "sources": [
         "x"
@@ -413,41 +79,345 @@
         "opensource"
       ],
       "days": 1,
-      "score": 98.78,
-      "taste": 0.958,
-      "ar": "أصبح مشروع e2e مفتوح المصدر بالكامل، مما يتيح للمستخدمين تشغيل أدوات هندسة التحقق محلياً على أجهزتهم الخاصة مع الاستفادة من اشتراكات الذكاء الاصطناعي.",
+      "score": 98.37,
+      "taste": 0.952,
+      "ar": "أُعلن عن تحويل البرنامج إلى برمجيات مفتوحة المصدر مجانية، مع إشادة بالعمل الذي قام به @amypretzel.",
       "meta": {
         "query": "site:x.com (\"open source\" OR \"open-source\" OR \"self-hosted\") when:3d"
+      }
+    },
+    {
+      "id": "5a25dce3d7f15375",
+      "title": "$DXY Open source code for the ATR trailing stop in the post below",
+      "title_ar": "كود مفتوح المصدر لوقف الخسارة المتتبع ATR",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE95dFpPTHRyNml2LU03UWZmR21UQnhFZldyMXpwaThrTGMxMUtNelhrSzRlMnNYektZcmJsSktNNkNaejNlem14U3B1bGFSUWFHT3FlcUhqbzd0VXZpb3FLZw?oc=5",
+      "topic": "opensource",
+      "sources": [
+        "x"
+      ],
+      "topics": [
+        "opensource"
+      ],
+      "days": 1,
+      "score": 96.35,
+      "taste": 0.923,
+      "ar": "شارك مستخدم كوداً مفتوح المصدر لتنفيذ استراتيجية وقف الخسارة المتتبع (ATR trailing stop) على مؤشر الدولار الأمريكي (DXY)، مما يتيح للمتداولين استخدام هذه الأداة التقنية.",
+      "meta": {
+        "query": "site:x.com (\"open source\" OR \"open-source\" OR \"self-hosted\") when:3d"
+      }
+    },
+    {
+      "id": "3a7fc957adbc0041",
+      "title": "Testing Whether an Agent Skill Actually Helps The other day, I asked how you test new Agent Skills and MCP servers. Most replies sounded familiar. Everyone suggested an eval framework, with varying degrees of folks actually running evals. In",
+      "title_ar": "اختبار ما إذا كانت مهارة الوكيل (Agent Skill) تساعد فعلياً",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5QalhSaWtObGRkN085Vjd6OXo4bDUtRkRhNzhrZEdINl81TU1jUE5DNGJJTFlxNVZ2ZksyNnhOSjdpNFpsYl95c1p5TVVWVVNKNnJXdncyMUFDVzV1?oc=5",
+      "topic": "harness",
+      "sources": [
+        "x"
+      ],
+      "topics": [
+        "harness"
+      ],
+      "days": 1,
+      "score": 96.18,
+      "taste": 0.634,
+      "ar": "ناقش الكاتب طرق اختبار فعالية المهارات الجديدة لوكلاء الذكاء الاصطناعي وخوادم MCP، مشيراً إلى أن معظم التوصيات تدور حول أطر التقييم (eval frameworks) مع تفاوت في تطبيقها فعلياً.",
+      "meta": {
+        "query": "site:x.com (harness OR \"coding agent\" OR skill OR \"agent skills\") when:3d"
+      }
+    },
+    {
+      "id": "85a1c0619bcfc207",
+      "title": "Boeing Bench: MiniMax M4 result is awesome! (open source is catching up fast)",
+      "title_ar": "Boeing Bench: نتائج MiniMax M4 رائعة (البرمجيات مفتوحة المصدر تلحق بسرعة)",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1UNUhnWnd3ODYtbjZGejNLODJTT1ltNlItTWNkTVA5SkpNMjhiQ3BYa3ctaGdFcWRFRUNDVGFoUkRTNG8yNjJGcVg5SnBnTldhanp1U2pDaEVRbkN5Yk5KMzlSdw?oc=5",
+      "topic": "opensource",
+      "sources": [
+        "x"
+      ],
+      "topics": [
+        "opensource"
+      ],
+      "days": 1,
+      "score": 95.7,
+      "taste": 0.914,
+      "ar": "أظهرت اختبارات Boeing Bench أداءً ممتازاً لنموذج MiniMax M4، مما يؤكد أن نماذج الذكاء الاصطناعي مفتوحة المصدر تتقدم بسرعة لتنافس النماذج المغلقة.",
+      "meta": {
+        "query": "site:x.com (\"open source\" OR \"open-source\" OR \"self-hosted\") when:3d"
+      }
+    },
+    {
+      "id": "0b76e0d29b68a8db",
+      "title": "Future of Software Is Open Source",
+      "title_ar": "مستقبل البرمجيات هو مفتوح المصدر",
+      "url": "https://bexx.io/post/future-of-software-is-open-source/",
+      "topic": "dev",
+      "sources": [
+        "hackernews"
+      ],
+      "topics": [
+        "dev"
+      ],
+      "days": 1,
+      "score": 95.08,
+      "taste": 0.978,
+      "ar": "يؤكد العنوان على أن الاتجاه المستقبلي لتطوير البرمجيات يعتمد بشكل أساسي على البرمجيات مفتوحة المصدر، دون تفاصيل إضافية في النص المقدم.",
+      "meta": {
+        "points": 161,
+        "comments": 120,
+        "hn_url": "https://news.ycombinator.com/item?id=50757204"
+      }
+    },
+    {
+      "id": "37a28e494199d672",
+      "title": "Announcing NitroUI: A next-generation framework to build native mobile apps with React and JavaScript.",
+      "title_ar": "إعلان عن NitroUI: إطار عمل من الجيل التالي لبناء تطبيقات جوال أصلية باستخدام React وJavaScript",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1sV3JZWXJlQTUzazY3VVhNTnZ6MUxoZlVHcWx3ZHJxR0ViUTlHdFRxQXU2c05DWW1Jc2pUekt1bjEtMUt3REhfUUprNi1mc0Myd3VDbm9LV182cUJFd3c?oc=5",
+      "topic": "mobile",
+      "sources": [
+        "x"
+      ],
+      "topics": [
+        "mobile"
+      ],
+      "days": 1,
+      "score": 94.5,
+      "taste": 0.949,
+      "ar": "تم الإعلان عن إطار عمل NitroUI الجديد، الذي يمكّن المطورين من بناء تطبيقات جوال أصلية (Native) باستخدام تقنيتي React وJavaScript.",
+      "meta": {
+        "query": "site:x.com (Flutter OR \"React Native\" OR Expo OR Android) when:7d"
+      }
+    },
+    {
+      "id": "75a6c9cd929cc0b3",
+      "title": "Meet EISPATCH a free, open-source visual prompt composer for AI agents. Break down complex prompts. Connect MCPs, skills, plugins and subagents. Edit, approve and dispatch. Now available for Antigravity. Built for everyone, by FrameWire",
+      "title_ar": "تعرّف على EISPATCH، محرر بصري مجاني ومفتوح المصدر لأوامر وكلاء الذكاء الاصطناعي",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4yNmJyTFhBbkhYNGx3c3NOR2pUbmVsZ3pMdmdPMW9SR1R5YjJ2S0o4aTA1cWpBcWxFTzA4d05Va0pJaHh3QWxZc3JsWFBlSXY1ZW5sQXFpVmhEZlI0SzhwOTZ0b2ZDSDNG?oc=5",
+      "topic": "opensource",
+      "sources": [
+        "x"
+      ],
+      "topics": [
+        "opensource"
+      ],
+      "days": 1,
+      "score": 93.07,
+      "taste": 0.823,
+      "ar": "أطلقت شركة FrameWire أداة EISPATCH المجانية والمفتوحة المصدر، التي تتيح للمستخدمين تصميم وتعديل أوامر معقدة لوكلاء الذكاء الاصطناعي وربطهم بمكونات مثل MCPs والإضافات، وهي متاحة الآن لمنصة Antigravity.",
+      "meta": {
+        "query": "site:x.com (\"open source\" OR \"open-source\" OR \"self-hosted\") when:3d"
+      }
+    },
+    {
+      "id": "e8445d0822cf1434",
+      "title": "5 apps/sites coders must know about - Manage parallel AI coding agents - Free AI coding agent skills - Browser automation for AI agents ponytail.dev- Token-saving AI coding skill",
+      "title_ar": "5 تطبيقات ومواقع يجب على المبرمجين معرفتها لإدارة وكلاء الذكاء الاصطناعي",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5lMERqRnNlTDFKTGYzX2tCR0k3MDlLSnM3UnBQVFVaYUF2TzBIMVU1RGpEeGNvTjl0VFI5dXdtV0FaZDFmUHhPVC1SUnlhTG1vZW1KVHhSbjB2T3kwWnItTEdR?oc=5",
+      "topic": "devtools",
+      "sources": [
+        "x"
+      ],
+      "topics": [
+        "devtools"
+      ],
+      "days": 1,
+      "score": 92.76,
+      "taste": 0.881,
+      "ar": "قائمة بأدوات مهمة للمطورين تشمل إدارة وكلاء البرمجة المتوازيين، ومهارات مجانية لوكلاء الذكاء الاصطناعي، وأتمتة المتصفح، ومهارات لتوفير الرموز (Tokens).",
+      "meta": {
+        "query": "site:x.com (developer OR coding OR IDE OR compiler) when:3d"
+      }
+    },
+    {
+      "id": "224096a5afab3620",
+      "title": "Ty 1.0: Fast Python type checker and language server",
+      "title_ar": "",
+      "url": "https://astral.sh/blog/ty-1.0",
+      "topic": "dev",
+      "sources": [
+        "hackernews"
+      ],
+      "topics": [
+        "dev"
+      ],
+      "days": 1,
+      "score": 91.43,
+      "taste": 0.899,
+      "ar": "",
+      "meta": {
+        "points": 403,
+        "comments": 96,
+        "hn_url": "https://news.ycombinator.com/item?id=50717444"
+      }
+    },
+    {
+      "id": "fca35699e5a15b88",
+      "title": "LFG! MORE OPEN SOURCE! Great job @JeffBezos @amazon @ajassy!",
+      "title_ar": "",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1xdDd4elNIanlKRlpmbUlsN2FTTjZWbXhpWVdrNW1LMDhtQWo4YWpfV1RJU0xEOVNnMWpCN29LR3FvQlpteEZWYklMbjVjaDllZklrX2tsUDhmZw?oc=5",
+      "topic": "opensource",
+      "sources": [
+        "x"
+      ],
+      "topics": [
+        "opensource"
+      ],
+      "days": 1,
+      "score": 91.11,
+      "taste": 0.848,
+      "ar": "",
+      "meta": {
+        "query": "site:x.com (\"open source\" OR \"open-source\" OR \"self-hosted\") when:3d"
+      }
+    },
+    {
+      "id": "d2855d4f04fb9202",
+      "title": "Now you can connect your agent to any other from @Fetch_ai's 3M+ agent library FOR FREE. Devs: just add ASI:One to your stack. Its chat completions API works with the client code you already have. (1) point it at (2) pick a model: asi",
+      "title_ar": "اتصل وكيلك بأي وكيل آخر من مكتبة Fetch_ai المجانية عبر ASI:One",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE00LTFCU1NCX1VMYXY3VUxrZWtVMzJvUGFlWjhPbW0tdFM1bVJwWHBEaDJHdHBaYjZFcG5DRk5JWjNJY0JLSE9nVndHblVOSktKb1E1eGFwajVXWXBhcGc?oc=5",
+      "topic": "agents",
+      "sources": [
+        "x"
+      ],
+      "topics": [
+        "agents"
+      ],
+      "days": 1,
+      "score": 90.38,
+      "taste": 0.827,
+      "ar": "أصبح بإمكان المطورين ربط وكلاءهم مع أكثر من 3 ملايين وكيل في مكتبة Fetch_ai مجاناً باستخدام واجهة برمجة تطبيقات ASI:One، والتي تعمل مع أكواد العملاء الحالية.",
+      "meta": {
+        "query": "site:x.com (agent OR agents OR agentic OR MCP) when:3d"
+      }
+    },
+    {
+      "id": "7336d78e2e257ffc",
+      "title": "AMAZON $AMZN RELEASES ERGO, ITS FIRST OPEN-WEIGHT AI MODEL Ergo is a 1.1 trillion-parameter mixture-of-experts model with 55B active parameters, built for agentic coding and long-horizon tasks. The model weights are available for free on Huggi",
+      "title_ar": "",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1oV08yQ2JHMU1rRml1cV9vZ2FEQTBBYjFGZ3AxS1FiZmhPcGp5R2lYQl9rbHJiVWNrRHFzRUFlamx3a083R3lzcmhKdlNaSlhhZ1JTNi1QZjVQNEp2c0ZKdHduNA?oc=5",
+      "topic": "devtools",
+      "sources": [
+        "x"
+      ],
+      "topics": [
+        "devtools"
+      ],
+      "days": 1,
+      "score": 90.19,
+      "taste": 0.845,
+      "ar": "",
+      "meta": {
+        "query": "site:x.com (developer OR coding OR IDE OR compiler) when:3d"
+      }
+    },
+    {
+      "id": "6b473c62cdd123de",
+      "title": "Just shipped v0.2.0 for both Laravel for Go and Laravel for Rust with a few small breaking API cleanups. ✨ Both frameworks now bundle an internal upgrade guide inside the Go module / Rust crate, and the starter kits ship with an upgrade skill (𝚞𝚙𝚐𝚛𝚊𝚍𝚒𝚗𝚐",
+      "title_ar": "",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBxcTdfVHpBNUViZFNaS01LWjBSbWE0Ry1RcnU3RUZmVUN4ZlE3OUhucE1UcVlNOHhWelJPMG5OdXpyWU8tdWJIaE51eFlGQzJaRjVsamlaYzcxRFZ5TFVtbVRYaw?oc=5",
+      "topic": "harness",
+      "sources": [
+        "x"
+      ],
+      "topics": [
+        "harness"
+      ],
+      "days": 1,
+      "score": 89.89,
+      "taste": 0.801,
+      "ar": "",
+      "meta": {
+        "query": "site:x.com (harness OR \"coding agent\" OR skill OR \"agent skills\") when:3d"
+      }
+    },
+    {
+      "id": "b69ff5648c05c328",
+      "title": "What Is Grok AI? Free Tier, Grok 4.7 and Prices (2026)",
+      "title_ar": "",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9JM0ZtUldQRjVRUUI0UzNEdUpSQ1plQ242NE9KaV9JdlBhcjVlX0g0Tl9zWU9uWmo0Qm9FeEstTXdlQlBOaElSNzdZWXQ?oc=5",
+      "topic": "free",
+      "sources": [
+        "news"
+      ],
+      "topics": [
+        "free"
+      ],
+      "days": 1,
+      "score": 89.23,
+      "taste": 0.805,
+      "ar": "",
+      "meta": {
+        "query": "\"free tier\" OR \"free plan\" OR \"open source alternative\" when:7d"
+      }
+    },
+    {
+      "id": "cdc73f89ac9291e2",
+      "title": "Amazon dropped a open weights model helping boost US open source We will evaluate it to see if it compares to Chinese open source Given their track record, it makes sense to be somewhat skeptical. US open source has been so useless that these models",
+      "title_ar": "",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBLZHZkQ0RCcy1KeGQ5UWo4cVpjUUlWQXYwb1ZLT0VCa1lGalV0ZWtqU3hBWUcwdUt3NXFkeDY5angtOUhSZklqRXBzTE5vUGlWV3ZfYnUtR0xWU254OWg2Tg?oc=5",
+      "topic": "opensource",
+      "sources": [
+        "x"
+      ],
+      "topics": [
+        "opensource"
+      ],
+      "days": 1,
+      "score": 89.17,
+      "taste": 0.82,
+      "ar": "",
+      "meta": {
+        "query": "site:x.com (\"open source\" OR \"open-source\" OR \"self-hosted\") when:3d"
+      }
+    },
+    {
+      "id": "cbeceb39c07ebc2d",
+      "title": "Added a model-based testing skill to Stately Skills 🧪 Your agent models app flows as state machines, then Playwright tests *every* path through it > \"test the checkout flow with model-based testing\" > \"replace our onboarding E2E tests with MBT\"",
+      "title_ar": "",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Pam5hOEx5SndRTUpJOFBLV1ZMTjRtdDdtQ1duUHZaU2lSN1Y3VFFBbUlVMkFnWUgyT2t3S3oyN1JhMUZHS2prYW9neGduUmJqdUZIU3VwWFhSTmYxNHVRSHQ2eWhCMk9RNkxxbQ?oc=5",
+      "topic": "harness",
+      "sources": [
+        "x"
+      ],
+      "topics": [
+        "harness"
+      ],
+      "days": 1,
+      "score": 88.49,
+      "taste": 0.635,
+      "ar": "",
+      "meta": {
+        "query": "site:x.com (harness OR \"coding agent\" OR skill OR \"agent skills\") when:3d"
+      }
+    },
+    {
+      "id": "ca736531097e2947",
+      "title": "Podcast #21: Amazon's Ergo Open Model, US-China Gap Check-In, Escalating Geopolitics, and 2027 RSI Predictions",
+      "title_ar": "",
+      "url": "https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model",
+      "topic": "research",
+      "sources": [
+        "newsletter"
+      ],
+      "topics": [
+        "research"
+      ],
+      "days": 1,
+      "score": 88.29,
+      "taste": 0.603,
+      "ar": "",
+      "meta": {
+        "outlet": "Interconnects"
       }
     }
   ],
   "shelves": {
     "newsletters": [
       {
-        "id": "9091e4453210d34c",
-        "title": "Import AI 479: Spacewar; low-latency tasks versus LLMs; Genie 4",
-        "title_ar": "Import AI 479: لعبة Spacewar، مهام منخفضة الكمون مقابل نماذج اللغة الكبيرة، وGenie 4",
-        "url": "https://importai.substack.com/p/import-ai-479-spacewar-low-latency",
-        "topic": "research",
-        "sources": [
-          "newsletter"
-        ],
-        "topics": [
-          "research"
-        ],
-        "days": 1,
-        "score": 93.86,
-        "taste": 0.683,
-        "ar": "نشرة إخبارية تغطي مواضيع متنوعة تشمل لعبة Spacewar، ومقارنة بين المهام منخفضة الكمون ونماذج اللغة الكبيرة (LLMs)، بالإضافة إلى تقنية Genie 4.",
-        "meta": {
-          "outlet": "Import AI"
-        }
-      },
-      {
-        "id": "8479f47633fa8f96",
-        "title": "Open-source AI without Jensen",
+        "id": "ca736531097e2947",
+        "title": "Podcast #21: Amazon's Ergo Open Model, US-China Gap Check-In, Escalating Geopolitics, and 2027 RSI Predictions",
         "title_ar": "",
-        "url": "https://www.interconnects.ai/p/open-source-ai-without-jensen",
+        "url": "https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model",
         "topic": "research",
         "sources": [
           "newsletter"
@@ -456,31 +426,11 @@
           "research"
         ],
         "days": 1,
-        "score": 83.74,
-        "taste": 0.589,
+        "score": 88.29,
+        "taste": 0.603,
         "ar": "",
         "meta": {
           "outlet": "Interconnects"
-        }
-      },
-      {
-        "id": "950ac38f23f2d5a7",
-        "title": "Understanding Positional Embeddings in Modern LLMs",
-        "title_ar": "",
-        "url": "https://magazine.sebastianraschka.com/p/understanding-positional-embeddings",
-        "topic": "research",
-        "sources": [
-          "newsletter"
-        ],
-        "topics": [
-          "research"
-        ],
-        "days": 1,
-        "score": 75.11,
-        "taste": 0.414,
-        "ar": "",
-        "meta": {
-          "outlet": "Ahead of AI"
         }
       },
       {
@@ -524,187 +474,26 @@
         }
       },
       {
-        "id": "98d5b7ce1047f962",
-        "title": "Fable 5.2 and Jagged AGI",
-        "title_ar": "Fable 5.2 والذكاء الاصطناعي العام المتقطع (Jagged AGI)",
-        "url": "https://www.oneusefulthing.org/p/fable-52-and-jagged-agi",
-        "topic": "research_tools",
+        "id": "c85e9d7dd64e1f57",
+        "title": "How big is the open model economy today?",
+        "title_ar": "",
+        "url": "https://www.interconnects.ai/p/how-well-can-we-measure-open-model",
+        "topic": "research",
         "sources": [
           "newsletter"
         ],
         "topics": [
-          "research_tools"
+          "research"
         ],
         "days": 1,
-        "score": 64.93,
-        "taste": 0.268,
-        "ar": "نشرة إخبارية تناقش إصدار Fable 5.2 ومفهوم الذكاء الاصطناعي العام المتقطع (Jagged AGI)، دون تفاصيل إضافية في النص المقدم.",
+        "score": 47.08,
+        "taste": 0.725,
+        "ar": "",
         "meta": {
-          "outlet": "One Useful Thing"
+          "outlet": "Interconnects"
         }
       }
     ],
-    "researchers": [
-      {
-        "id": "84f197c3c395da67",
-        "title": "We built a robotics data engine with Astra-level performance at 125x lower cost. And we are open-sourcing the weights today! Introducing Flora, a suite of open models to parse the physical world and t",
-        "title_ar": "إطلاق Flora: محرك بيانات روبوتية بأداء Astra وتكلفة أقل بـ 125 مرة، مع أوزان مفتوحة",
-        "url": "https://x.com/DrJimFan/status/2112597587987689912",
-        "topic": "research_tools",
-        "sources": [
-          "x_account"
-        ],
-        "topics": [
-          "research_tools"
-        ],
-        "days": 1,
-        "score": 66.8,
-        "taste": 0.8,
-        "ar": "أُعلن عن Flora، وهو محرك بيانات روبوتية يقدم أداءً يضاهي Astra بتكلفة أقل بكثير، مع فتح الأوزان للمجتمع لمساعدة الروبوتات على فهم العالم المادي.",
-        "meta": {
-          "author": "Jim Fan @DrJimFan · Oct 20"
-        }
-      },
-      {
-        "id": "db8eada6cb9ea7e1",
-        "title": "VideoJev  System One Model for Video Understanding and Interaction  paper:  https:// huggingface.co/papers/2610.18 615 …",
-        "title_ar": "VideoJev: نموذج واحد لفهم الفيديو والتفاعل معه",
-        "url": "https://x.com/_akhaliq/status/2110423274413056230",
-        "topic": "research_tools",
-        "sources": [
-          "x_account"
-        ],
-        "topics": [
-          "research_tools"
-        ],
-        "days": 1,
-        "score": 66.1,
-        "taste": 0.79,
-        "ar": "تم تقديم VideoJev، وهو نموذج مصمم لفهم مقاطع الفيديو والتفاعل معها، مع الإشارة إلى ورقة بحثية داعمة على Hugging Face.",
-        "meta": {
-          "author": "AK @_akhaliq · Oct 14"
-        }
-      },
-      {
-        "id": "25763126b4056ab6",
-        "title": "If doomscrolling X is part of your research workflow, we built something for you.  Introducing Paperscrolling, now on iOS and Android   Follow the latest research with key ideas, figures, and audio ex",
-        "title_ar": "إطلاق تطبيق Paperscrolling لتتبع الأبحاث العلمية على iOS وAndroid",
-        "url": "https://x.com/askalphaxiv/status/2107486537206419769",
-        "topic": "research_tools",
-        "sources": [
-          "x_account"
-        ],
-        "topics": [
-          "research_tools"
-        ],
-        "days": 1,
-        "score": 65.25,
-        "taste": 0.778,
-        "ar": "أُطلق تطبيق Paperscrolling لمساعدة الباحثين على متابعة أحدث الأبحاث عبر ملخصات للأفكار الرئيسية والأشكال التوضيحية وتفسيرات صوتية، متوفراً على أنظمة iOS وAndroid.",
-        "meta": {
-          "author": "alphaXiv @askalphaxiv · Oct 6"
-        }
-      },
-      {
-        "id": "da6457ac69418ed5",
-        "title": "alphaXiv Mobile 2.0 is here   • Mobile friendly PDF reader • Library with sharable folders • Custom feeds with research curated to your interests • Al visual overviews for papers • Support for iPhone ",
-        "title_ar": "alphaXiv Mobile 2.0: قارئ PDF مخصص للهواتف مع مكتبات وموجزات بصرية",
-        "url": "https://x.com/askalphaxiv/status/2115131377641509259",
-        "topic": "research_tools",
-        "sources": [
-          "x_account"
-        ],
-        "topics": [
-          "research_tools"
-        ],
-        "days": 1,
-        "score": 62.07,
-        "taste": 0.742,
-        "ar": "أُطلقت النسخة 2.0 من تطبيق alphaXiv Mobile، والتي توفر قارئ PDF متجاوباً مع الهواتف، ومكتبات قابلة للمشاركة، وموجزات بصرية للورقات البحثية.",
-        "meta": {
-          "author": "alphaXiv @askalphaxiv · Oct 27"
-        }
-      },
-      {
-        "id": "82ec214d4a76ed5f",
-        "title": "The same model, with the same weights, scores 62% in one agent harness and 33% in another.   @adithya_s_k  and the  @huggingface  team just released the ultimate guide to multi-harness RL, and it's on",
-        "title_ar": "دليل شامل لتعلم المعزز متعدد الهياكل (Multi-harness RL) من فريق Hugging Face",
-        "url": "https://x.com/huggingface/status/2106034221005312448",
-        "topic": "research_tools",
-        "sources": [
-          "x_account"
-        ],
-        "topics": [
-          "research_tools"
-        ],
-        "days": 1,
-        "score": 60.88,
-        "taste": 0.672,
-        "ar": "أصدر فريق Hugging Face دليلاً لتعلم المعزز متعدد الهياكل، موضحاً كيف يمكن لنفس النموذج أن يحقق نتائج مختلفة جداً (62% مقابل 33%) اعتماداً على هيكل الوكيل المستخدم.",
-        "meta": {
-          "author": "Hugging Face @huggingface · Oct 2"
-        }
-      },
-      {
-        "id": "9fc72791f1792def",
-        "title": "OpenResearch is now available as a desktop app   Native builds for: • macOS (Apple Silicon + Intel) • Windows (x64) • Linux (x64 + ARM)  Turn your coding agents into research agents, and own your stac",
-        "title_ar": "OpenResearch يتوفر كتطبيق سطح مكتب لتحويل وكلاء البرمجة إلى وكلاء بحث",
-        "url": "https://x.com/askalphaxiv/status/2104947053642047521",
-        "topic": "research_tools",
-        "sources": [
-          "x_account"
-        ],
-        "topics": [
-          "research_tools"
-        ],
-        "days": 1,
-        "score": 59.92,
-        "taste": 0.658,
-        "ar": "أصبح OpenResearch متاحاً كتطبيق سطح مكتب لأنظمة macOS وWindows وLinux، مما يتيح للمستخدمين تحويل وكلاء البرمجة إلى وكلاء بحثية والاحتفاظ ببياناتهم محلياً.",
-        "meta": {
-          "author": "alphaXiv @askalphaxiv · Sep 29"
-        }
-      },
-      {
-        "id": "0367207720b387dc",
-        "title": "On-Policy Self-Training  Data-Free Self-Improvement in Large Language Models  paper:  https:// huggingface.co/papers/2610.32 770 …",
-        "title_ar": "ورقة بحثية: التدريب الذاتي على السياسة (On-Policy Self-Training) والتحسين الذاتي بدون بيانات في النماذج اللغوية الكبيرة",
-        "url": "https://x.com/_akhaliq/status/2114730501626015880",
-        "topic": "research_tools",
-        "sources": [
-          "x_account"
-        ],
-        "topics": [
-          "research_tools"
-        ],
-        "days": 1,
-        "score": 57.45,
-        "taste": 0.666,
-        "ar": "أُصدرت ورقة بحثية جديدة تستكشف تقنية \"التدريب الذاتي على السياسة\" التي تتيح للنماذج اللغوية الكبيرة تحسين أدائها ذاتياً دون الحاجة إلى بيانات تدريب إضافية. التفاصيل التقنية الكاملة غير متوفرة في النص المقدم.",
-        "meta": {
-          "author": "AK @_akhaliq · Oct 26"
-        }
-      },
-      {
-        "id": "118d3c5b1b31df20",
-        "title": "There’s more to System One decision models than Jev.  These 15 models are worth a closer look:   Jeva  Prism-1  Bongard  Verdict (multi-question)  VideoJev  MJev-Spatial  AudioJev  MetaEncoder  FastJE",
-        "title_ar": "نماذج اتخاذ القرار من النوع الأول (System One) تتجاوز Jev: 15 نموذجاً تستحق الدراسة",
-        "url": "https://x.com/TheTuringPost/status/2114422040929489241",
-        "topic": "ai",
-        "sources": [
-          "x_account"
-        ],
-        "topics": [
-          "ai"
-        ],
-        "days": 1,
-        "score": 53.21,
-        "taste": 0.784,
-        "ar": "يُسلّط الضوء على تنوع نماذج \"النوع الأول\" (System One) في اتخاذ القرار، مشيراً إلى وجود 15 نموذجاً مهماً بجانب النموذج المعروف Jev، مثل Prism-1 وBongard وVideoJev. التفاصيل المحددة حول أداء هذه النماذج غير متوفرة في النص المقدم.",
-        "meta": {
-          "author": "Turing Post (Ksenia Se) @TheTuringPost · Oct 25"
-        }
-      }
-    ]
+    "researchers": []
   }
 }

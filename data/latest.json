@@ -1,341 +1,338 @@
 {
-  "generated_at": "2026-12-02T00:37:41.426325+00:00",
-  "fetched": 736,
+  "generated_at": "2026-12-04T14:09:25.267282+00:00",
+  "fetched": 815,
   "stories": [
     {
-      "id": "982c31265ae3000c",
-      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
-      "url": "https://www.aboutamazon.com/amazon-ergo",
-      "source": "hackernews",
-      "topic": "dev",
-      "published": "2026-12-01T17:52:30+00:00",
-      "summary": "",
-      "engagement": 872.0,
-      "score": 82.08,
-      "niche_hits": [],
-      "meta": {
-        "points": 872,
-        "comments": 368,
-        "hn_url": "https://news.ycombinator.com/item?id=50718402",
-        "taste": 0.7526
-      },
-      "title_ar": "Amazon Ergo: نموذج مفتوح الأوزان سريع وفعّال من حيث التكلفة",
-      "ar": "أطلقت أمازون نموذجها الجديد Ergo، وهو نموذج مفتوح الأوزان يركز على السرعة وتقليل التكاليف، مما يجعله خياراً اقتصادياً للمطورين.",
-      "sources": [
-        "hackernews",
-        "news"
-      ],
-      "taste": 0.847
-    },
-    {
-      "id": "d66b9dbda0a3a703",
-      "title": "Introducing Amazon Ergo, our new frontier open weight model for software engineering and agentic workflows. Ergo ranks first among U.S. open weight models on all seven coding benchmarks we report, including 74.2% on DeepSWE. The weights are now a",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ock4ta1pBeEMwdHN3VDc5SXc1dm5kSWxuWUxoN1VWMEhEX1RGVFltZlhjbmY3dllnMXZaa0x2V2xtUHFnNHZ6ZkpacnR0OEVRTjFURkZzWXNRbFB5?oc=5",
+      "id": "10d209a3fa8beec1",
+      "title": "update: it’s free open source software! Awesome work by @amypretzel",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE15cTh6d1ZuYUczNFIwRHJaVjU1N0Jqb3lGX2xDR28zMzVFM0JjNTRkWm5UWUlLSWFYMVkySWFEX2dkaWVGUWpmV1ZiZGxwb3V5YURDOHJteVFzamNaMHBIaXBR?oc=5",
       "source": "x",
       "topic": "opensource",
-      "published": "2026-12-01T22:22:24+00:00",
-      "summary": "Introducing Amazon Ergo, our new frontier open weight model for software engineering and agentic workflows. Ergo ranks first among U.S. open weight models on all seven coding benchmarks we report, including 74.2% on DeepSWE. The weights are now a X",
+      "published": "2026-12-04T12:45:20+00:00",
+      "summary": "update: it’s free open source software! Awesome work by @amypretzel https://t.co/quggtamsMJ X",
       "engagement": 0.0,
-      "score": 72.48,
+      "score": 71.89,
       "niche_hits": [],
       "meta": {
         "query": "site:x.com (\"open source\" OR \"open-source\" OR \"self-hosted\") when:3d",
-        "taste": 0.9521
+        "taste": 0.9523
       },
-      "title_ar": "إطلاق Amazon Ergo، نموذج الأوزان المفتوحة الجديد للهندسة البرمجية وسير العمل الوكيلية",
-      "ar": "أعلنت أمازون عن إطلاق نموذج Ergo، الذي يحتل المرتبة الأولى بين نماذج الأوزان المفتوحة الأمريكية في سبع اختبارات برمجية، محققاً نسبة 74.2% في اختبار DeepSWE، مع إتاحة أوزانه للاستخدام.",
+      "title_ar": "تحديث: البرنامج أصبح مفتوح المصدر مجاناً",
+      "ar": "أُعلن عن تحويل البرنامج إلى برمجيات مفتوحة المصدر مجانية، مع إشادة بالعمل الذي قام به @amypretzel.",
       "sources": [
         "x"
       ],
       "taste": 0.952
     },
     {
-      "id": "5a25dce3d7f15375",
-      "title": "$DXY Open source code for the ATR trailing stop in the post below",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE95dFpPTHRyNml2LU03UWZmR21UQnhFZldyMXpwaThrTGMxMUtNelhrSzRlMnNYektZcmJsSktNNkNaejNlem14U3B1bGFSUWFHT3FlcUhqbzd0VXZpb3FLZw?oc=5",
+      "id": "85a1c0619bcfc207",
+      "title": "Boeing Bench: MiniMax M4 result is awesome! (open source is catching up fast)",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1UNUhnWnd3ODYtbjZGejNLODJTT1ltNlItTWNkTVA5SkpNMjhiQ3BYa3ctaGdFcWRFRUNDVGFoUkRTNG8yNjJGcVg5SnBnTldhanp1U2pDaEVRbkN5Yk5KMzlSdw?oc=5",
       "source": "x",
       "topic": "opensource",
-      "published": "2026-12-01T19:25:56+00:00",
-      "summary": "$DXY Open source code for the ATR trailing stop in the post below X",
+      "published": "2026-12-04T10:09:09+00:00",
+      "summary": "Boeing Bench: MiniMax M4 result is awesome! (open source is catching up fast) X",
       "engagement": 0.0,
-      "score": 70.73,
+      "score": 70.35,
       "niche_hits": [],
       "meta": {
         "query": "site:x.com (\"open source\" OR \"open-source\" OR \"self-hosted\") when:3d",
-        "taste": 0.9232
+        "taste": 0.9137
       },
-      "title_ar": "كود مفتوح المصدر لوقف الخسارة المتتبع ATR",
-      "ar": "شارك مستخدم كوداً مفتوح المصدر لتنفيذ استراتيجية وقف الخسارة المتتبع (ATR trailing stop) على مؤشر الدولار الأمريكي (DXY)، مما يتيح للمتداولين استخدام هذه الأداة التقنية.",
+      "title_ar": "Boeing Bench: نتائج MiniMax M4 رائعة (البرمجيات مفتوحة المصدر تلحق بسرعة)",
+      "ar": "أظهرت اختبارات Boeing Bench أداءً ممتازاً لنموذج MiniMax M4، مما يؤكد أن نماذج الذكاء الاصطناعي مفتوحة المصدر تتقدم بسرعة لتنافس النماذج المغلقة.",
       "sources": [
         "x"
       ],
-      "taste": 0.923
+      "taste": 0.914
     },
     {
-      "id": "75a6c9cd929cc0b3",
-      "title": "Meet EISPATCH a free, open-source visual prompt composer for AI agents. Break down complex prompts. Connect MCPs, skills, plugins and subagents. Edit, approve and dispatch. Now available for Antigravity. Built for everyone, by FrameWire",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4yNmJyTFhBbkhYNGx3c3NOR2pUbmVsZ3pMdmdPMW9SR1R5YjJ2S0o4aTA1cWpBcWxFTzA4d05Va0pJaHh3QWxZc3JsWFBlSXY1ZW5sQXFpVmhEZlI0SzhwOTZ0b2ZDSDNG?oc=5",
-      "source": "x",
-      "topic": "opensource",
-      "published": "2026-12-01T19:35:41+00:00",
-      "summary": "Meet EISPATCH a free, open-source visual prompt composer for AI agents. Break down complex prompts. Connect MCPs, skills, plugins and subagents. Edit, approve and dispatch. Now available for Antigravity. Built for everyone, by FrameWire https://t.co/LZu X",
-      "engagement": 0.0,
-      "score": 69.7,
-      "niche_hits": [],
-      "meta": {
-        "query": "site:x.com (\"open source\" OR \"open-source\" OR \"self-hosted\") when:3d",
-        "taste": 0.8225
-      },
-      "title_ar": "تعرّف على EISPATCH، محرر بصري مجاني ومفتوح المصدر لأوامر وكلاء الذكاء الاصطناعي",
-      "ar": "أطلقت شركة FrameWire أداة EISPATCH المجانية والمفتوحة المصدر، التي تتيح للمستخدمين تصميم وتعديل أوامر معقدة لوكلاء الذكاء الاصطناعي وربطهم بمكونات مثل MCPs والإضافات، وهي متاحة الآن لمنصة Antigravity.",
-      "sources": [
-        "x"
-      ],
-      "taste": 0.823
-    },
-    {
-      "id": "37a28e494199d672",
-      "title": "Announcing NitroUI: A next-generation framework to build native mobile apps with React and JavaScript.",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1sV3JZWXJlQTUzazY3VVhNTnZ6MUxoZlVHcWx3ZHJxR0ViUTlHdFRxQXU2c05DWW1Jc2pUekt1bjEtMUt3REhfUUprNi1mc0Myd3VDbm9LV182cUJFd3c?oc=5",
-      "source": "x",
-      "topic": "mobile",
-      "published": "2026-12-01T17:56:36+00:00",
-      "summary": "Announcing NitroUI: A next-generation framework to build native mobile apps with React and JavaScript. X",
-      "engagement": 0.0,
+      "id": "0b76e0d29b68a8db",
+      "title": "Future of Software Is Open Source",
+      "url": "https://bexx.io/post/future-of-software-is-open-source/",
+      "source": "hackernews",
+      "topic": "dev",
+      "published": "2026-12-04T06:34:56+00:00",
+      "summary": "",
+      "engagement": 161.0,
       "score": 68.82,
       "niche_hits": [],
       "meta": {
-        "query": "site:x.com (Flutter OR \"React Native\" OR Expo OR Android) when:7d",
-        "taste": 0.9487
+        "points": 161,
+        "comments": 120,
+        "hn_url": "https://news.ycombinator.com/item?id=50757204",
+        "taste": 0.9781
       },
-      "title_ar": "إعلان عن NitroUI: إطار عمل من الجيل التالي لبناء تطبيقات جوال أصلية باستخدام React وJavaScript",
-      "ar": "تم الإعلان عن إطار عمل NitroUI الجديد، الذي يمكّن المطورين من بناء تطبيقات جوال أصلية (Native) باستخدام تقنيتي React وJavaScript.",
-      "sources": [
-        "x"
-      ],
-      "taste": 0.949
-    },
-    {
-      "id": "3a7fc957adbc0041",
-      "title": "Testing Whether an Agent Skill Actually Helps The other day, I asked how you test new Agent Skills and MCP servers. Most replies sounded familiar. Everyone suggested an eval framework, with varying degrees of folks actually running evals. In",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5QalhSaWtObGRkN085Vjd6OXo4bDUtRkRhNzhrZEdINl81TU1jUE5DNGJJTFlxNVZ2ZksyNnhOSjdpNFpsYl95c1p5TVVWVVNKNnJXdncyMUFDVzV1?oc=5",
-      "source": "x",
-      "topic": "harness",
-      "published": "2026-12-01T17:48:29+00:00",
-      "summary": "Testing Whether an Agent Skill Actually Helps The other day, I asked how you test new Agent Skills and MCP servers. Most replies sounded familiar. Everyone suggested an eval framework, with varying degrees of folks actually running evals. In X",
-      "engagement": 0.0,
-      "score": 68.81,
-      "niche_hits": [],
-      "meta": {
-        "query": "site:x.com (harness OR \"coding agent\" OR skill OR \"agent skills\") when:3d",
-        "taste": 0.6338
-      },
-      "title_ar": "اختبار ما إذا كانت مهارة الوكيل (Agent Skill) تساعد فعلياً",
-      "ar": "ناقش الكاتب طرق اختبار فعالية المهارات الجديدة لوكلاء الذكاء الاصطناعي وخوادم MCP، مشيراً إلى أن معظم التوصيات تدور حول أطر التقييم (eval frameworks) مع تفاوت في تطبيقها فعلياً.",
-      "sources": [
-        "x"
-      ],
-      "taste": 0.634
-    },
-    {
-      "id": "fca35699e5a15b88",
-      "title": "LFG! MORE OPEN SOURCE! Great job @JeffBezos @amazon @ajassy!",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1xdDd4elNIanlKRlpmbUlsN2FTTjZWbXhpWVdrNW1LMDhtQWo4YWpfV1RJU0xEOVNnMWpCN29LR3FvQlpteEZWYklMbjVjaDllZklrX2tsUDhmZw?oc=5",
-      "source": "x",
-      "topic": "opensource",
-      "published": "2026-12-01T19:22:52+00:00",
-      "summary": "LFG! MORE OPEN SOURCE! Great job @JeffBezos @amazon @ajassy! X",
-      "engagement": 0.0,
-      "score": 67.72,
-      "niche_hits": [],
-      "meta": {
-        "query": "site:x.com (\"open source\" OR \"open-source\" OR \"self-hosted\") when:3d",
-        "taste": 0.8481
-      },
-      "title_ar": "",
-      "ar": "",
-      "sources": [
-        "x"
-      ],
-      "taste": 0.848
-    },
-    {
-      "id": "224096a5afab3620",
-      "title": "Ty 1.0: Fast Python type checker and language server",
-      "url": "https://astral.sh/blog/ty-1.0",
-      "source": "hackernews",
-      "topic": "dev",
-      "published": "2026-12-01T16:55:20+00:00",
-      "summary": "",
-      "engagement": 403.0,
-      "score": 67.16,
-      "niche_hits": [],
-      "meta": {
-        "points": 403,
-        "comments": 96,
-        "hn_url": "https://news.ycombinator.com/item?id=50717444",
-        "taste": 0.8987
-      },
-      "title_ar": "",
-      "ar": "",
+      "title_ar": "مستقبل البرمجيات هو مفتوح المصدر",
+      "ar": "يؤكد العنوان على أن الاتجاه المستقبلي لتطوير البرمجيات يعتمد بشكل أساسي على البرمجيات مفتوحة المصدر، دون تفاصيل إضافية في النص المقدم.",
       "sources": [
         "hackernews"
       ],
-      "taste": 0.899
+      "taste": 0.978
     },
     {
-      "id": "7336d78e2e257ffc",
-      "title": "AMAZON $AMZN RELEASES ERGO, ITS FIRST OPEN-WEIGHT AI MODEL Ergo is a 1.1 trillion-parameter mixture-of-experts model with 55B active parameters, built for agentic coding and long-horizon tasks. The model weights are available for free on Huggi",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1oV08yQ2JHMU1rRml1cV9vZ2FEQTBBYjFGZ3AxS1FiZmhPcGp5R2lYQl9rbHJiVWNrRHFzRUFlamx3a083R3lzcmhKdlNaSlhhZ1JTNi1QZjVQNEp2c0ZKdHduNA?oc=5",
+      "id": "e8445d0822cf1434",
+      "title": "5 apps/sites coders must know about - Manage parallel AI coding agents - Free AI coding agent skills - Browser automation for AI agents ponytail.dev- Token-saving AI coding skill",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5lMERqRnNlTDFKTGYzX2tCR0k3MDlLSnM3UnBQVFVaYUF2TzBIMVU1RGpEeGNvTjl0VFI5dXdtV0FaZDFmUHhPVC1SUnlhTG1vZW1KVHhSbjB2T3kwWnItTEdR?oc=5",
       "source": "x",
       "topic": "devtools",
-      "published": "2026-12-01T17:54:30+00:00",
-      "summary": "AMAZON $AMZN RELEASES ERGO, ITS FIRST OPEN-WEIGHT AI MODEL Ergo is a 1.1 trillion-parameter mixture-of-experts model with 55B active parameters, built for agentic coding and long-horizon tasks. The model weights are available for free on Huggi X",
+      "published": "2026-12-04T07:28:19+00:00",
+      "summary": "5 apps/sites coders must know about https://t.co/Ae1I88fQ4e - Manage parallel AI coding agents https://t.co/xwaoz9Xlvz - Free AI coding agent skills https://t.co/HhPgAJLCCo - Browser automation for AI agents ponytail.dev- Token-saving AI coding skill https://t. X",
       "engagement": 0.0,
-      "score": 67.03,
+      "score": 68.52,
       "niche_hits": [],
       "meta": {
         "query": "site:x.com (developer OR coding OR IDE OR compiler) when:3d",
-        "taste": 0.8453
+        "taste": 0.8811
       },
-      "title_ar": "",
-      "ar": "",
+      "title_ar": "5 تطبيقات ومواقع يجب على المبرمجين معرفتها لإدارة وكلاء الذكاء الاصطناعي",
+      "ar": "قائمة بأدوات مهمة للمطورين تشمل إدارة وكلاء البرمجة المتوازيين، ومهارات مجانية لوكلاء الذكاء الاصطناعي، وأتمتة المتصفح، ومهارات لتوفير الرموز (Tokens).",
       "sources": [
         "x"
       ],
-      "taste": 0.845
+      "taste": 0.881
     },
     {
-      "id": "a9b3d42cfc6f37b2",
-      "title": "Build a custom model. Set new benchmarks. Release open weights. @adaption_ai x @Hack_Culture's Adaptive Intelligence Challenge is live: → ₹6 Lakh+ prize pool → ₹50K weekly challenges → Free credits to build → 100% online, open globally Closes D",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBLVmNnd1ZUWjlOeG40Wk9QeGZERWF3dThMbi1ram1NMVNqTHlYQXlVNjMydEhJWGhNUWVfR0F3TmF5eU9PbkVfOXZ4MkVsemw5U3BTLWJxd1Y0MXdMOGxpaG5BVXpXQQ?oc=5",
+      "id": "d2855d4f04fb9202",
+      "title": "Now you can connect your agent to any other from @Fetch_ai's 3M+ agent library FOR FREE. Devs: just add ASI:One to your stack. Its chat completions API works with the client code you already have. (1) point it at (2) pick a model: asi",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE00LTFCU1NCX1VMYXY3VUxrZWtVMzJvUGFlWjhPbW0tdFM1bVJwWHBEaDJHdHBaYjZFcG5DRk5JWjNJY0JLSE9nVndHblVOSktKb1E1eGFwajVXWXBhcGc?oc=5",
       "source": "x",
-      "topic": "free",
-      "published": "2026-12-01T12:27:11+00:00",
-      "summary": "Build a custom model. Set new benchmarks. Release open weights. @adaption_ai x @Hack_Culture's Adaptive Intelligence Challenge is live: → ₹6 Lakh+ prize pool → ₹50K weekly challenges → Free credits to build → 100% online, open globally Closes D X",
+      "topic": "agents",
+      "published": "2026-12-04T12:12:49+00:00",
+      "summary": "Now you can connect your agent to any other from @Fetch_ai's 3M+ agent library FOR FREE. Devs: just add ASI:One to your stack. Its chat completions API works with the client code you already have. (1) point it at https://t.co/K8gp6Hs8xb (2) pick a model: asi X",
       "engagement": 0.0,
-      "score": 66.67,
+      "score": 67.47,
       "niche_hits": [],
       "meta": {
-        "query": "site:x.com (\"free tier\" OR \"free credits\" OR \"free trial\" OR \"no API key\" OR \"free plan\") when:7d",
-        "taste": 0.8935
+        "query": "site:x.com (agent OR agents OR agentic OR MCP) when:3d",
+        "taste": 0.8268
       },
-      "title_ar": "",
-      "ar": "",
+      "title_ar": "اتصل وكيلك بأي وكيل آخر من مكتبة Fetch_ai المجانية عبر ASI:One",
+      "ar": "أصبح بإمكان المطورين ربط وكلاءهم مع أكثر من 3 ملايين وكيل في مكتبة Fetch_ai مجاناً باستخدام واجهة برمجة تطبيقات ASI:One، والتي تعمل مع أكواد العملاء الحالية.",
       "sources": [
         "x"
       ],
-      "taste": 0.893
+      "taste": 0.827
     },
     {
-      "id": "cdc73f89ac9291e2",
-      "title": "Amazon dropped a open weights model helping boost US open source We will evaluate it to see if it compares to Chinese open source Given their track record, it makes sense to be somewhat skeptical. US open source has been so useless that these models",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBLZHZkQ0RCcy1KeGQ5UWo4cVpjUUlWQXYwb1ZLT0VCa1lGalV0ZWtqU3hBWUcwdUt3NXFkeDY5angtOUhSZklqRXBzTE5vUGlWV3ZfYnUtR0xWU254OWg2Tg?oc=5",
+      "id": "aa925caee726afb3",
+      "title": "An update on the X algorithm update: X just flipped the last switch for its engagement bait labels to ON in the open source code overnight applies to any account size, big or small both switches are now in the code and ON, so a post X thinks is pushing people t",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9oV1BDOERtSTY3ZlQ5MDl5VDYyZUtyMnM1UDBpVFlaNkd2M3dGdWxyR0NMbzhzajdPa0NsR09yT0NTMUhpeDJRVW43SHJGejZVMDdDa0hUbGhpRU9QN01RYlVTUQ?oc=5",
       "source": "x",
       "topic": "opensource",
-      "published": "2026-12-01T19:35:44+00:00",
-      "summary": "Amazon dropped a open weights model helping boost US open source We will evaluate it to see if it compares to Chinese open source Given their track record, it makes sense to be somewhat skeptical. US open source has been so useless that these models X",
+      "published": "2026-12-04T10:42:15+00:00",
+      "summary": "An update on the X algorithm update: X just flipped the last switch for its engagement bait labels to ON in the open source code overnight applies to any account size, big or small both switches are now in the code and ON, so a post X thinks is pushing people t X",
       "engagement": 0.0,
-      "score": 66.61,
+      "score": 64.9,
       "niche_hits": [],
       "meta": {
         "query": "site:x.com (\"open source\" OR \"open-source\" OR \"self-hosted\") when:3d",
-        "taste": 0.8203
+        "taste": 0.7775
+      },
+      "title_ar": "تحديث على خوارزمية X: تفعيل ملصقات إغراء التفاعل في الكود مفتوح المصدر",
+      "ar": "قامت منصة X بتفعيل آخر مفتاح لتفعيل ملصقات \"إغراء التفاعل\" (engagement bait) في كودها مفتوح المصدر، مما يعني تطبيق هذا الإجراء على جميع الحسابات بغض النظر عن حجمها.",
+      "sources": [
+        "x"
+      ],
+      "taste": 0.777
+    },
+    {
+      "id": "fd1eb4d761f02ec4",
+      "title": "You can also use MCP so your own agent can query authorized books, or use local A2A to hand a reading task to Leafhour",
+      "url": "https://mastodon.social/@cubxxw/117728275845915991",
+      "source": "mastodon",
+      "topic": "community",
+      "published": "2026-12-04T13:28:47.830000+00:00",
+      "summary": "You can also use MCP so your own agent can query authorized books, or use local A2A to hand a reading task to Leafhour. Leafhour is now open source. You can read online, download it from the App Store (availability depends on your Apple Account region), or run it locally. There isn't a lot of good product sense yet for reading-agent products. I'd welcome your feedback. https:// leafhour.com/ https",
+      "engagement": 0.0,
+      "score": 64.2,
+      "niche_hits": [],
+      "meta": {
+        "account": "cubxxw",
+        "taste": 0.8703
+      },
+      "title_ar": "",
+      "ar": "",
+      "sources": [
+        "mastodon"
+      ],
+      "taste": 0.87
+    },
+    {
+      "id": "1045f596ef581b69",
+      "title": "Jensen’s support for open source AI will NOT be stopped: “in order for America to innovate freely we have to have open models. we must keep AI safe and the best way to do that is with open models and open systems.”",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1QYlc2cFllTFZseXNvS1FKYjB6MVBMWWZGcUNKM00tOFpsd1FiX1RsOVpTbjU3M25SY0RxaG5MNmctOHZZQXdEZlRUZWZRaWFZaGxaSFEwOWhrMms1Y1Bpbks4TElSRkRZSUFV?oc=5",
+      "source": "x",
+      "topic": "opensource",
+      "published": "2026-12-04T09:30:35+00:00",
+      "summary": "Jensen’s support for open source AI will NOT be stopped: “in order for America to innovate freely we have to have open models. we must keep AI safe and the best way to do that is with open models and open systems.” X",
+      "engagement": 0.0,
+      "score": 61.08,
+      "niche_hits": [],
+      "meta": {
+        "query": "site:x.com (\"open source\" OR \"open-source\" OR \"self-hosted\") when:3d",
+        "taste": 0.6819
       },
       "title_ar": "",
       "ar": "",
       "sources": [
         "x"
+      ],
+      "taste": 0.682
+    },
+    {
+      "id": "6b473c62cdd123de",
+      "title": "Just shipped v0.2.0 for both Laravel for Go and Laravel for Rust with a few small breaking API cleanups. ✨ Both frameworks now bundle an internal upgrade guide inside the Go module / Rust crate, and the starter kits ship with an upgrade skill (𝚞𝚙𝚐𝚛𝚊𝚍𝚒𝚗𝚐",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBxcTdfVHpBNUViZFNaS01LWjBSbWE0Ry1RcnU3RUZmVUN4ZlE3OUhucE1UcVlNOHhWelJPMG5OdXpyWU8tdWJIaE51eFlGQzJaRjVsamlaYzcxRFZ5TFVtbVRYaw?oc=5",
+      "source": "x",
+      "topic": "harness",
+      "published": "2026-12-04T00:27:32+00:00",
+      "summary": "Just shipped v0.2.0 for both Laravel for Go and Laravel for Rust with a few small breaking API cleanups. ✨ Both frameworks now bundle an internal upgrade guide inside the Go module / Rust crate, and the starter kits ship with an upgrade skill (𝚞𝚙𝚐𝚛𝚊𝚍𝚒𝚗𝚐- X",
+      "engagement": 0.0,
+      "score": 61.06,
+      "niche_hits": [],
+      "meta": {
+        "query": "site:x.com (harness OR \"coding agent\" OR skill OR \"agent skills\") when:3d",
+        "taste": 0.8009
+      },
+      "title_ar": "",
+      "ar": "",
+      "sources": [
+        "x"
+      ],
+      "taste": 0.801
+    },
+    {
+      "id": "ecc3346d79071aa5",
+      "title": "Jensen and NVIDIA are fully committed to open source. He just made the case for them in front of the US Senate. He pointed to Nemotron and OpenShell and argued that open models and open tools are the best way to keep AI safe. Love it!",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9Eejd4MTlEQ0tIWEhTWWZScU5JbW15eW44UVZoeFRESUtjUlY1eENZSE5UOGlkZ1l5MWVVVEZPZlpGd0ozTW4yNUhOTnZpcExUOWNtblBCVjAzNFNoQkpnU3BB?oc=5",
+      "source": "x",
+      "topic": "opensource",
+      "published": "2026-12-04T08:30:08+00:00",
+      "summary": "Jensen and NVIDIA are fully committed to open source. He just made the case for them in front of the US Senate. He pointed to Nemotron and OpenShell and argued that open models and open tools are the best way to keep AI safe. Love it! X",
+      "engagement": 0.0,
+      "score": 60.98,
+      "niche_hits": [],
+      "meta": {
+        "query": "site:x.com (\"open source\" OR \"open-source\" OR \"self-hosted\") when:3d",
+        "taste": 0.6795
+      },
+      "title_ar": "",
+      "ar": "",
+      "sources": [
+        "x"
+      ],
+      "taste": 0.679
+    },
+    {
+      "id": "9af7703ccc2ea9d6",
+      "title": "I'm thrilled to announce that Compose HotSwan is now fully open source! 🚀 Compose Hot Reload for Android and Compose Multiplatform. Instant UI updates on your running Android app with state preserved.",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9RdUM2cDBVb1pFNll1LTZsVjh0S0tQVFUwUFRBeGVPOEJqODVieVBGVU5HOXRsQTEyeTl6V2VSQ3N1aFVvYjVTMFZxdXpJSjBnNGJUcXQ2SWtwMjFaSGsxNzJwczFzT00?oc=5",
+      "source": "x",
+      "topic": "opensource",
+      "published": "2026-12-04T05:59:26+00:00",
+      "summary": "I'm thrilled to announce that Compose HotSwan is now fully open source! 🚀 Compose Hot Reload for Android and Compose Multiplatform. Instant UI updates on your running Android app with state preserved. https://t.co/989Gh3lbG5 X",
+      "engagement": 0.0,
+      "score": 60.38,
+      "niche_hits": [],
+      "meta": {
+        "query": "site:x.com (\"open source\" OR \"open-source\" OR \"self-hosted\") when:3d",
+        "taste": 0.7509
+      },
+      "title_ar": "",
+      "ar": "",
+      "sources": [
+        "x"
+      ],
+      "taste": 0.751
+    },
+    {
+      "id": "f824b0fd93aa94b3",
+      "title": "My new video on AI Coding Daily channel. I Tested NEW MiniMax M4 and GLM-5.4 on Coding Tasks",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBUYkprQ21OMFJ0WExLTHhLTEtsNU9NM0dTekt6bHBuQ2liSEt4TFR3OHVzY1lYcWJpYVNNZGluRmhNYUVzdjcydG1VOEltekh6RUFSN0g3ek9fWFJ2S1FPVm1vVQ?oc=5",
+      "source": "x",
+      "topic": "devtools",
+      "published": "2026-12-04T11:21:02+00:00",
+      "summary": "My new video on AI Coding Daily channel. I Tested NEW MiniMax M4 and GLM-5.4 on Coding Tasks https://t.co/hVFfMKANuQ X",
+      "engagement": 0.0,
+      "score": 59.84,
+      "niche_hits": [],
+      "meta": {
+        "query": "site:x.com (developer OR coding OR IDE OR compiler) when:3d",
+        "taste": 0.696
+      },
+      "title_ar": "",
+      "ar": "",
+      "sources": [
+        "x"
+      ],
+      "taste": 0.696
+    },
+    {
+      "id": "46505f9e04e8196d",
+      "title": "Free Software Friday! Many people have gotten used to getting automated transcriptions of our calls",
+      "url": "https://fosstodon.org/@kdkorte/117728398602261391",
+      "source": "mastodon",
+      "topic": "community",
+      "published": "2026-12-04T14:00:00+00:00",
+      "summary": "Free Software Friday! Many people have gotten used to getting automated transcriptions of our calls. Whisper.cpp is an Open Source solution that can transcribe your online and offline conversations on your own hardware and models, without sharing them with Big Tech companies. # AI # opensoure # transcription https:// github.com/ggml-org/whisper.cpp",
+      "engagement": 0.0,
+      "score": 59.72,
+      "niche_hits": [],
+      "meta": {
+        "account": "kdkorte@fosstodon.org",
+        "taste": 0.8196
+      },
+      "title_ar": "",
+      "ar": "",
+      "sources": [
+        "mastodon"
       ],
       "taste": 0.82
     },
     {
-      "id": "8a81ceafb29d1e06",
-      "title": "Amazon just dropped open-weights coding model Ergo 74.2% on DeepSWE ahead of Opus 5.5 and GPT-6 Astra. and you can run locally. Ergo leads every U.S. open-weights benchmark.",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8xUUM2Xzhicml4SzF2YmhuMU5yUk9LdlJHRkhzbEpYS0dwNVJoRThZMVRxSWdPczZKRVQtRUNJNkJwSkRpZk1OMkZaenQ2TFllTWR1bTVBUEViMHJiTDZIVWd3?oc=5",
-      "source": "x",
-      "topic": "devtools",
-      "published": "2026-12-01T19:13:03+00:00",
-      "summary": "Amazon just dropped open-weights coding model Ergo 74.2% on DeepSWE ahead of Opus 5.5 and GPT-6 Astra. and you can run locally. Ergo leads every U.S. open-weights benchmark. - https://t.co/09OTGMILIq X",
+      "id": "f210d6c3008b1ac6",
+      "title": "IOP System Engineer (Open source) Recruitment 2026: Walk-in",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSWxoak82ZHo0NmZtYXFySUxlZW9XN3ZmV0E4NU00RkRicU12WTJ0ZWVTNVZid04xcEs5LXd4bzNyb2Jnd1ZGdWgxVjYxNWZXWDFXaUlYWHhPcGV5UHNaMHNubHowbHNkRkhUQzBFUlpibzF2ekRPVGl1RVFTQ2lOdm9IZFVhaWNJZVpsRWRfbWJ4cEdYcnpSamVR?oc=5",
+      "source": "news",
+      "topic": "dev",
+      "published": "2026-12-04T12:50:16+00:00",
+      "summary": "IOP System Engineer (Open source) Recruitment 2026: Walk-in FreeJobAlert.Com",
       "engagement": 0.0,
-      "score": 65.77,
+      "score": 59.51,
       "niche_hits": [],
       "meta": {
-        "query": "site:x.com (developer OR coding OR IDE OR compiler) when:3d",
-        "taste": 0.8217
+        "query": "open source OR developer tools when:3d",
+        "taste": 0.8837
       },
       "title_ar": "",
       "ar": "",
       "sources": [
-        "x"
+        "news"
       ],
-      "taste": 0.822
+      "taste": 0.884
     },
     {
-      "id": "ebe6dfd13442f9f0",
-      "title": "Spent a bunch of time testing pretty much every way to evaluate agent traces at scale (it was a lot of fun!) Found a setup matching full-trace LLM reads on complex questions at ~80% lower token cost. Wrote a guide on when to use what:",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9nbGRZOXprYVM1dFI5VDVMR3VTZzQ1ZlVtQ01OaVlxdHlwY01QQXBXRlVlYUJsbE5MUHJpVTZfbFZoT0NNbDRVLWdWMHJDcXNzdFpyVlNNdTJJSDBh?oc=5",
-      "source": "x",
-      "topic": "agents",
-      "published": "2026-12-01T16:26:13+00:00",
-      "summary": "Spent a bunch of time testing pretty much every way to evaluate agent traces at scale (it was a lot of fun!) Found a setup matching full-trace LLM reads on complex questions at ~80% lower token cost. Wrote a guide on when to use what: https://t.co/URdT6tfSQO X",
+      "id": "ca736531097e2947",
+      "title": "Podcast #21: Amazon's Ergo Open Model, US-China Gap Check-In, Escalating Geopolitics, and 2027 RSI Predictions",
+      "url": "https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model",
+      "source": "newsletter",
+      "topic": "research",
+      "published": "2026-12-02T19:56:47+00:00",
+      "summary": "Florian Brand and Nathan Lambert are now podcasting once a month for Interconnects.",
       "engagement": 0.0,
-      "score": 64.23,
+      "score": 58.13,
       "niche_hits": [],
       "meta": {
-        "query": "site:x.com (agent OR agents OR agentic OR MCP) when:3d",
-        "taste": 0.8329
+        "outlet": "Interconnects",
+        "taste": 0.6033
       },
       "title_ar": "",
       "ar": "",
       "sources": [
-        "x"
+        "newsletter"
       ],
-      "taste": 0.833
-    },
-    {
-      "id": "6b15e32277813612",
-      "title": "Amazon is joining the open-source AI game with Ergo, at the frontier for software engineering and agentic workflow no less. Let's go! 🔥🔥🔥 Open weights on HF:",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE85YXNHSnQxSU1aUk5sRlBYTktzbUkwR2pUMkxDbU9VTjh6SlcyLVJWWUpWQXlJSWtwS3NDVFo5cTlBLWN2aWtCRlNYLVpuREhXN1l6MlZya1NoZjdWZXhWcXZZVFlGejg?oc=5",
-      "source": "x",
-      "topic": "ai",
-      "published": "2026-12-01T18:37:31+00:00",
-      "summary": "Amazon is joining the open-source AI game with Ergo, at the frontier for software engineering and agentic workflow no less. Let's go! 🔥🔥🔥 Open weights on HF: https://t.co/nkQJTofyyw X",
-      "engagement": 0.0,
-      "score": 64.12,
-      "niche_hits": [],
-      "meta": {
-        "query": "site:x.com (AI OR LLM OR \"language model\" OR OpenAI OR Anthropic) when:3d",
-        "taste": 0.743
-      },
-      "title_ar": "",
-      "ar": "",
-      "sources": [
-        "x"
-      ],
-      "taste": 0.743
-    },
-    {
-      "id": "b5ed60bb9c9a6b33",
-      "title": "Two models have now solved Zero Energy, AISI's hardest cyber range to date: GPT-6 Astra and GPT-6.2 Astra. 🧵",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB3aEVMS1BMQTl5WWZvRHhnUDBKbGxCRi1ITXVFT1JoSkZCZ3ZkbkRxV1lpbUJYZnlQU3ptZVVmRG1WTEN0RHh1WS1IRUJDcmRHOHFhUHY2Rl83Q1RsRFNhdnFDeFdUQQ?oc=5",
-      "source": "x",
-      "topic": "ai",
-      "published": "2026-12-01T16:00:43+00:00",
-      "summary": "Two models have now solved Zero Energy, AISI's hardest cyber range to date: GPT-6 Astra and GPT-6.2 Astra. 🧵 X",
-      "engagement": 0.0,
-      "score": 62.96,
-      "niche_hits": [],
-      "meta": {
-        "query": "site:x.com (AI OR LLM OR \"language model\" OR OpenAI OR Anthropic) when:3d",
-        "taste": 0.8772
-      },
-      "title_ar": "",
-      "ar": "",
-      "sources": [
-        "x"
-      ],
-      "taste": 0.877
+      "taste": 0.603
     }
   ]
 }
