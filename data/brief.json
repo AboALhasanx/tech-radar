@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T14:09:25.380130+00:00",
+  "generated_at": "2026-12-10T21:33:56.433814+00:00",
   "days": 3,
   "stories": [
     {
@@ -24,6 +24,46 @@
         "points": 872,
         "comments": 368,
         "hn_url": "https://news.ycombinator.com/item?id=50718402"
+      }
+    },
+    {
+      "id": "2d1f288573685424",
+      "title": "Canva Cora Cheat Sheet: What You Can Do on the Free Plan",
+      "title_ar": "دليل Canva Cora: ما الذي يمكنك فعله في الخطة المجانية",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9Bd3RCRUpMTU5ieEVpR2d3ekZnRHBZcVJ0OFJadnJxMDFMTUdudVhGX19qcjFpUEh4UThDa3VsdnhvdFBkR3BTN1Q3eHFjZEEybFdzZlY0WllIaUFkNExZZWI4aU42TkxmdVlCUjBhelB6UU0?oc=5",
+      "topic": "free",
+      "sources": [
+        "news"
+      ],
+      "topics": [
+        "free"
+      ],
+      "days": 1,
+      "score": 101.29,
+      "taste": 0.974,
+      "ar": "قدمت TechRepublic دليلاً شاملاً يوضح الميزات المتاحة للمستخدمين في الخطة المجانية من أداة Canva Cora.",
+      "meta": {
+        "query": "\"free tier\" OR \"free plan\" OR \"open source alternative\" when:7d"
+      }
+    },
+    {
+      "id": "473e3474a03873d9",
+      "title": "Me when my coding agent recommends using the most expensive model",
+      "title_ar": "",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ROUlQWGlzWENCQkVjNU1oOWpKUk1xXy1jYzY0a0ZXcnU4VUtXTXpCMG8tYUcyT1gzT1owSnhMbW1TSjUyUlVVUlZoLTA5QVBKeDY5T3NlT1pNOEg0Wi1HZHlRUQ?oc=5",
+      "topic": "harness",
+      "sources": [
+        "x"
+      ],
+      "topics": [
+        "harness"
+      ],
+      "days": 1,
+      "score": 99.47,
+      "taste": 0.968,
+      "ar": "",
+      "meta": {
+        "query": "site:x.com (harness OR \"coding agent\" OR skill OR \"agent skills\") when:3d"
       }
     },
     {
@@ -87,6 +127,28 @@
       }
     },
     {
+      "id": "563adad1b16919e3",
+      "title": "Proton launches Lumo Code, an open-source coding agent – but can you trust it?",
+      "title_ar": "Proton تطلق Lumo Code، وكيل برمجة مفتوح المصدر، لكن هل يمكن الوثوق به؟",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPd2FKTDNBMUMyLWFWTVNxZXd5NF9KY2hIYm5PREVfZHM3T0lZSHF0clNDLXNkRTdJSkdQZ3hfMnEwUjd5RXlEVGNJNXJVSWZoMWJOLTFQU3dNUmROV0xPd2VUMVlJZXp3SXp4b2lId2VDZjM2Tk8zYTBoN1B6V2xtelpQZjdFTEtnQ2V6Yg?oc=5",
+      "topic": "dev",
+      "sources": [
+        "mastodon",
+        "news"
+      ],
+      "topics": [
+        "community",
+        "dev"
+      ],
+      "days": 1,
+      "score": 98.12,
+      "taste": 0.904,
+      "ar": "أطلقت شركة Proton وكيل برمجة مفتوح المصدر باسم Lumo Code. يثير الخبر تساؤلات حول مدى موثوقية الأداة الجديدة في مجال البرمجة.",
+      "meta": {
+        "query": "open source OR developer tools when:3d"
+      }
+    },
+    {
       "id": "5a25dce3d7f15375",
       "title": "$DXY Open source code for the ATR trailing stop in the post below",
       "title_ar": "كود مفتوح المصدر لوقف الخسارة المتتبع ATR",
@@ -104,6 +166,26 @@
       "ar": "شارك مستخدم كوداً مفتوح المصدر لتنفيذ استراتيجية وقف الخسارة المتتبع (ATR trailing stop) على مؤشر الدولار الأمريكي (DXY)، مما يتيح للمتداولين استخدام هذه الأداة التقنية.",
       "meta": {
         "query": "site:x.com (\"open source\" OR \"open-source\" OR \"self-hosted\") when:3d"
+      }
+    },
+    {
+      "id": "0972ef54df3d1161",
+      "title": "BREAKING: This free Claude skill builds consultant-style decks with a source for every number. Google's Gemini team and Empero AI put 2 more free open-source projects on GitHub, and here's how all 3 work 👇",
+      "title_ar": "مهارات Claude المجانية لبناء عروض تقديمية بأسلوب الاستشاريين، ومشاريع مفتوحة المصدر جديدة من Gemini وEmpero AI",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE96ZDZ6U05QMU44RXE4a0s4MWczcVg3aE9UaC1QT1NRdTlIeDBhMnk0Uy0wWThxRndzYmx6MWpqb0JjUGJEM3JIYWpraEZId25VSkh1dFZqOXdEUGtUR0VtNQ?oc=5",
+      "topic": "harness",
+      "sources": [
+        "x"
+      ],
+      "topics": [
+        "harness"
+      ],
+      "days": 1,
+      "score": 96.3,
+      "taste": 0.697,
+      "ar": "أطلقت فرق Google Gemini وEmpero AI ثلاثة مشاريع مفتوحة المصدر على GitHub، تشمل مهارة مجانية لـ Claude تتيح إنشاء عروض تقديمية احترافية مع مصادر لكل الأرقام. يوضح المنشور كيفية عمل هذه الأدوات الثلاث.",
+      "meta": {
+        "query": "site:x.com (harness OR \"coding agent\" OR skill OR \"agent skills\") when:3d"
       }
     },
     {
@@ -186,6 +268,46 @@
       "ar": "تم الإعلان عن إطار عمل NitroUI الجديد، الذي يمكّن المطورين من بناء تطبيقات جوال أصلية (Native) باستخدام تقنيتي React وJavaScript.",
       "meta": {
         "query": "site:x.com (Flutter OR \"React Native\" OR Expo OR Android) when:7d"
+      }
+    },
+    {
+      "id": "20e56ae8014edc18",
+      "title": "Notion's free plan is getting too restrictive, so I found a better open-source alternative",
+      "title_ar": "",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE05dkd4SkRPSlZ0V2JqRjZZNXdOT2hzYnpDUVo2NFczaHVZUlRBQnRVcTFfdmRocDRyRFBHSzVSaWFkNDF0N3VUNC1mbmxBOE5RSmZGeDdsZVR1NEtaTzJmQ1EtSFZyV3Z1RWl2azZSMA?oc=5",
+      "topic": "free",
+      "sources": [
+        "x"
+      ],
+      "topics": [
+        "free"
+      ],
+      "days": 1,
+      "score": 94.27,
+      "taste": 0.713,
+      "ar": "",
+      "meta": {
+        "query": "site:x.com (\"free tier\" OR \"free credits\" OR \"free trial\" OR \"no API key\" OR \"free plan\") when:7d"
+      }
+    },
+    {
+      "id": "c8a2055483f945ea",
+      "title": "Every package, model, MCP server, and skill an AI agent loads becomes part of its supply chain. The AI SafetyCheck Hub from @enkryptai by Anaconda scans those components before teams trust them. Learn more:",
+      "title_ar": "AI SafetyCheck Hub من Anaconda يفحص مكونات سلسلة توريد وكلاء الذكاء الاصطناعي",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1sUXdOWU1oQk1OSGNvQ3ZzSE5zaHlqMS1aeWt5NWVDSldCMUNVNEJmdXgteUVNem9OQ2JMblFtdHUzWFV2c0pxYS1UakxhRUNEM0QtU3hSbC1hLVkySDlmOU5B?oc=5",
+      "topic": "harness",
+      "sources": [
+        "x"
+      ],
+      "topics": [
+        "harness"
+      ],
+      "days": 1,
+      "score": 93.83,
+      "taste": 0.641,
+      "ar": "أطلقت Anaconda أداة AI SafetyCheck Hub لفحص الحزم والنماذج وخوادم MCP والمهارات التي يحمّلها وكلاء الذكاء الاصطناعي، لضمان أمان سلسلة التوريد قبل اعتمادها من قبل الفرق.",
+      "meta": {
+        "query": "site:x.com (harness OR \"coding agent\" OR skill OR \"agent skills\") when:3d"
       }
     },
     {
@@ -289,126 +411,6 @@
       "meta": {
         "query": "site:x.com (agent OR agents OR agentic OR MCP) when:3d"
       }
-    },
-    {
-      "id": "7336d78e2e257ffc",
-      "title": "AMAZON $AMZN RELEASES ERGO, ITS FIRST OPEN-WEIGHT AI MODEL Ergo is a 1.1 trillion-parameter mixture-of-experts model with 55B active parameters, built for agentic coding and long-horizon tasks. The model weights are available for free on Huggi",
-      "title_ar": "",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1oV08yQ2JHMU1rRml1cV9vZ2FEQTBBYjFGZ3AxS1FiZmhPcGp5R2lYQl9rbHJiVWNrRHFzRUFlamx3a083R3lzcmhKdlNaSlhhZ1JTNi1QZjVQNEp2c0ZKdHduNA?oc=5",
-      "topic": "devtools",
-      "sources": [
-        "x"
-      ],
-      "topics": [
-        "devtools"
-      ],
-      "days": 1,
-      "score": 90.19,
-      "taste": 0.845,
-      "ar": "",
-      "meta": {
-        "query": "site:x.com (developer OR coding OR IDE OR compiler) when:3d"
-      }
-    },
-    {
-      "id": "6b473c62cdd123de",
-      "title": "Just shipped v0.2.0 for both Laravel for Go and Laravel for Rust with a few small breaking API cleanups. ✨ Both frameworks now bundle an internal upgrade guide inside the Go module / Rust crate, and the starter kits ship with an upgrade skill (𝚞𝚙𝚐𝚛𝚊𝚍𝚒𝚗𝚐",
-      "title_ar": "",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBxcTdfVHpBNUViZFNaS01LWjBSbWE0Ry1RcnU3RUZmVUN4ZlE3OUhucE1UcVlNOHhWelJPMG5OdXpyWU8tdWJIaE51eFlGQzJaRjVsamlaYzcxRFZ5TFVtbVRYaw?oc=5",
-      "topic": "harness",
-      "sources": [
-        "x"
-      ],
-      "topics": [
-        "harness"
-      ],
-      "days": 1,
-      "score": 89.89,
-      "taste": 0.801,
-      "ar": "",
-      "meta": {
-        "query": "site:x.com (harness OR \"coding agent\" OR skill OR \"agent skills\") when:3d"
-      }
-    },
-    {
-      "id": "b69ff5648c05c328",
-      "title": "What Is Grok AI? Free Tier, Grok 4.7 and Prices (2026)",
-      "title_ar": "",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9JM0ZtUldQRjVRUUI0UzNEdUpSQ1plQ242NE9KaV9JdlBhcjVlX0g0Tl9zWU9uWmo0Qm9FeEstTXdlQlBOaElSNzdZWXQ?oc=5",
-      "topic": "free",
-      "sources": [
-        "news"
-      ],
-      "topics": [
-        "free"
-      ],
-      "days": 1,
-      "score": 89.23,
-      "taste": 0.805,
-      "ar": "",
-      "meta": {
-        "query": "\"free tier\" OR \"free plan\" OR \"open source alternative\" when:7d"
-      }
-    },
-    {
-      "id": "cdc73f89ac9291e2",
-      "title": "Amazon dropped a open weights model helping boost US open source We will evaluate it to see if it compares to Chinese open source Given their track record, it makes sense to be somewhat skeptical. US open source has been so useless that these models",
-      "title_ar": "",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBLZHZkQ0RCcy1KeGQ5UWo4cVpjUUlWQXYwb1ZLT0VCa1lGalV0ZWtqU3hBWUcwdUt3NXFkeDY5angtOUhSZklqRXBzTE5vUGlWV3ZfYnUtR0xWU254OWg2Tg?oc=5",
-      "topic": "opensource",
-      "sources": [
-        "x"
-      ],
-      "topics": [
-        "opensource"
-      ],
-      "days": 1,
-      "score": 89.17,
-      "taste": 0.82,
-      "ar": "",
-      "meta": {
-        "query": "site:x.com (\"open source\" OR \"open-source\" OR \"self-hosted\") when:3d"
-      }
-    },
-    {
-      "id": "cbeceb39c07ebc2d",
-      "title": "Added a model-based testing skill to Stately Skills 🧪 Your agent models app flows as state machines, then Playwright tests *every* path through it > \"test the checkout flow with model-based testing\" > \"replace our onboarding E2E tests with MBT\"",
-      "title_ar": "",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Pam5hOEx5SndRTUpJOFBLV1ZMTjRtdDdtQ1duUHZaU2lSN1Y3VFFBbUlVMkFnWUgyT2t3S3oyN1JhMUZHS2prYW9neGduUmJqdUZIU3VwWFhSTmYxNHVRSHQ2eWhCMk9RNkxxbQ?oc=5",
-      "topic": "harness",
-      "sources": [
-        "x"
-      ],
-      "topics": [
-        "harness"
-      ],
-      "days": 1,
-      "score": 88.49,
-      "taste": 0.635,
-      "ar": "",
-      "meta": {
-        "query": "site:x.com (harness OR \"coding agent\" OR skill OR \"agent skills\") when:3d"
-      }
-    },
-    {
-      "id": "ca736531097e2947",
-      "title": "Podcast #21: Amazon's Ergo Open Model, US-China Gap Check-In, Escalating Geopolitics, and 2027 RSI Predictions",
-      "title_ar": "",
-      "url": "https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model",
-      "topic": "research",
-      "sources": [
-        "newsletter"
-      ],
-      "topics": [
-        "research"
-      ],
-      "days": 1,
-      "score": 88.29,
-      "taste": 0.603,
-      "ar": "",
-      "meta": {
-        "outlet": "Interconnects"
-      }
     }
   ],
   "shelves": {
@@ -488,6 +490,26 @@
         "days": 1,
         "score": 47.08,
         "taste": 0.725,
+        "ar": "",
+        "meta": {
+          "outlet": "Interconnects"
+        }
+      },
+      {
+        "id": "a472c2a4d6132584",
+        "title": "RSI's human factors",
+        "title_ar": "",
+        "url": "https://www.interconnects.ai/p/rsis-human-factors",
+        "topic": "research",
+        "sources": [
+          "newsletter"
+        ],
+        "topics": [
+          "research"
+        ],
+        "days": 1,
+        "score": 46.7,
+        "taste": 0.452,
         "ar": "",
         "meta": {
           "outlet": "Interconnects"

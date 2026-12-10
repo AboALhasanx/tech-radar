@@ -1,265 +1,291 @@
 {
-  "generated_at": "2026-12-04T14:09:25.267282+00:00",
-  "fetched": 815,
+  "generated_at": "2026-12-10T21:33:55.741302+00:00",
+  "fetched": 809,
   "stories": [
     {
-      "id": "10d209a3fa8beec1",
-      "title": "update: it’s free open source software! Awesome work by @amypretzel",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE15cTh6d1ZuYUczNFIwRHJaVjU1N0Jqb3lGX2xDR28zMzVFM0JjNTRkWm5UWUlLSWFYMVkySWFEX2dkaWVGUWpmV1ZiZGxwb3V5YURDOHJteVFzamNaMHBIaXBR?oc=5",
-      "source": "x",
-      "topic": "opensource",
-      "published": "2026-12-04T12:45:20+00:00",
-      "summary": "update: it’s free open source software! Awesome work by @amypretzel https://t.co/quggtamsMJ X",
-      "engagement": 0.0,
-      "score": 71.89,
-      "niche_hits": [],
-      "meta": {
-        "query": "site:x.com (\"open source\" OR \"open-source\" OR \"self-hosted\") when:3d",
-        "taste": 0.9523
-      },
-      "title_ar": "تحديث: البرنامج أصبح مفتوح المصدر مجاناً",
-      "ar": "أُعلن عن تحويل البرنامج إلى برمجيات مفتوحة المصدر مجانية، مع إشادة بالعمل الذي قام به @amypretzel.",
-      "sources": [
-        "x"
-      ],
-      "taste": 0.952
-    },
-    {
-      "id": "85a1c0619bcfc207",
-      "title": "Boeing Bench: MiniMax M4 result is awesome! (open source is catching up fast)",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1UNUhnWnd3ODYtbjZGejNLODJTT1ltNlItTWNkTVA5SkpNMjhiQ3BYa3ctaGdFcWRFRUNDVGFoUkRTNG8yNjJGcVg5SnBnTldhanp1U2pDaEVRbkN5Yk5KMzlSdw?oc=5",
-      "source": "x",
-      "topic": "opensource",
-      "published": "2026-12-04T10:09:09+00:00",
-      "summary": "Boeing Bench: MiniMax M4 result is awesome! (open source is catching up fast) X",
-      "engagement": 0.0,
-      "score": 70.35,
-      "niche_hits": [],
-      "meta": {
-        "query": "site:x.com (\"open source\" OR \"open-source\" OR \"self-hosted\") when:3d",
-        "taste": 0.9137
-      },
-      "title_ar": "Boeing Bench: نتائج MiniMax M4 رائعة (البرمجيات مفتوحة المصدر تلحق بسرعة)",
-      "ar": "أظهرت اختبارات Boeing Bench أداءً ممتازاً لنموذج MiniMax M4، مما يؤكد أن نماذج الذكاء الاصطناعي مفتوحة المصدر تتقدم بسرعة لتنافس النماذج المغلقة.",
-      "sources": [
-        "x"
-      ],
-      "taste": 0.914
-    },
-    {
-      "id": "0b76e0d29b68a8db",
-      "title": "Future of Software Is Open Source",
-      "url": "https://bexx.io/post/future-of-software-is-open-source/",
+      "id": "a11d57f90ec8f0be",
+      "title": "GitLab Pushes a Prompt Injection to Every Instance",
+      "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
       "source": "hackernews",
       "topic": "dev",
-      "published": "2026-12-04T06:34:56+00:00",
+      "published": "2026-12-10T20:13:06+00:00",
       "summary": "",
-      "engagement": 161.0,
-      "score": 68.82,
+      "engagement": 160.0,
+      "score": 68.76,
       "niche_hits": [],
       "meta": {
-        "points": 161,
-        "comments": 120,
-        "hn_url": "https://news.ycombinator.com/item?id=50757204",
-        "taste": 0.9781
+        "points": 160,
+        "comments": 72,
+        "hn_url": "https://news.ycombinator.com/item?id=50843712",
+        "taste": 0.3801
       },
-      "title_ar": "مستقبل البرمجيات هو مفتوح المصدر",
-      "ar": "يؤكد العنوان على أن الاتجاه المستقبلي لتطوير البرمجيات يعتمد بشكل أساسي على البرمجيات مفتوحة المصدر، دون تفاصيل إضافية في النص المقدم.",
+      "title_ar": "GitLab يدفع حقن الأوامر (Prompt Injection) إلى كل نسخة",
+      "ar": "أشار تقرير إلى أن منصة GitLab قامت بتفعيل ميزة أو تحديثاً يتضمن حقن الأوامر (Prompt Injection) في جميع نسخها. التفاصيل التقنية الدقيقة محدودة بناءً على العنوان فقط.",
       "sources": [
-        "hackernews"
-      ],
-      "taste": 0.978
-    },
-    {
-      "id": "e8445d0822cf1434",
-      "title": "5 apps/sites coders must know about - Manage parallel AI coding agents - Free AI coding agent skills - Browser automation for AI agents ponytail.dev- Token-saving AI coding skill",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5lMERqRnNlTDFKTGYzX2tCR0k3MDlLSnM3UnBQVFVaYUF2TzBIMVU1RGpEeGNvTjl0VFI5dXdtV0FaZDFmUHhPVC1SUnlhTG1vZW1KVHhSbjB2T3kwWnItTEdR?oc=5",
-      "source": "x",
-      "topic": "devtools",
-      "published": "2026-12-04T07:28:19+00:00",
-      "summary": "5 apps/sites coders must know about https://t.co/Ae1I88fQ4e - Manage parallel AI coding agents https://t.co/xwaoz9Xlvz - Free AI coding agent skills https://t.co/HhPgAJLCCo - Browser automation for AI agents ponytail.dev- Token-saving AI coding skill https://t. X",
-      "engagement": 0.0,
-      "score": 68.52,
-      "niche_hits": [],
-      "meta": {
-        "query": "site:x.com (developer OR coding OR IDE OR compiler) when:3d",
-        "taste": 0.8811
-      },
-      "title_ar": "5 تطبيقات ومواقع يجب على المبرمجين معرفتها لإدارة وكلاء الذكاء الاصطناعي",
-      "ar": "قائمة بأدوات مهمة للمطورين تشمل إدارة وكلاء البرمجة المتوازيين، ومهارات مجانية لوكلاء الذكاء الاصطناعي، وأتمتة المتصفح، ومهارات لتوفير الرموز (Tokens).",
-      "sources": [
-        "x"
-      ],
-      "taste": 0.881
-    },
-    {
-      "id": "d2855d4f04fb9202",
-      "title": "Now you can connect your agent to any other from @Fetch_ai's 3M+ agent library FOR FREE. Devs: just add ASI:One to your stack. Its chat completions API works with the client code you already have. (1) point it at (2) pick a model: asi",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE00LTFCU1NCX1VMYXY3VUxrZWtVMzJvUGFlWjhPbW0tdFM1bVJwWHBEaDJHdHBaYjZFcG5DRk5JWjNJY0JLSE9nVndHblVOSktKb1E1eGFwajVXWXBhcGc?oc=5",
-      "source": "x",
-      "topic": "agents",
-      "published": "2026-12-04T12:12:49+00:00",
-      "summary": "Now you can connect your agent to any other from @Fetch_ai's 3M+ agent library FOR FREE. Devs: just add ASI:One to your stack. Its chat completions API works with the client code you already have. (1) point it at https://t.co/K8gp6Hs8xb (2) pick a model: asi X",
-      "engagement": 0.0,
-      "score": 67.47,
-      "niche_hits": [],
-      "meta": {
-        "query": "site:x.com (agent OR agents OR agentic OR MCP) when:3d",
-        "taste": 0.8268
-      },
-      "title_ar": "اتصل وكيلك بأي وكيل آخر من مكتبة Fetch_ai المجانية عبر ASI:One",
-      "ar": "أصبح بإمكان المطورين ربط وكلاءهم مع أكثر من 3 ملايين وكيل في مكتبة Fetch_ai مجاناً باستخدام واجهة برمجة تطبيقات ASI:One، والتي تعمل مع أكواد العملاء الحالية.",
-      "sources": [
-        "x"
-      ],
-      "taste": 0.827
-    },
-    {
-      "id": "aa925caee726afb3",
-      "title": "An update on the X algorithm update: X just flipped the last switch for its engagement bait labels to ON in the open source code overnight applies to any account size, big or small both switches are now in the code and ON, so a post X thinks is pushing people t",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9oV1BDOERtSTY3ZlQ5MDl5VDYyZUtyMnM1UDBpVFlaNkd2M3dGdWxyR0NMbzhzajdPa0NsR09yT0NTMUhpeDJRVW43SHJGejZVMDdDa0hUbGhpRU9QN01RYlVTUQ?oc=5",
-      "source": "x",
-      "topic": "opensource",
-      "published": "2026-12-04T10:42:15+00:00",
-      "summary": "An update on the X algorithm update: X just flipped the last switch for its engagement bait labels to ON in the open source code overnight applies to any account size, big or small both switches are now in the code and ON, so a post X thinks is pushing people t X",
-      "engagement": 0.0,
-      "score": 64.9,
-      "niche_hits": [],
-      "meta": {
-        "query": "site:x.com (\"open source\" OR \"open-source\" OR \"self-hosted\") when:3d",
-        "taste": 0.7775
-      },
-      "title_ar": "تحديث على خوارزمية X: تفعيل ملصقات إغراء التفاعل في الكود مفتوح المصدر",
-      "ar": "قامت منصة X بتفعيل آخر مفتاح لتفعيل ملصقات \"إغراء التفاعل\" (engagement bait) في كودها مفتوح المصدر، مما يعني تطبيق هذا الإجراء على جميع الحسابات بغض النظر عن حجمها.",
-      "sources": [
-        "x"
-      ],
-      "taste": 0.777
-    },
-    {
-      "id": "fd1eb4d761f02ec4",
-      "title": "You can also use MCP so your own agent can query authorized books, or use local A2A to hand a reading task to Leafhour",
-      "url": "https://mastodon.social/@cubxxw/117728275845915991",
-      "source": "mastodon",
-      "topic": "community",
-      "published": "2026-12-04T13:28:47.830000+00:00",
-      "summary": "You can also use MCP so your own agent can query authorized books, or use local A2A to hand a reading task to Leafhour. Leafhour is now open source. You can read online, download it from the App Store (availability depends on your Apple Account region), or run it locally. There isn't a lot of good product sense yet for reading-agent products. I'd welcome your feedback. https:// leafhour.com/ https",
-      "engagement": 0.0,
-      "score": 64.2,
-      "niche_hits": [],
-      "meta": {
-        "account": "cubxxw",
-        "taste": 0.8703
-      },
-      "title_ar": "",
-      "ar": "",
-      "sources": [
+        "hackernews",
         "mastodon"
       ],
-      "taste": 0.87
+      "taste": 0.38
     },
     {
-      "id": "1045f596ef581b69",
-      "title": "Jensen’s support for open source AI will NOT be stopped: “in order for America to innovate freely we have to have open models. we must keep AI safe and the best way to do that is with open models and open systems.”",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1QYlc2cFllTFZseXNvS1FKYjB6MVBMWWZGcUNKM00tOFpsd1FiX1RsOVpTbjU3M25SY0RxaG5MNmctOHZZQXdEZlRUZWZRaWFZaGxaSFEwOWhrMms1Y1Bpbks4TElSRkRZSUFV?oc=5",
-      "source": "x",
-      "topic": "opensource",
-      "published": "2026-12-04T09:30:35+00:00",
-      "summary": "Jensen’s support for open source AI will NOT be stopped: “in order for America to innovate freely we have to have open models. we must keep AI safe and the best way to do that is with open models and open systems.” X",
-      "engagement": 0.0,
-      "score": 61.08,
-      "niche_hits": [],
-      "meta": {
-        "query": "site:x.com (\"open source\" OR \"open-source\" OR \"self-hosted\") when:3d",
-        "taste": 0.6819
-      },
-      "title_ar": "",
-      "ar": "",
-      "sources": [
-        "x"
-      ],
-      "taste": 0.682
-    },
-    {
-      "id": "6b473c62cdd123de",
-      "title": "Just shipped v0.2.0 for both Laravel for Go and Laravel for Rust with a few small breaking API cleanups. ✨ Both frameworks now bundle an internal upgrade guide inside the Go module / Rust crate, and the starter kits ship with an upgrade skill (𝚞𝚙𝚐𝚛𝚊𝚍𝚒𝚗𝚐",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBxcTdfVHpBNUViZFNaS01LWjBSbWE0Ry1RcnU3RUZmVUN4ZlE3OUhucE1UcVlNOHhWelJPMG5OdXpyWU8tdWJIaE51eFlGQzJaRjVsamlaYzcxRFZ5TFVtbVRYaw?oc=5",
+      "id": "0972ef54df3d1161",
+      "title": "BREAKING: This free Claude skill builds consultant-style decks with a source for every number. Google's Gemini team and Empero AI put 2 more free open-source projects on GitHub, and here's how all 3 work 👇",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE96ZDZ6U05QMU44RXE4a0s4MWczcVg3aE9UaC1QT1NRdTlIeDBhMnk0Uy0wWThxRndzYmx6MWpqb0JjUGJEM3JIYWpraEZId25VSkh1dFZqOXdEUGtUR0VtNQ?oc=5",
       "source": "x",
       "topic": "harness",
-      "published": "2026-12-04T00:27:32+00:00",
-      "summary": "Just shipped v0.2.0 for both Laravel for Go and Laravel for Rust with a few small breaking API cleanups. ✨ Both frameworks now bundle an internal upgrade guide inside the Go module / Rust crate, and the starter kits ship with an upgrade skill (𝚞𝚙𝚐𝚛𝚊𝚍𝚒𝚗𝚐- X",
+      "published": "2026-12-10T18:01:04+00:00",
+      "summary": "BREAKING: This free Claude skill builds consultant-style decks with a source for every number. Google's Gemini team and Empero AI put 2 more free open-source projects on GitHub, and here's how all 3 work 👇 X",
       "engagement": 0.0,
-      "score": 61.06,
+      "score": 67.89,
       "niche_hits": [],
       "meta": {
         "query": "site:x.com (harness OR \"coding agent\" OR skill OR \"agent skills\") when:3d",
-        "taste": 0.8009
+        "taste": 0.6973
+      },
+      "title_ar": "مهارات Claude المجانية لبناء عروض تقديمية بأسلوب الاستشاريين، ومشاريع مفتوحة المصدر جديدة من Gemini وEmpero AI",
+      "ar": "أطلقت فرق Google Gemini وEmpero AI ثلاثة مشاريع مفتوحة المصدر على GitHub، تشمل مهارة مجانية لـ Claude تتيح إنشاء عروض تقديمية احترافية مع مصادر لكل الأرقام. يوضح المنشور كيفية عمل هذه الأدوات الثلاث.",
+      "sources": [
+        "x"
+      ],
+      "taste": 0.697
+    },
+    {
+      "id": "563adad1b16919e3",
+      "title": "Proton launches Lumo Code, an open-source coding agent – but can you trust it?",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPd2FKTDNBMUMyLWFWTVNxZXd5NF9KY2hIYm5PREVfZHM3T0lZSHF0clNDLXNkRTdJSkdQZ3hfMnEwUjd5RXlEVGNJNXJVSWZoMWJOLTFQU3dNUmROV0xPd2VUMVlJZXp3SXp4b2lId2VDZjM2Tk8zYTBoN1B6V2xtelpQZjdFTEtnQ2V6Yg?oc=5",
+      "source": "news",
+      "topic": "dev",
+      "published": "2026-12-10T11:00:00+00:00",
+      "summary": "Proton launches Lumo Code, an open-source coding agent – but can you trust it? ZDNET",
+      "engagement": 0.0,
+      "score": 67.63,
+      "niche_hits": [],
+      "meta": {
+        "query": "open source OR developer tools when:3d",
+        "taste": 0.9044
+      },
+      "title_ar": "Proton تطلق Lumo Code، وكيل برمجة مفتوح المصدر، لكن هل يمكن الوثوق به؟",
+      "ar": "أطلقت شركة Proton وكيل برمجة مفتوح المصدر باسم Lumo Code. يثير الخبر تساؤلات حول مدى موثوقية الأداة الجديدة في مجال البرمجة.",
+      "sources": [
+        "mastodon",
+        "news"
+      ],
+      "taste": 0.904
+    },
+    {
+      "id": "2d1f288573685424",
+      "title": "Canva Cora Cheat Sheet: What You Can Do on the Free Plan",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9Bd3RCRUpMTU5ieEVpR2d3ekZnRHBZcVJ0OFJadnJxMDFMTUdudVhGX19qcjFpUEh4UThDa3VsdnhvdFBkR3BTN1Q3eHFjZEEybFdzZlY0WllIaUFkNExZZWI4aU42TkxmdVlCUjBhelB6UU0?oc=5",
+      "source": "news",
+      "topic": "free",
+      "published": "2026-12-10T17:22:57+00:00",
+      "summary": "Canva Cora Cheat Sheet: What You Can Do on the Free Plan TechRepublic",
+      "engagement": 0.0,
+      "score": 67.45,
+      "niche_hits": [],
+      "meta": {
+        "query": "\"free tier\" OR \"free plan\" OR \"open source alternative\" when:7d",
+        "taste": 0.6373
+      },
+      "title_ar": "دليل Canva Cora: ما الذي يمكنك فعله في الخطة المجانية",
+      "ar": "قدمت TechRepublic دليلاً شاملاً يوضح الميزات المتاحة للمستخدمين في الخطة المجانية من أداة Canva Cora.",
+      "sources": [
+        "news"
+      ],
+      "taste": 0.974
+    },
+    {
+      "id": "de151d7d8f6f6349",
+      "title": "The Vulnerability Flood Is 40 Years of Technical Debt by Gene Spafford [pdf]",
+      "url": "https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf",
+      "source": "hackernews",
+      "topic": "dev",
+      "published": "2026-12-10T19:17:07+00:00",
+      "summary": "",
+      "engagement": 118.0,
+      "score": 67.16,
+      "niche_hits": [],
+      "meta": {
+        "points": 118,
+        "comments": 91,
+        "hn_url": "https://news.ycombinator.com/item?id=50842801",
+        "taste": 0.8208
+      },
+      "title_ar": "فيضان الثغرات الأمنية هو 40 عاماً من الديون التقنية بقلم Gene Spafford",
+      "ar": "نشر الخبير Gene Spafford ورقة بحثية (PDF) تشرح أن العدد الهائل من الثغرات الأمنية الحالية هو نتيجة تراكم 40 عاماً من الديون التقنية في أنظمة البرمجيات.",
+      "sources": [
+        "hackernews"
+      ],
+      "taste": 0.821
+    },
+    {
+      "id": "c8a2055483f945ea",
+      "title": "Every package, model, MCP server, and skill an AI agent loads becomes part of its supply chain. The AI SafetyCheck Hub from @enkryptai by Anaconda scans those components before teams trust them. Learn more:",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1sUXdOWU1oQk1OSGNvQ3ZzSE5zaHlqMS1aeWt5NWVDSldCMUNVNEJmdXgteUVNem9OQ2JMblFtdHUzWFV2c0pxYS1UakxhRUNEM0QtU3hSbC1hLVkySDlmOU5B?oc=5",
+      "source": "x",
+      "topic": "harness",
+      "published": "2026-12-10T13:16:01+00:00",
+      "summary": "Every package, model, MCP server, and skill an AI agent loads becomes part of its supply chain. The AI SafetyCheck Hub from @enkryptai by Anaconda scans those components before teams trust them. Learn more: https://t.co/hZoEHVl2jN X",
+      "engagement": 0.0,
+      "score": 66.8,
+      "niche_hits": [],
+      "meta": {
+        "query": "site:x.com (harness OR \"coding agent\" OR skill OR \"agent skills\") when:3d",
+        "taste": 0.6413
+      },
+      "title_ar": "AI SafetyCheck Hub من Anaconda يفحص مكونات سلسلة توريد وكلاء الذكاء الاصطناعي",
+      "ar": "أطلقت Anaconda أداة AI SafetyCheck Hub لفحص الحزم والنماذج وخوادم MCP والمهارات التي يحمّلها وكلاء الذكاء الاصطناعي، لضمان أمان سلسلة التوريد قبل اعتمادها من قبل الفرق.",
+      "sources": [
+        "x"
+      ],
+      "taste": 0.641
+    },
+    {
+      "id": "473e3474a03873d9",
+      "title": "Me when my coding agent recommends using the most expensive model",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ROUlQWGlzWENCQkVjNU1oOWpKUk1xXy1jYzY0a0ZXcnU4VUtXTXpCMG8tYUcyT1gzT1owSnhMbW1TSjUyUlVVUlZoLTA5QVBKeDY5T3NlT1pNOEg0Wi1HZHlRUQ?oc=5",
+      "source": "x",
+      "topic": "harness",
+      "published": "2026-12-10T04:15:08+00:00",
+      "summary": "Me when my coding agent recommends using the most expensive model X",
+      "engagement": 0.0,
+      "score": 66.08,
+      "niche_hits": [],
+      "meta": {
+        "query": "site:x.com (harness OR \"coding agent\" OR skill OR \"agent skills\") when:3d",
+        "taste": 0.9679
       },
       "title_ar": "",
       "ar": "",
       "sources": [
         "x"
       ],
-      "taste": 0.801
+      "taste": 0.968
     },
     {
-      "id": "ecc3346d79071aa5",
-      "title": "Jensen and NVIDIA are fully committed to open source. He just made the case for them in front of the US Senate. He pointed to Nemotron and OpenShell and argued that open models and open tools are the best way to keep AI safe. Love it!",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9Eejd4MTlEQ0tIWEhTWWZScU5JbW15eW44UVZoeFRESUtjUlY1eENZSE5UOGlkZ1l5MWVVVEZPZlpGd0ozTW4yNUhOTnZpcExUOWNtblBCVjAzNFNoQkpnU3BB?oc=5",
+      "id": "20e56ae8014edc18",
+      "title": "Notion's free plan is getting too restrictive, so I found a better open-source alternative",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE05dkd4SkRPSlZ0V2JqRjZZNXdOT2hzYnpDUVo2NFczaHVZUlRBQnRVcTFfdmRocDRyRFBHSzVSaWFkNDF0N3VUNC1mbmxBOE5RSmZGeDdsZVR1NEtaTzJmQ1EtSFZyV3Z1RWl2azZSMA?oc=5",
+      "source": "x",
+      "topic": "free",
+      "published": "2026-12-10T14:00:08+00:00",
+      "summary": "Notion's free plan is getting too restrictive, so I found a better open-source alternative https://t.co/jwGP0zS8DS X",
+      "engagement": 0.0,
+      "score": 66.0,
+      "niche_hits": [],
+      "meta": {
+        "query": "site:x.com (\"free tier\" OR \"free credits\" OR \"free trial\" OR \"no API key\" OR \"free plan\") when:7d",
+        "taste": 0.713
+      },
+      "title_ar": "",
+      "ar": "",
+      "sources": [
+        "x"
+      ],
+      "taste": 0.713
+    },
+    {
+      "id": "75996eb5db454372",
+      "title": "Cloudflare rebuilt its free AI security-audit skill. Scripts now handle planning. Models read code; a separate model checks findings. ~90% agreement between runs. Typical full audit: $15–100. Full analysis: @Cloudflare #ApplicationSecur",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5hbFZCTkJRU2xwOXhkV1BhVWFJUWpFczlLeVBQWGViVG1sbXRzNWpmbVUzRXVUajBmT3Fjc1NvM25tcXNuOHdPem5SdTdMdTBiVFlINy02VUZqVk9L?oc=5",
+      "source": "x",
+      "topic": "harness",
+      "published": "2026-12-10T16:36:34+00:00",
+      "summary": "Cloudflare rebuilt its free AI security-audit skill. Scripts now handle planning. Models read code; a separate model checks findings. ~90% agreement between runs. Typical full audit: $15–100. Full analysis: https://t.co/vrvQ8Krtpx @Cloudflare #ApplicationSecur X",
+      "engagement": 0.0,
+      "score": 63.4,
+      "niche_hits": [],
+      "meta": {
+        "query": "site:x.com (harness OR \"coding agent\" OR skill OR \"agent skills\") when:3d",
+        "taste": 0.5849
+      },
+      "title_ar": "",
+      "ar": "",
+      "sources": [
+        "x"
+      ],
+      "taste": 0.585
+    },
+    {
+      "id": "b0feb4a3c15ee731",
+      "title": "Introducing DeviceRouter: cloud iOS simulators and Android emulators for your agents. One endpoint, one API key, every simulator from Limrun, Expo, Revyl and run․cloud. More to come. Pay the provider's list price. No markup. Join the Early Access list: https",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9GQjhVWXFYVDZOLWRQVm10TjBqT0FHZkpXR1FmNU1ROVZ6VXBIUDYzYUFfTDdZTVNHcHMzcjVVRDdnVm94dEV5ZzZyVmZEWkxSR1BwNTd3S0djRkNfOHc?oc=5",
+      "source": "x",
+      "topic": "mobile",
+      "published": "2026-12-10T18:08:46+00:00",
+      "summary": "Introducing DeviceRouter: cloud iOS simulators and Android emulators for your agents. One endpoint, one API key, every simulator from Limrun, Expo, Revyl and run․cloud. More to come. Pay the provider's list price. No markup. Join the Early Access list: https X",
+      "engagement": 0.0,
+      "score": 63.25,
+      "niche_hits": [],
+      "meta": {
+        "query": "site:x.com (Flutter OR \"React Native\" OR Expo OR Android) when:7d",
+        "taste": 0.6688
+      },
+      "title_ar": "",
+      "ar": "",
+      "sources": [
+        "x"
+      ],
+      "taste": 0.669
+    },
+    {
+      "id": "a57f5891ec531756",
+      "title": "I built an open source, AI native video editor for humans A team of AI agents edits the video in your style Use Claude Code, Codex or local AI models: one cuts takes, one adds B-roll & another grades color You can review & undo any changes at each step. Bla",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4wOUp3Umx1amNlNDNiWGt5RlZlVnNZd1JMd2RZMXdpa1E2Q3lMU3NCS0k3Q3BER1BORm8wZFVnaXE3Rjh6Sjc4eVhtU2o3czhKc0pUeXhpOWNiMWFwQ1E3MkNn?oc=5",
       "source": "x",
       "topic": "opensource",
-      "published": "2026-12-04T08:30:08+00:00",
-      "summary": "Jensen and NVIDIA are fully committed to open source. He just made the case for them in front of the US Senate. He pointed to Nemotron and OpenShell and argued that open models and open tools are the best way to keep AI safe. Love it! X",
+      "published": "2026-12-10T12:12:55+00:00",
+      "summary": "I built an open source, AI native video editor for humans A team of AI agents edits the video in your style Use Claude Code, Codex or local AI models: one cuts takes, one adds B-roll & another grades color You can review & undo any changes at each step. Bla X",
       "engagement": 0.0,
-      "score": 60.98,
+      "score": 62.89,
       "niche_hits": [],
       "meta": {
         "query": "site:x.com (\"open source\" OR \"open-source\" OR \"self-hosted\") when:3d",
-        "taste": 0.6795
+        "taste": 0.7751
       },
       "title_ar": "",
       "ar": "",
       "sources": [
         "x"
       ],
-      "taste": 0.679
+      "taste": 0.775
     },
     {
-      "id": "9af7703ccc2ea9d6",
-      "title": "I'm thrilled to announce that Compose HotSwan is now fully open source! 🚀 Compose Hot Reload for Android and Compose Multiplatform. Instant UI updates on your running Android app with state preserved.",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9RdUM2cDBVb1pFNll1LTZsVjh0S0tQVFUwUFRBeGVPOEJqODVieVBGVU5HOXRsQTEyeTl6V2VSQ3N1aFVvYjVTMFZxdXpJSjBnNGJUcXQ2SWtwMjFaSGsxNzJwczFzT00?oc=5",
+      "id": "90851327428599d9",
+      "title": "DeltaScience: Benchmarking AI Agents on Real Scientific Problems",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5RaFZzM2MtSFlKODdCMmp4d0dMeFhMMnlvbDhuT05ob1d2VV9rdnRCVDNtZ3N0bzI2WGF3ci03cVlZZ2NkMHlCVkZ5UGUyVXhNRWpjRGFyeWlQLWduOHlWQ2pCWUo?oc=5",
       "source": "x",
-      "topic": "opensource",
-      "published": "2026-12-04T05:59:26+00:00",
-      "summary": "I'm thrilled to announce that Compose HotSwan is now fully open source! 🚀 Compose Hot Reload for Android and Compose Multiplatform. Instant UI updates on your running Android app with state preserved. https://t.co/989Gh3lbG5 X",
+      "topic": "agents",
+      "published": "2026-12-10T19:10:21+00:00",
+      "summary": "DeltaScience: Benchmarking AI Agents on Real Scientific Problems https://t.co/UNTxaMK0qe X",
       "engagement": 0.0,
-      "score": 60.38,
+      "score": 62.4,
       "niche_hits": [],
       "meta": {
-        "query": "site:x.com (\"open source\" OR \"open-source\" OR \"self-hosted\") when:3d",
-        "taste": 0.7509
+        "query": "site:x.com (agent OR agents OR agentic OR MCP) when:3d",
+        "taste": 0.6999
       },
       "title_ar": "",
       "ar": "",
       "sources": [
         "x"
       ],
-      "taste": 0.751
+      "taste": 0.7
     },
     {
-      "id": "f824b0fd93aa94b3",
-      "title": "My new video on AI Coding Daily channel. I Tested NEW MiniMax M4 and GLM-5.4 on Coding Tasks",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBUYkprQ21OMFJ0WExLTHhLTEtsNU9NM0dTekt6bHBuQ2liSEt4TFR3OHVzY1lYcWJpYVNNZGluRmhNYUVzdjcydG1VOEltekh6RUFSN0g3ek9fWFJ2S1FPVm1vVQ?oc=5",
+      "id": "fea99b9187246a24",
+      "title": "Microsoft’s MAI Code 2.1 scores 53 on the Coding Agent Index, level with GPT-6.2 Astra in Codex Microsoft’s MAI Code 2.1 scores 53 on the Coding Agent Index in GitHub Copilot CLI, up 14 points from MAI Code 2 and level with GPT-6.2 Astra in Codex. It sits",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE41UnI4dEQtSTNPanJKLWhJamh5X2RkX2pEYzdGX1BidV8yZXFLcFpBTHhqNzZ4TXlIS2o5VG1sOTVZdXVWNFZDRU9vamUtVF9RN0RULVpkeXVRYW5fUjRxOVBlUGNPaFU?oc=5",
       "source": "x",
-      "topic": "devtools",
-      "published": "2026-12-04T11:21:02+00:00",
-      "summary": "My new video on AI Coding Daily channel. I Tested NEW MiniMax M4 and GLM-5.4 on Coding Tasks https://t.co/hVFfMKANuQ X",
+      "topic": "agents",
+      "published": "2026-12-10T16:07:25+00:00",
+      "summary": "Microsoft’s MAI Code 2.1 scores 53 on the Coding Agent Index, level with GPT-6.2 Astra in Codex Microsoft’s MAI Code 2.1 scores 53 on the Coding Agent Index in GitHub Copilot CLI, up 14 points from MAI Code 2 and level with GPT-6.2 Astra in Codex. It sits X",
       "engagement": 0.0,
-      "score": 59.84,
+      "score": 62.24,
       "niche_hits": [],
       "meta": {
-        "query": "site:x.com (developer OR coding OR IDE OR compiler) when:3d",
-        "taste": 0.696
+        "query": "site:x.com (agent OR agents OR agentic OR MCP) when:3d",
+        "taste": 0.6961
       },
       "title_ar": "",
       "ar": "",
@@ -269,70 +295,48 @@
       "taste": 0.696
     },
     {
-      "id": "46505f9e04e8196d",
-      "title": "Free Software Friday! Many people have gotten used to getting automated transcriptions of our calls",
-      "url": "https://fosstodon.org/@kdkorte/117728398602261391",
-      "source": "mastodon",
-      "topic": "community",
-      "published": "2026-12-04T14:00:00+00:00",
-      "summary": "Free Software Friday! Many people have gotten used to getting automated transcriptions of our calls. Whisper.cpp is an Open Source solution that can transcribe your online and offline conversations on your own hardware and models, without sharing them with Big Tech companies. # AI # opensoure # transcription https:// github.com/ggml-org/whisper.cpp",
+      "id": "c919135bad4f9877",
+      "title": "Coding agents had all of GitHub to learn from. Nicole Fitzgerald of @TacitLabsCo on why AI for drug design has no equivalent: \"The problem is that if we kind of zoom out to think about the really high-value problems in the life sciences, the highest value proble",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBiblNZam41ZjJ0S1ZaVXRnTDU3REVFZmZ6dFpfOUJNRjYwWGtlOE1FSmtTSDFkSFctR0g2emYxNUl2NEdSWTMwTVlfRlZPclRkQzdvREdEZjg?oc=5",
+      "source": "x",
+      "topic": "devtools",
+      "published": "2026-12-10T18:15:15+00:00",
+      "summary": "Coding agents had all of GitHub to learn from. Nicole Fitzgerald of @TacitLabsCo on why AI for drug design has no equivalent: \"The problem is that if we kind of zoom out to think about the really high-value problems in the life sciences, the highest value proble X",
       "engagement": 0.0,
-      "score": 59.72,
+      "score": 61.2,
       "niche_hits": [],
       "meta": {
-        "account": "kdkorte@fosstodon.org",
-        "taste": 0.8196
+        "query": "site:x.com (developer OR coding OR IDE OR compiler) when:3d",
+        "taste": 0.6699
       },
       "title_ar": "",
       "ar": "",
       "sources": [
-        "mastodon"
+        "x"
       ],
-      "taste": 0.82
+      "taste": 0.67
     },
     {
-      "id": "f210d6c3008b1ac6",
-      "title": "IOP System Engineer (Open source) Recruitment 2026: Walk-in",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSWxoak82ZHo0NmZtYXFySUxlZW9XN3ZmV0E4NU00RkRicU12WTJ0ZWVTNVZid04xcEs5LXd4bzNyb2Jnd1ZGdWgxVjYxNWZXWDFXaUlYWHhPcGV5UHNaMHNubHowbHNkRkhUQzBFUlpibzF2ekRPVGl1RVFTQ2lOdm9IZFVhaWNJZVpsRWRfbWJ4cEdYcnpSamVR?oc=5",
+      "id": "429683f6f071c1da",
+      "title": "H2O.ai Open Source Passes 60 Million Downloads Across H2O-3, H2O Wave and Its Open Models",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWUpWXzMzaWx0dkRNNXpLem9kWkJtczJqVERXZkJBUmFTeWFWVW9xM01OeXg2djZ1bzhLLUgtSEprb2RUQnFVMU9CYTJjZThyR0RXQW5EU0E1Rm9GRHMxNDNVeGh6cmVXNjlEQ3lmNGV5TkU1ZWJoSms1dGF4dXgyQ0RNLVZVUWZGMnlzbjJHZWx4dDBCV0cyNkJGSkhPMnU4Nzh2UElQOXZWS1U5Yk5Z?oc=5",
       "source": "news",
       "topic": "dev",
-      "published": "2026-12-04T12:50:16+00:00",
-      "summary": "IOP System Engineer (Open source) Recruitment 2026: Walk-in FreeJobAlert.Com",
+      "published": "2026-12-10T19:00:00+00:00",
+      "summary": "H2O.ai Open Source Passes 60 Million Downloads Across H2O-3, H2O Wave and Its Open Models 01net",
       "engagement": 0.0,
-      "score": 59.51,
+      "score": 60.5,
       "niche_hits": [],
       "meta": {
         "query": "open source OR developer tools when:3d",
-        "taste": 0.8837
+        "taste": 0.9564
       },
       "title_ar": "",
       "ar": "",
       "sources": [
         "news"
       ],
-      "taste": 0.884
-    },
-    {
-      "id": "ca736531097e2947",
-      "title": "Podcast #21: Amazon's Ergo Open Model, US-China Gap Check-In, Escalating Geopolitics, and 2027 RSI Predictions",
-      "url": "https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model",
-      "source": "newsletter",
-      "topic": "research",
-      "published": "2026-12-02T19:56:47+00:00",
-      "summary": "Florian Brand and Nathan Lambert are now podcasting once a month for Interconnects.",
-      "engagement": 0.0,
-      "score": 58.13,
-      "niche_hits": [],
-      "meta": {
-        "outlet": "Interconnects",
-        "taste": 0.6033
-      },
-      "title_ar": "",
-      "ar": "",
-      "sources": [
-        "newsletter"
-      ],
-      "taste": 0.603
+      "taste": 0.956
     }
   ]
 }
