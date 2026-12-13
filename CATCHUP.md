@@ -1,6 +1,6 @@
-# ما فاتك — آخر 30 يوم — حتى 2026-12-06
+# ما فاتك — آخر 30 يوم — حتى 2026-12-13
 
-> **783** قصة من **11** يوم تغطية · مرتبة بـ**طول البقاء** مو بالحداثة
+> **913** قصة من **13** يوم تغطية · مرتبة بـ**طول البقاء** مو بالحداثة
 
 ## الأهم
 
@@ -103,7 +103,16 @@
 - **المصادر:** X · **ظهر في 1 يوم** · **أعلى نقاط:** 72 · **تطابق:** 71%
 - [افتح الرابط](https://news.google.com/rss/articles/CBMiZEFVX3lxTE84Q19XVmttbXUyTXc0aWNrM2JOcC1nTzVhWER3cFI5alIxRnoyU0FFVFhnMkwzUWliWUk0TXc3ZEtKM0k4bUw3OHQwWVJwbzBXa3Fiamd4cThFSXFPcTAzR1EtWjk?oc=5)
 
-### 12. علي بابا تكشف عن نموذج ذكاء اصطناعي رئيسي جديد في تحدٍّ للمنافسين الأمريكيين
+### 12. دليل Canva Cora: ما الذي يمكنك فعله في الخطة المجانية
+
+**العنوان الأصلي:** Canva Cora Cheat Sheet: What You Can Do on the Free Plan
+
+قدمت TechRepublic دليلاً شاملاً يوضح الميزات المتاحة للمستخدمين في الخطة المجانية من أداة Canva Cora.
+
+- **المصادر:** صحافة · **ظهر في 1 يوم** · **أعلى نقاط:** 67 · **تطابق:** 97%
+- [افتح الرابط](https://news.google.com/rss/articles/CBMic0FVX3lxTE9Bd3RCRUpMTU5ieEVpR2d3ekZnRHBZcVJ0OFJadnJxMDFMTUdudVhGX19qcjFpUEh4UThDa3VsdnhvdFBkR3BTN1Q3eHFjZEEybFdzZlY0WllIaUFkNExZZWI4aU42TkxmdVlCUjBhelB6UU0?oc=5)
+
+### 13. علي بابا تكشف عن نموذج ذكاء اصطناعي رئيسي جديد في تحدٍّ للمنافسين الأمريكيين
 
 **العنوان الأصلي:** Alibaba unveils new flagship AI model in challenge to US rivals
 
@@ -112,7 +121,7 @@
 - **المصادر:** صحافة · X · **ظهر في 1 يوم** · **أعلى نقاط:** 74 · **تطابق:** 69%
 - [افتح الرابط](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBIdXVTaElCWkU4aW1PNzJCMFdadF9pY19ucGRFZ2p3Tng2ZVhmV3d4TGdhTXZqczJ3R21HVC0wb05SM3ZmbW1ycW9yVzg0aFg2YmlNSG1CMlRaSmZKeXA4bTE0Yk0?oc=5)
 
-### 13. Dim يصبح مفتوح المصدر: وكيل يعتمد على الخط الزمني للأحداث ونظام إضافات كامل
+### 14. Dim يصبح مفتوح المصدر: وكيل يعتمد على الخط الزمني للأحداث ونظام إضافات كامل
 
 **العنوان الأصلي:** Dim is now open source. An agent paradigm built on an event-driven timeline and a fully plugin-based runtime — it grows and iterates within the environment it runs in. Explore Dim and the source :
 
@@ -121,12 +130,21 @@
 - **المصادر:** X · **ظهر في 1 يوم** · **أعلى نقاط:** 74 · **تطابق:** 94%
 - [افتح الرابط](https://news.google.com/rss/articles/CBMiYEFVX3lxTFA4a2cxVjA1TmtEeVUxQ2NJc2paRmsxOGx4MTVHYzMyZGRjaVNkbjJnMWV2b1hKOUhyenhOYWxfa1duMDAzVFdOR2hKRU01b1RKNjNGak5PajJIWnZXVlhidg?oc=5)
 
-### 14. More on all our AI agents here: Grab FREE guide to AI Sales Agents here:
+### 15. Serena تمنح وكلاء البرمجة أدوات رموز بمستوى IDE عبر MCP لإجراء إعادة هيكلة آمنة
+
+**العنوان الأصلي:** Your coding agent can't really refactor code because it only sees text, not symbols. Serena gives agents IDE-level symbol tools over MCP, so cross-file renames and refactors happen safely. Explore it here:
+
+تقدم أداة Serena للوكلاء البرمجيين إمكانية الوصول إلى أدوات رموز (Symbols) بمستوى برامج تطوير المتكاملة (IDE) عبر بروتوكول MCP، مما يتيح إجراء عمليات إعادة تسمية وإعادة هيكلة عبر الملفات بشكل آمن بدلاً من التعامل مع النص فقط.
+
+- **المصادر:** X · **ظهر في 1 يوم** · **أعلى نقاط:** 71 · **تطابق:** 66%
+- [افتح الرابط](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5GOUV6OTJiVFZDSUNteFRjeFJzSExaRjNnVVZmZ3JYU0tKRHhGNDJhU3JtVjBCMVJ6XzdRWkNvaDFhMDRPMUl6b1BKdFh0ZFMwUF8zdnJiM3pqWTE4RkN5Rl80UkVZdw?oc=5)
+
+### 16. More on all our AI agents here: Grab FREE guide to AI Sales Agents here:
 
 - **المصادر:** X · **ظهر في 3 يوم** · **أعلى نقاط:** 64 · **تطابق:** 74%
 - [افتح الرابط](https://news.google.com/rss/articles/CBMiXEFVX3lxTE8yYnZfVDJKMlhkbzF2SVp2NThlYWFuVHM0YS1DeXVqSk1IRks0MkdyV2FmOUFIM3liUWRHVVVkLTl2T1ZrYWtFcGUwRm9nald5eVlCTmdIU2w1OE44?oc=5)
 
-### 15. DeepSeek تطلق وكيل برمجة معززًا بهدف منافسة Anthropic
+### 17. DeepSeek تطلق وكيل برمجة معززًا بهدف منافسة Anthropic
 
 **العنوان الأصلي:** DeepSeek drops enhanced coding agent with aim to rival Anthropic
 
@@ -135,7 +153,7 @@
 - **المصادر:** X · **ظهر في 1 يوم** · **أعلى نقاط:** 70 · **تطابق:** 74%
 - [افتح الرابط](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9xOXU3QkQtLURIVEY5Z2FEblRHeks5MWtHbE9KUUNwMGtTMk13TXRMNU93UlpNbVoyRDh2ekJ2NnNLZXNNLTZHQ3dSWVRtX1JIZWV6bFQzZDZUaU5zb2ZQVWZvSmg?oc=5)
 
-### 16. مشروع helium كان من بين أفضل المشاريع مفتوحة المصدر على GitHub في 2026
+### 18. مشروع helium كان من بين أفضل المشاريع مفتوحة المصدر على GitHub في 2026
 
 **العنوان الأصلي:** helium was one of top open source projects on github in 2026 :D
 
@@ -144,7 +162,16 @@
 - **المصادر:** X · **ظهر في 1 يوم** · **أعلى نقاط:** 73 · **تطابق:** 97%
 - [افتح الرابط](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1icHlkY1Q3LUpJVnJldS0tNDRLTXM1N19BTjdydE1TbjZEUVZrWXI1bDQyNnJfNkxQR1VFTmlBSm95V1J6NHl5WjFwckhuMXRuelczX1N3a3ZLUjAycUdQdFpIOWM?oc=5)
 
-### 17. Google Chrome تطلق مهارة "Modern Web Guidance" لوكلاء البرمجة بالذكاء الاصطناعي
+### 19. تفاعلي عندما يوصي وكيل البرمجة الخاص بي باستخدام أغلى نموذج
+
+**العنوان الأصلي:** Me when my coding agent recommends using the most expensive model
+
+نشر مستخدم على منصة X موقفاً ساخراً يعكس استيائه من توصية أدوات الذكاء الاصطناعي المساعدة (Coding Agents) باستخدام النماذج الأكثر تكلفة، مما يثير تساؤلات حول كفاءة التكلفة في هذه الأدوات.
+
+- **المصادر:** X · **ظهر في 1 يوم** · **أعلى نقاط:** 66 · **تطابق:** 97%
+- [افتح الرابط](https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ROUlQWGlzWENCQkVjNU1oOWpKUk1xXy1jYzY0a0ZXcnU4VUtXTXpCMG8tYUcyT1gzT1owSnhMbW1TSjUyUlVVUlZoLTA5QVBKeDY5T3NlT1pNOEg0Wi1HZHlRUQ?oc=5)
+
+### 20. Google Chrome تطلق مهارة "Modern Web Guidance" لوكلاء البرمجة بالذكاء الاصطناعي
 
 **العنوان الأصلي:** Google Chrome just released Modern Web Guidance skill for AI coding agents. 100% Opensource. ps: try it out with gemini 4 Neon.
 
@@ -153,7 +180,7 @@
 - **المصادر:** X · **ظهر في 1 يوم** · **أعلى نقاط:** 69 · **تطابق:** 78%
 - [افتح الرابط](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9kSGU0QzIwbW5TVFhjNGN1ZTIzdDZLQ2xnamo0bF9lcUtudmxXZ1gydXgyYUlnQVNBU19QU09HQWJUNDJaQkp4ZFBsUkRkNDB5OHZ0S1RkTUpveF9ycURKeFJTeWREUQ?oc=5)
 
-### 18. إطلاق Amazon Ergo، نموذج الأوزان المفتوحة الجديد للهندسة البرمجية وسير العمل الوكيلية
+### 21. إطلاق Amazon Ergo، نموذج الأوزان المفتوحة الجديد للهندسة البرمجية وسير العمل الوكيلية
 
 **العنوان الأصلي:** Introducing Amazon Ergo, our new frontier open weight model for software engineering and agentic workflows. Ergo ranks first among U.S. open weight models on all seven coding benchmarks we report, including 74.2% on DeepSWE. The weights are now a
 
@@ -162,7 +189,7 @@
 - **المصادر:** X · **ظهر في 1 يوم** · **أعلى نقاط:** 72 · **تطابق:** 95%
 - [افتح الرابط](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ock4ta1pBeEMwdHN3VDc5SXc1dm5kSWxuWUxoN1VWMEhEX1RGVFltZlhjbmY3dllnMXZaa0x2V2xtUHFnNHZ6ZkpacnR0OEVRTjFURkZzWXNRbFB5?oc=5)
 
-### 19. انقطاع خدمات Microsoft العالمي
+### 22. انقطاع خدمات Microsoft العالمي
 
 **العنوان الأصلي:** Global Microsoft Outage
 
@@ -171,7 +198,7 @@
 - **المصادر:** Hacker News · Reddit · **ظهر في 1 يوم** · **أعلى نقاط:** 72 · **تطابق:** 66%
 - [افتح الرابط](https://www.cnn.com/2026/11/12/business/live-news/microsoft-global-outage-intl-hnk)
 
-### 20. هندسة التحقق مع e2e: مفتوح المصدر بالكامل ويعمل على جهازك واشتراك الذكاء الاصطناعي
+### 23. هندسة التحقق مع e2e: مفتوح المصدر بالكامل ويعمل على جهازك واشتراك الذكاء الاصطناعي
 
 **العنوان الأصلي:** VERIFICATION ENGINEERING with @e2e → fully open source → runs on your machine & AI subscription
 
@@ -180,12 +207,16 @@
 - **المصادر:** X · **ظهر في 1 يوم** · **أعلى نقاط:** 72 · **تطابق:** 96%
 - [افتح الرابط](https://news.google.com/rss/articles/CBMiZEFVX3lxTE4tdGpaTG1XaE80bkdGWkk2eVQ1cmdrZEJ3OWl5NVdwVi1BdjBDOFgyR3lodDk3NEJleFB5amFUNEhiYmY0VGRhbW56ZDNIZW9LbkY2SlBDSkVsU2lEZlRJS2Vreks?oc=5)
 
-### 21. Build a custom model. Set new benchmarks. Release open weights. @adaption_ai x @Hack_Culture's Adaptive Intelligence Challenge is live: → ₹6 Lakh+ prize pool → ₹50K weekly challenges → Free credits to build → 100% online, open globally Closes D
+### 24. بناء نموذج مخصص، تحطيم أرقام قياسية، وإطلاق أوزان مفتوحة: تحدي الذكاء التكيفي من Adaption AI وHack Culture
+
+**العنوان الأصلي:** Build a custom model. Set new benchmarks. Release open weights. @adaption_ai x @Hack_Culture's Adaptive Intelligence Challenge is live: → ₹6 Lakh+ prize pool → ₹50K weekly challenges → Free credits to build → 100% online, open globally Closes D
+
+أعلنت شركتا Adaption AI وHack Culture عن إطلاق تحدي عالمي مفتوح لبناء نماذج ذكاء اصطناعي مخصصة وإطلاق أوزانها، مع جوائز مالية تصل إلى 6 لakh روبية هندية وتحديات أسبوعية، ويهدف التحدي إلى تشجيع الابتكار في مجال الذكاء التكيفي.
 
 - **المصادر:** X · **ظهر في 1 يوم** · **أعلى نقاط:** 67 · **تطابق:** 89%
 - [افتح الرابط](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBLVmNnd1ZUWjlOeG40Wk9QeGZERWF3dThMbi1ram1NMVNqTHlYQXlVNjMydEhJWGhNUWVfR0F3TmF5eU9PbkVfOXZ4MkVsemw5U3BTLWJxd1Y0MXdMOGxpaG5BVXpXQQ?oc=5)
 
-### 22. تحديث: البرنامج أصبح مفتوح المصدر مجاناً
+### 25. تحديث: البرنامج أصبح مفتوح المصدر مجاناً
 
 **العنوان الأصلي:** update: it’s free open source software! Awesome work by @amypretzel
 
@@ -194,7 +225,7 @@
 - **المصادر:** X · **ظهر في 1 يوم** · **أعلى نقاط:** 72 · **تطابق:** 95%
 - [افتح الرابط](https://news.google.com/rss/articles/CBMiYkFVX3lxTE15cTh6d1ZuYUczNFIwRHJaVjU1N0Jqb3lGX2xDR28zMzVFM0JjNTRkWm5UWUlLSWFYMVkySWFEX2dkaWVGUWpmV1ZiZGxwb3V5YURDOHJteVFzamNaMHBIaXBR?oc=5)
 
-### 23. مكوّنات Bottom-Sheet لـ React Native من مساهمين أساسيين
+### 26. مكوّنات Bottom-Sheet لـ React Native من مساهمين أساسيين
 
 **العنوان الأصلي:** • Provides bottom-sheet components for React Native • Built by core React Native contributors • Install from npm as @swmansion/react-native-bottom-sheet
 
@@ -203,7 +234,16 @@
 - **المصادر:** X · **ظهر في 1 يوم** · **أعلى نقاط:** 71 · **تطابق:** 98%
 - [افتح الرابط](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBMSGZwbVczNzRWWFd1cnhhcTZFRmJtMUxkMUxRbzU2MFI4b05ndnhqNkFYT0pBTjdGZHpjd0tBTXdZVTQwblZ0WWI1bk4xN25XS2lyRGJBbkgzSHlPSmc?oc=5)
 
-### 24. أفضل 5 مستودعات GitHub لهذا الأسبوع
+### 27. Proton تطلق Lumo Code، وكيل برمجة مفتوح المصدر، لكن هل يمكن الوثوق به؟
+
+**العنوان الأصلي:** Proton launches Lumo Code, an open-source coding agent – but can you trust it?
+
+أطلقت شركة Proton وكيل برمجة مفتوح المصدر باسم Lumo Code. يثير الخبر تساؤلات حول مدى موثوقية الأداة الجديدة في مجال البرمجة.
+
+- **المصادر:** Mastodon · صحافة · **ظهر في 1 يوم** · **أعلى نقاط:** 68 · **تطابق:** 90%
+- [افتح الرابط](https://news.google.com/rss/articles/CBMijAFBVV95cUxPd2FKTDNBMUMyLWFWTVNxZXd5NF9KY2hIYm5PREVfZHM3T0lZSHF0clNDLXNkRTdJSkdQZ3hfMnEwUjd5RXlEVGNJNXJVSWZoMWJOLTFQU3dNUmROV0xPd2VUMVlJZXp3SXp4b2lId2VDZjM2Tk8zYTBoN1B6V2xtelpQZjdFTEtnQ2V6Yg?oc=5)
+
+### 28. أفضل 5 مستودعات GitHub لهذا الأسبوع
 
 **العنوان الأصلي:** Top 5 GitHubs of the week 💻 The repos builders starred most this week: a username finder, a security auditor for your coding agent, your own team of AI bots, real-world agent skills, and computer use without screenshots. 🧵
 
@@ -212,7 +252,7 @@
 - **المصادر:** X · **ظهر في 1 يوم** · **أعلى نقاط:** 69 · **تطابق:** 67%
 - [افتح الرابط](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9RbXBBNHM1NExQR3paYzROVTJIR2VsYi03UkZUc0t2VERoOG02M0xoclBiTDNKYjN4UE1Ib2NySmhuV1RJa3I4R09jeVlIaVJjQ1VWTFJFcUNCZVB6?oc=5)
 
-### 25. مطور يستخدم الذكاء الاصطناعي لبناء محرك JavaScript بلغة Go في أيام قليلة
+### 29. مطور يستخدم الذكاء الاصطناعي لبناء محرك JavaScript بلغة Go في أيام قليلة
 
 **العنوان الأصلي:** I used AI and somehow built a JavaScript engine in just 2–3 days. * Pure Go * `unsafe`-free * ES2025 support (99.99% of Test262 tests pass) * Over 3× faster than goja and Sobek * Over 2× faster than cznic's Go port of QuickJS #golang
 
@@ -221,7 +261,7 @@
 - **المصادر:** X · **ظهر في 1 يوم** · **أعلى نقاط:** 70 · **تطابق:** 96%
 - [افتح الرابط](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBLNkc1MjNLRGRkNUVldzE1VU1FV1g3LUhYbGxYVlMxalptZmFkRTZyVU05WXBzLVR4aVJXVkF0TDhCU2JXbGpCc1hhLUlWX05maGFEZ21MZ2lpNFpvNHl3UXp3?oc=5)
 
-### 26. كود مفتوح المصدر لوقف الخسارة المتتبع ATR
+### 30. كود مفتوح المصدر لوقف الخسارة المتتبع ATR
 
 **العنوان الأصلي:** $DXY Open source code for the ATR trailing stop in the post below
 
@@ -229,42 +269,6 @@
 
 - **المصادر:** X · **ظهر في 1 يوم** · **أعلى نقاط:** 71 · **تطابق:** 92%
 - [افتح الرابط](https://news.google.com/rss/articles/CBMiYEFVX3lxTE95dFpPTHRyNml2LU03UWZmR21UQnhFZldyMXpwaThrTGMxMUtNelhrSzRlMnNYektZcmJsSktNNkNaejNlem14U3B1bGFSUWFHT3FlcUhqbzd0VXZpb3FLZw?oc=5)
-
-### 27. اختبار ما إذا كانت مهارة الوكيل (Agent Skill) تساعد فعلياً
-
-**العنوان الأصلي:** Testing Whether an Agent Skill Actually Helps The other day, I asked how you test new Agent Skills and MCP servers. Most replies sounded familiar. Everyone suggested an eval framework, with varying degrees of folks actually running evals. In
-
-ناقش الكاتب طرق اختبار فعالية المهارات الجديدة لوكلاء الذكاء الاصطناعي وخوادم MCP، مشيراً إلى أن معظم التوصيات تدور حول أطر التقييم (eval frameworks) مع تفاوت في تطبيقها فعلياً.
-
-- **المصادر:** X · **ظهر في 1 يوم** · **أعلى نقاط:** 69 · **تطابق:** 63%
-- [افتح الرابط](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5QalhSaWtObGRkN085Vjd6OXo4bDUtRkRhNzhrZEdINl81TU1jUE5DNGJJTFlxNVZ2ZksyNnhOSjdpNFpsYl95c1p5TVVWVVNKNnJXdncyMUFDVzV1?oc=5)
-
-### 28. Claude Fable 5.2 و Mythos 5.2
-
-**العنوان الأصلي:** Claude Fable 5.2 and Mythos 5.2
-
-يذكر العنوان إصدارين جديدين هما Claude Fable 5.2 و Mythos 5.2، لكن المقتطف لا يحتوي على تفاصيل كافية لشرح طبيعة هذه الإصدارات أو مزاياها.
-
-- **المصادر:** Hacker News · X · **ظهر في 1 يوم** · **أعلى نقاط:** 69 · **تطابق:** 30%
-- [افتح الرابط](https://www.anthropic.com/claude-fable-and-mythos-5-2)
-
-### 29. تطبيقات Tableau Data Apps متاحة الآن في بيتا مفتوحة
-
-**العنوان الأصلي:** Tableau Data Apps is now available in open beta! Vibe coding doesn't have to mean ditching data governance. Build custom Tableau Data Apps in Tableau Cloud with any AI agent—running directly on live, trusted data in an admin-controlled environment wit
-
-أصبحت تطبيقات Tableau Data Apps متاحة في مرحلة الاختبار المفتوح، مما يتيح للمستخدمين بناء تطبيقات مخصصة باستخدام وكلاء الذكاء الاصطناعي مع الحفاظ على حوكمة البيانات داخل بيئة Tableau Cloud.
-
-- **المصادر:** X · **ظهر في 1 يوم** · **أعلى نقاط:** 64 · **تطابق:** 92%
-- [افتح الرابط](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5aTnhXUlZnQkVxamtGb0FBLU1WcC1MOTdtT19zMmY2TmFhc2RUVWVNd2dwVnNxRDdoV1NQSWlqMzZ6MUpLaUNJb1JJWjljWjlvUHhXVDFsZVNmUVRH?oc=5)
-
-### 30. وكيل برمجة مفتوح المصدر جديد يفرض التحقق المستقل قبل تعديل الكود
-
-**العنوان الأصلي:** 🔊New Coding Harness! This might replace my DeepSeekHarness. Small local model power-up? ❓What if your local coding agent wasn't allowed to change the codebase until its changes passed independent verification? A new open-source coding agent fro
-
-أُطلق وكيل برمجة مفتوح المصدر جديد يعمل محلياً، يتميز بمنع تعديل قاعدة الكود إلا بعد اجتياز التغييرات لعمليات تحقق مستقلة، مما قد يعزز قدرات النماذج المحلية الصغيرة.
-
-- **المصادر:** X · **ظهر في 1 يوم** · **أعلى نقاط:** 71 · **تطابق:** 89%
-- [افتح الرابط](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9SdU1mSmdNbEk1bE9DUjVYZi1NajhmazI2X2J3T2I2MENMZzlpWjRaOGhJVklBeVJyREZ5ZlNGM0ZtcXZQSnJTd0RRNFNial84SFloMTRyOUFERzJoRkE?oc=5)
 
 ## حسب الثيم
 
@@ -278,7 +282,7 @@
 - [The Organizational AI Gap](https://www.oneusefulthing.org/p/the-organizational-ai-gap)
 - [We built a robotics data engine with Astra-level performance at 125x lower cost. And we are open-sourcing the ](https://x.com/DrJimFan/status/2112597587987689912)
 
-### هارنس / مهارات (60)
+### هارنس / مهارات (73)
 
 - [Expo open-sourced Exact: a cross-platform app runtime with no webview and no JS bridge. One app runs natively ](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ERFA4M2kzU3o4NkgxNHJTYnEyblpRa1l5YWx2VDBHOUpoc2FPWklKYjNMYWo5WHR3NUlDa1lleFlzbGxhQUYtMTV3QlRUYnhmZlR1aWE1VHFsSUJpOE5Z?oc=5)
 - [Here are 10 new free AI agent skills that turn your coding agent into a specialist, even if you've never insta](https://news.google.com/rss/articles/CBMiYEFVX3lxTFBMQWt3UEZVUXZEUF9VWE1nMlh6NFc0YWJfY0ZhSU1VNnF6S19ybzBsQ1psVWFRQlR6d1pTWmFCZkk0MjczSjB4Mlo1N2ZENFRjeTJPM1QyTDlja1VmaDhVeA?oc=5)
@@ -286,29 +290,29 @@
 - [145B parameters. A coding agent running locally. No cloud token bill. @Edge0_AI just released Edge0-145B and E](https://news.google.com/rss/articles/CBMiXkFVX3lxTE01TzJ6bGhnQm5qSXJqNnQ0UW1uc1BhVXg2M1hHazRUbGx0N1o5dXo0ZXZaWG40LUlnNEFFRU03dFNPblpKT2JGWUYxY29QN2tqUEZURWs0RThIVTZubnc?oc=5)
 - [This GitHub repository contains 112 reusable AI agent skills](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ET1VmTGNxRmZnYXM3UExVaUoxYWM1T1lBMm9VY0VDS0NjWFdDMmVzbUg4Ty1fV244dEJsMFdFaDJ5ei1pSm5waEs2bVhtdjc5dnUtRHQwY3J5TWo2VGh1cnRn?oc=5)
 - [I gave a coding agent the Python scripts I wrote at university, and watching it fix them taught me more than t](https://news.google.com/rss/articles/CBMiZEFVX3lxTE84Q19XVmttbXUyTXc0aWNrM2JOcC1nTzVhWER3cFI5alIxRnoyU0FFVFhnMkwzUWliWUk0TXc3ZEtKM0k4bUw3OHQwWVJwbzBXa3Fiamd4cThFSXFPcTAzR1EtWjk?oc=5)
-- [DeepSeek drops enhanced coding agent with aim to rival Anthropic](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9xOXU3QkQtLURIVEY5Z2FEblRHeks5MWtHbE9KUUNwMGtTMk13TXRMNU93UlpNbVoyRDh2ekJ2NnNLZXNNLTZHQ3dSWVRtX1JIZWV6bFQzZDZUaU5zb2ZQVWZvSmg?oc=5)
+- [Your coding agent can't really refactor code because it only sees text, not symbols. Serena gives agents IDE-l](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5GOUV6OTJiVFZDSUNteFRjeFJzSExaRjNnVVZmZ3JYU0tKRHhGNDJhU3JtVjBCMVJ6XzdRWkNvaDFhMDRPMUl6b1BKdFh0ZFMwUF8zdnJiM3pqWTE4RkN5Rl80UkVZdw?oc=5)
 
-### مجاني وفري تير (21)
+### مجاني وفري تير (28)
 
+- [Canva Cora Cheat Sheet: What You Can Do on the Free Plan](https://news.google.com/rss/articles/CBMic0FVX3lxTE9Bd3RCRUpMTU5ieEVpR2d3ekZnRHBZcVJ0OFJadnJxMDFMTUdudVhGX19qcjFpUEh4UThDa3VsdnhvdFBkR3BTN1Q3eHFjZEEybFdzZlY0WllIaUFkNExZZWI4aU42TkxmdVlCUjBhelB6UU0?oc=5)
 - [Build a custom model. Set new benchmarks. Release open weights. @adaption_ai x @Hack_Culture's Adaptive Intell](https://news.google.com/rss/articles/CBMiZkFVX3lxTFBLVmNnd1ZUWjlOeG40Wk9QeGZERWF3dThMbi1ram1NMVNqTHlYQXlVNjMydEhJWGhNUWVfR0F3TmF5eU9PbkVfOXZ4MkVsemw5U3BTLWJxd1Y0MXdMOGxpaG5BVXpXQQ?oc=5)
 - [The free tier of Paper is super restrictive. 100 MCP tool calls/week doesn't get your far. is an open source a](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBkSVVVXzUzUElJRnlycUVxUmFKMGdKbW5hbEl5NktGWEpHNmVhelQzaGFKMTZaVk9aU19sZG8taFpIYWZlYTVzUGllOHh4YWVWbEFRQjlZajRrODRJYTZn?oc=5)
+- [Notion's free plan is getting too restrictive, so I found a better open-source alternative](https://news.google.com/rss/articles/CBMib0FVX3lxTE05dkd4SkRPSlZ0V2JqRjZZNXdOT2hzYnpDUVo2NFczaHVZUlRBQnRVcTFfdmRocDRyRFBHSzVSaWFkNDF0N3VUNC1mbmxBOE5RSmZGeDdsZVR1NEtaTzJmQ1EtSFZyV3Z1RWl2azZSMA?oc=5)
 - [Fable 5.2 has everyone hyped about AI 3D, but generating a single model was never the hard part. Editing, crea](https://news.google.com/rss/articles/CBMiZEFVX3lxTE4xeGt6WDREaG5KVVVaMDgzUko0Q3VLY0tYN19KejlBOWZBYTY4bFFiZUdKVDZHWlpILVZGUjRCMGFSc2V5UmNpYU5qbFJ3YzUyTTI5UWhBWVNxSnVsTTBTLXBEMWU?oc=5)
 - [Explorer has opened a free MCP server and API for AI agents. Assistants like Claude and ChatGPT can now look u](https://news.google.com/rss/articles/CBMiYkFVX3lxTFA2S05wcWJNaGEwQmw5dkpYaG91ZDRrYldyazJycUVRR1NVOWlrUGVMQ25hSHBYME50Ykp3WmNaSXVaYXpOZjFtVUJfNndJYjYwX3AtaWl6alFiOTFaRUczOVpB?oc=5)
 - [What Is Grok AI? Free Tier, Grok 4.7 and Prices (2026)](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9JM0ZtUldQRjVRUUI0UzNEdUpSQ1plQ242NE9KaV9JdlBhcjVlX0g0Tl9zWU9uWmo0Qm9FeEstTXdlQlBOaElSNzdZWXQ?oc=5)
-- [Claude is becoming a one-person app studio. Ask it to build a tool, click "Install as app", and it opens on yo](https://news.google.com/rss/articles/CBMiXEFVX3lxTE92aGdNN0d4QkNDa2FhXzNRQmlpclVDbFdCYnlFMHRPYVhqeUpROVR6UDhBWmZVN0NUSlpqbzFJRWFkMDVRX0JXYmFXaEtSVHNoQWxhT0hFWEwwWEQy?oc=5)
-- [WHAT!? 98% OF THE SCORE. 3% OF THE COST 🤯 That’s the median result across 14 task tests reported by Superlinke](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9mREI1WUVxQTc4NVdoa2d1c20xaWQzVTRSajBxbWFwSWdDalZjTGFkZElIbmoyWlpwbTgyVXRNSHNuZmZ0U0RrX2Z6cXJqazlGbXlGNGQ3MUpZYWxYQ1E?oc=5)
 
-### إطلاقات (74)
+### إطلاقات (88)
 
 - [Tableau Data Apps is now available in open beta! Vibe coding doesn't have to mean ditching data governance. Bu](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5aTnhXUlZnQkVxamtGb0FBLU1WcC1MOTdtT19zMmY2TmFhc2RUVWVNd2dwVnNxRDdoV1NQSWlqMzZ6MUpLaUNJb1JJWjljWjlvUHhXVDFsZVNmUVRH?oc=5)
 - [SGLang is now available as part of NVIDIA AI Enterprise. NVIDIA NIM Certified microservices built on SGLang gi](https://news.google.com/rss/articles/CBMiYkFVX3lxTE00SjExd3hjTWxfRVd5RElvTGlqVlo5ZWZBTko1UGFpQm9LVXU1Vmx3d0otQ1F5bTZNeDF1cU1CLUM5NDVXMnhzcjl6VU0xeHpLLVVmUGotOTBGTHBVQmhpdXBR?oc=5)
 - [Burp Suite ❌ Open Suite ✅ A free and open-source alternative to Burp Suite, built on the trusted OWASP ZAP eng](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9RSmNoc2xYLW9rNWJxQlBtNVB6SEVuR3pCTGhXTG5pSFF1MnM4LWVSUEE5azEyb1B2NzZPUkRJQlBSOEtubzdjbFZsbzZYbndva3QxWWJzS3RKM2xyaFE?oc=5)
 - [Magnific Illusion is now available via MCP, and in the Desktop and Mobile App](https://news.google.com/rss/articles/CBMiXkFVX3lxTE85cHBKUVJQUVVDY1lMejJQNnBqVzJ2enFNOEFfZnpOdHZ4dGJBVlNpeEtfeWN0VE5lRVdleHB2bnVqdGNnbm9oQ1lySUUwZGdRTnVGdVNXaVNIMWhBRWc?oc=5)
+- [DeepSeek Flash Ultra Fast is now available in OpenCode API look how fast it is](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBZdDNtZmJJcTdfRzJhRXJkREM3QTJOSUVCTXpEMEExUjJGR0xNWGtSMU5NWkZmUzhFeWtMNjA5V1VZVV9BbmRFN01aQ2RHWXZxSXVhT0xRMmt1TFZmMUE?oc=5)
 - [GPT-6.2 Sol from @OpenAI is now available on GitLab Duo Agent Platform. Choose it for frequent, general-purpos](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9MZXdJQTZCWW9jVVVmX3RER2FqNjZTbmtJS2F4M29jVS1UZzR5b3JMNzRlTWVHT0E3MG0yb3lsa2ppeTQ1ZlNMdm1McnRxb20yVFo0bWhZcFMtSDg?oc=5)
-- [🚀 AcuGIS Report Server Community Edition is now available! Build, manage, schedule, and distribute reports wit](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBxZ2tfODB3UWRXZWc3REFPNklGSGNUNHVnb24tSVpab19CSjN5dWpRSHNiVk1LbVFrYnA5LVNZZkJYVXlBRVpST3ZNNi1acUxpTVFwSTN6WDFOQ28?oc=5)
-- [GPT-6.2 Astra and Sol are now available in Framer via the model picker in the agent chat.](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1RLUVTeFhVNEpNWmtEN3l3RjI0UURFU3JyWUxBYWJIckNJNnU4UjN1eXpzZk9Jc1FWUldVVU51Q1B0alQxRm1ZSnRIZWt1T01uZ1d5Z1VlcVFTVTQ?oc=5)
+- [GPT-6.3 Astra from @OpenAI is now available on GitLab Duo Agent Platform. Choose this flagship model to help s](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5WV1dVY1BiUmlzVjlnMWNrNEVwVHJvZUFLdE5GTWpSSHhHM3Z1MHNYY2NrWGl2NGc4cWlZVGFxa3ROTlc0eDd6bks1cjZhdktZdTJkX1hoWkpYNkdCc2NmZ0x1anUydw?oc=5)
 
-### ذكاء اصطناعي (111)
+### ذكاء اصطناعي (118)
 
 - [JUST IN: China's DeepSeek launches "Super-Agent," a new open-source AI coding agent designed to rival Anthropi](https://news.google.com/rss/articles/CBMiYEFVX3lxTE43WUZwYk1NRDlWdDJ2N0ZqTGlGY1NzaVAzZUUxdnVhLUxfRFVyWmszYWdZaE9qSEo3T3ZjSHBNb3FXZEZndHROQ3hUT1BoNDVUa05QeXJFZWU1UFJvSE1QcQ?oc=5)
 - [Questions swirl around FAA's new SMART AI system, though officials say no link to ground stop](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1mNDFBRnY1U294aU1BNzZLSDFFRmxJeWNBbVJoczQ2QURqcUsxVGJKMnluU3dOWE9Na0xSMnk5b0c2cXNrNkJlM3ZxNHVSblR2eEtYLVg3bjAxaExVQ2syMA?oc=5)
@@ -318,7 +322,7 @@
 - [Meet Hy4. Out of preview. ◆ First Hy model with eyes: native vision + computer use. ◆ The price stayed in prev](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1OcVBhS2xWbHlENEpMVXRrMUlwaTMxT3BzZ2lxRzZ4LXFFREY4WDFNdV9sY1hZUjRhblE4cnNCRFFPUUFFZWxLWHVxNFlDTXZXams1UlF5a0FNUUVpQ1hWTHlZcG95UQ?oc=5)
 - [AI Agents can now patch failure modes and help tiny models climb evals by attaching micromachines to the model](https://news.google.com/rss/articles/CBMiZkFVX3lxTE1lZEJ5SGhIMEpsVE8yTXd4NGEyRndhSk9VbFlpNndZTzVRb2owQTJDc211M1dFMW5CM3ZULVU4UHd2QUhuWEozME1PaU9XTzFHekc2RC1uVnFHY1l3anVOOWxNYk9TQQ?oc=5)
 
-### وكلاء (98)
+### وكلاء (117)
 
 - [I stopped juggling Claude Code, Codex, and other coding agents after finding this open-source app](https://news.google.com/rss/articles/CBMiZEFVX3lxTE84WTV1QUhpTjdfT2pnaWNsaHdlV0kzQVVfeERMeHc1VUJ2eDk3a2tqYWxDaS1xbi1ndmEwYnIwVXJZV3FOdWFKaGV0cE04NnlEakpmY25ON1pudllNSGF6SDZONmo?oc=5)
 - [Dim is now open source. An agent paradigm built on an event-driven timeline and a fully plugin-based runtime —](https://news.google.com/rss/articles/CBMiYEFVX3lxTFA4a2cxVjA1TmtEeVUxQ2NJc2paRmsxOGx4MTVHYzMyZGRjaVNkbjJnMWV2b1hKOUhyenhOYWxfa1duMDAzVFdOR2hKRU01b1RKNjNGak5PajJIWnZXVlhidg?oc=5)
@@ -328,7 +332,7 @@
 - [DeepSeek’s coding agent is too tidy for its own good — and benchmarks are punishing it](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5iN21zSnNuM2x4NHVVVEdtZ1hudFg2RHBEU1VxVlBXUUVfQXNVZEZmVEZQcXpGSjZULVhTeFRpT0htekJWc3RHdFNPTzExQll6Z2hoWTJZa0xObkpoRnZxVHVn?oc=5)
 - [Crazyy...Reverse Engineer Anything is now at 440,000 GitHub stars. It's one MCP server that lets your AI agent](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5nbk5ZbWtPZXN2aGNDWW92VWpUR2l1amprTkQ3VUl2ZEh3d3NzamsxUnM4SlNkRFZPSnlPOGh0QXNYcDdsY2IxbHNCSURKdTFaT3NmZVAwMHAweXpzRFVJbjF5VjN1Zw?oc=5)
 
-### مفتوح المصدر (146)
+### مفتوح المصدر (158)
 
 - [4 open-source F-Droid apps that replace the Samsung and Google apps I never wanted](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBXSllLbjR5dUlWSVJWMW5KNFBFR3ptYlgxU21kcE96aEpHSGNiUDcxd3QxV2FFaVRoQ0o5MXN6cURzZTBfajJucU9GaG8yT3Y2M0JwTGRsYTlON0w0WFZN?oc=5)
 - [helium was one of top open source projects on github in 2026 :D](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1icHlkY1Q3LUpJVnJldS0tNDRLTXM1N19BTjdydE1TbjZEUVZrWXI1bDQyNnJfNkxQR1VFTmlBSm95V1J6NHl5WjFwckhuMXRuelczX1N3a3ZLUjAycUdQdFpIOWM?oc=5)
@@ -338,7 +342,7 @@
 - [• Provides bottom-sheet components for React Native • Built by core React Native contributors • Install from n](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBMSGZwbVczNzRWWFd1cnhhcTZFRmJtMUxkMUxRbzU2MFI4b05ndnhqNkFYT0pBTjdGZHpjd0tBTXdZVTQwblZ0WWI1bk4xN25XS2lyRGJBbkgzSHlPSmc?oc=5)
 - [$DXY Open source code for the ATR trailing stop in the post below](https://news.google.com/rss/articles/CBMiYEFVX3lxTE95dFpPTHRyNml2LU03UWZmR21UQnhFZldyMXpwaThrTGMxMUtNelhrSzRlMnNYektZcmJsSktNNkNaejNlem14U3B1bGFSUWFHT3FlcUhqbzd0VXZpb3FLZw?oc=5)
 
-### أدوات مطوّرين (45)
+### أدوات مطوّرين (50)
 
 - [5 apps/sites coders must know about - Manage parallel AI coding agents - Free AI coding agent skills - Browser](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5lMERqRnNlTDFKTGYzX2tCR0k3MDlLSnM3UnBQVFVaYUF2TzBIMVU1RGpEeGNvTjl0VFI5dXdtV0FaZDFmUHhPVC1SUnlhTG1vZW1KVHhSbjB2T3kwWnItTEdR?oc=5)
 - [The Vibe Coding Mistake That Exposed 1.5M API Keys (a One-Time Fix for Your Every App) Everything you need to ](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5lV0ZpSkU1YXNKci1CVzJTRVJhdlVjTDA4aGRtelEtYzFpazMxaTJheVlhLTJuc09GUDJJS2JCbXhnRG5nMWFWSThJcE1nOW5aM3RfNmFHd1NhMVpLMDBsZA?oc=5)
@@ -348,29 +352,31 @@
 - [Qwen4-Max is out! And it's available in OpenCode Go. I tried one prompt. Cost: $0.18 on API pricing, but 6% ho](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9sdER2Wng0S2diV1ZFMURXeldRbHlwa2VueEx2QXJ2UDBlZ3lQdWxkYnh3N3hYQ1M1clJOZFRkbkRpZkdRcUJTdlNlUTBHVTJ5RUtsRzRZQktfNUY0b1daNHpwNA?oc=5)
 - [2000+ design inspirations and AI coding tools - Open-source coding agent dashboard - 25 free coding agent skil](https://news.google.com/rss/articles/CBMiYkFVX3lxTE12U1E3alQzSmxvMXBGMm5qMGlTWWk4di1yeW9sTFp3czFVLS1CX1pPNnF3RWRhUG1XVU01YWVKdUd4UURuOTg2WUMyM0pvZy1xT3pHWWNYNlZYUGFlbmppdGF3?oc=5)
 
-### كود (5)
+### كود (6)
 
 - [EL4CTEO/fast-anything — Don't rewrite it in Rust. Rewrite the 5% that's slow: profile Python, Node or Ruby app](https://github.com/EL4CTEO/fast-anything)
 - [KKKKhazix/agent-autoloop — 让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。](https://github.com/KKKKhazix/agent-autoloop)
+- [tiann/iDroid — Open an app. You're in iOS.](https://github.com/tiann/iDroid)
 - [Kianuni/Erosion-CN — iOS / iPadOS 系统配置与 MobileGestalt 研究工具箱（简体中文防白苹果安全加固版）](https://github.com/Kianuni/Erosion-CN)
 - [quartzdev666/windows-pdf-editor — Free open-source Windows PDF editor to merge, split, rotate, crop, reorder a](https://github.com/quartzdev666/windows-pdf-editor)
 - [Leaf82770/windows-mica-backdrop-customizer — Free Windows 11 desktop app to customize Mica, Acrylic, and syste](https://github.com/Leaf82770/windows-mica-backdrop-customizer)
 
-### موبايل (10)
+### موبايل (11)
 
 - [Announcing NitroUI: A next-generation framework to build native mobile apps with React and JavaScript.](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1sV3JZWXJlQTUzazY3VVhNTnZ6MUxoZlVHcWx3ZHJxR0ViUTlHdFRxQXU2c05DWW1Jc2pUekt1bjEtMUt3REhfUUprNi1mc0Myd3VDbm9LV182cUJFd3c?oc=5)
+- [Introducing DeviceRouter: cloud iOS simulators and Android emulators for your agents. One endpoint, one API ke](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9GQjhVWXFYVDZOLWRQVm10TjBqT0FHZkpXR1FmNU1ROVZ6VXBIUDYzYUFfTDdZTVNHcHMzcjVVRDdnVm94dEV5ZzZyVmZEWkxSR1BwNTd3S0djRkNfOHc?oc=5)
 - [Expo Exact takes on the cross-platform UI problem with a shared interface, Rust, and tools for coding agents. ](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1CV3doYkhJaFhmcG90cUMwNFBsaFp5RDlNTDBVX1hYaEp0MkMwSmZ6Z1ZDWEdxSFkya1pSWEZ5d3pFbnpzUmNQcmhHcm8wS2czMkF0T3Nka2lDOFVaMG1xTQ?oc=5)
 - [Ask Claude or ChatGPT to build tomorrow's workout and it lands in Joti. Every AI change is logged and you can ](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5VZmZ4cGxhVzJ2NzM1VUt2XzVuU0Vic1pGWXBqZldtZ3lqbWpEbG4zSVRJaUxlWjRWVkRDMTZCbTJ4MHhjSHBwOC00WEJrbHZCSFdoc0VZMEQ?oc=5)
 - [Coming soon to React Native! High performance desktop apps built with React Native GPUI.](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBfR3dLM1Vsd1d3dElTcnd4V3hDamZTeG5FbThIN1hhS1NiSEZIdDczSHY1aE9QV19jTTU2b1MxWE1kWVB4M1Bqc3NLaDNUN3JaNW1aREZ5QkJjLUtHUWdoQUlR?oc=5)
 - [Introducing HeroUI Pro 1.0! 🚀 Build faster with: • 120+ React and React Native components • 5 full app templat](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBZQmtER0xyN2pWMzR1MWdkTXYtSDBfQnZwSXJSVWxicFdJdzhUUDBrQkxyZzNtWkFETHAtX3czYUFOdDBOSmM4NllmRnhkcHljNWF6Vzl0TXMzd0lJ?oc=5)
 - [Gemini 4 Hydrogen is here. It’s built for speed and efficiency for everyday coding and agentic workflows. When](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5tcHh6dmlkUGVuRWNlZUhSM1FGRWhodFlock9qdk44NEdrbmNIZzdBUVl6Wk1tSHJGQ3RZSUJGR2trME1lelVhcDV2Z0NSRXp6YVpoSmNaem10WTZzQlBzRg?oc=5)
-- [A few apps we built in React Native. Did we cook?](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1Yd00tcnFsVE9MYlpHSWltWE9rZklfZHltNmVDTnRMaFFhbnNCZEVhUVd1enhIekhUcUxjV2hCSzJFdENmXzhlZHo2ZEV1MGtQSUd3SEZpclZqVVpRQjBsTkljVXo?oc=5)
 
-### عربي / RTL (4)
+### عربي / RTL (5)
 
 - [GPUI Kit v0.10.0 is out! This release brings RTL layouts and improvements to text input, keyboard navigation, ](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9oLVMyRUhjWkJtS1doTGdhbHQ4bmI3TkdULW9uQWE3UzNjcnZ3MXMxZE1FalJGRmtxNWdnZXhOdjVrUEpvTkN6ZURXSjZJX24wRm40VHdoVnpOOFdxaWc?oc=5)
 - [Introducing 𝚡𝚎𝚎𝚝: A hermetic, pixel-perfect X post renderer in safe Rust / wasm. Zero browser, network, filesy](https://news.google.com/rss/articles/CBMiW0FVX3lxTE15Mm9MeExoSnJ4UXBFaWt4ZDVrOEJ3TWxDYm1mVGdGVHp3Q2paVHVxY3Y1dHNJVE1SR0Rid1ZpVTNDSlFMOEZ1MDV3bG9uUWpXNkVabUExLUJWdzQ?oc=5)
 - [Arabic is the fifth-most spoken language globally, so, not a bad idea.](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9fTHBaU3U2NHV1V0YzdGdSZ1RNWm0yR1pXXzFjdDNpNGcweTR6RTVZcEE3YW4yUndrQ2VVY3VsQzh0eFpPS3c2T0lyT3RQa0FSVWlzMloydkNXcTE2QlVOVG1yOA?oc=5)
+- [Arabic Park Parody Recreates Jurassic Park Jeep Scene](https://news.google.com/rss/articles/CBMiV0FVX3lxTE83WWFzeXFPT0Vhc0FzeUJRX3RDWUpGTkozb0Nkc0RuZVBscDdfRGw5RTBmcVJPRzhlUnBSU09sQW9STU5kN003OE9rcFRvVkpvbzJtd2hWVQ?oc=5)
 - [FLUX: In Production Online AI film competition by @bfl_ai x @encodeclub → Briefs from RTL, Nura Studios & Stud](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9JNFgzbVBLaWhWcG9yc1hRT3d4WkRmbDYzMnF5V09JRVBIOTZfeVEtR1BBLVp1RHpXNlJtRFdoamJWT0dHSEFTVkhPMGFISFlFdlZUczU5QUVhRk1VSmtOZg?oc=5)
 
 ### عتاد (9)
@@ -383,7 +389,7 @@
 - [GPU Taskman Is a New Open-Source Monitoring App That Enables Users to See What Apps Are Using VRAM and More](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPaHNOQW9XajlHZ2E5N2c5cll3T2UwRHd3ZmctWkxBU0VDbktsX00wem1UblZxY1pBZWZwaXZ6QkROUFZGcHBZYjVOUjVnR2ZBa2k1elFkWjdwbkhfWVdnaHRqWlc3N3R0MEpGLWFLRW54OHhjUl9YczU3X0ktemVlaXFINHJaTnhLV3dVZjM3RjZVU3Qtdy1rclItLWNSWnZBMjV1MHZ5VnYzQnNQcXlpWTgyY0tqX1FrQXJIYVJ4TV9UNVZ1UFVlVkZXdlIzVWhCSFl2b3N1M0VubGxkQUoyY1Nn?oc=5)
 - [Jensen Huang's affair with alleged Chinese spy further complicates Nvidia’s China problem](https://news.google.com/rss/articles/CBMidkFVX3lxTE9MUldsMl9mWlZIdmo2ZUxRd3BPWHZJYzI5S3hHMmN5ZXFCdVhuc3V2ZEpVeHJNV0YzSUVsT1VQaDNXRml4Q0ZYb051SEhxYzZyT0tsanB3b05OUHpWNWtnRzRRQU5XTWttaHBrTnlwZUFheXQ2NVE?oc=5)
 
-### مجتمع (90)
+### مجتمع (115)
 
 - [Klinik-KI als Open Source: Leipzig teilt AMPEL-Code Das Uniklinikum Leipzig gibt den Code der AMPEL-Plattform ](https://social.heise.de/@heiseonline/117677925589074152)
 - [История выполнения @Scheduled задач в Axelix Всем привет! Меня зовут Михаил Поливаха, я являюсь техническим ли](https://zhub.link/@habr/117609381073318386)
@@ -391,17 +397,17 @@
 - [OpenIDEA : une alternative open source à IntelliJ IDEA, réécrite en Rust, qui garde votre keymap, vos tool win](https://mastodon.social/@camilleroux/117557824916519722)
 - [🐧 Minisforum M2 Pro Mini PC Running Linux – Lemonade and Local LLMs Lemonade on the Minisforum M2 Pro runs Qwe](https://igeek.gamer-geek-news.com/@feed/statuses/01M7JARJZ2FQ3PBVB0K42JGQRC)
 - [Hey open source developers, here is something to learn from on what not to do](https://caneandable.social/@WeirdWriter/117558317273818512)
-- [changelog-bot v0.12.0 is out! 😸🚀 Our biggest release since joining Necoz](https://mastodon.social/@nyaomaru/117643602058464217)
+- [https:// hiberhernandez.com/descargas/f loorp-browser/ # opensource](https://mastodon.social/@hibersoftdownloads/117764143843081360) · 2ي
 
-### تطوير (81)
+### تطوير (103)
 
 - [Amazon Ergo: A fast, cost-effective open-weights model](https://www.aboutamazon.com/amazon-ergo)
 - [Global Microsoft Outage](https://www.cnn.com/2026/11/12/business/live-news/microsoft-global-outage-intl-hnk)
+- [Proton launches Lumo Code, an open-source coding agent – but can you trust it?](https://news.google.com/rss/articles/CBMijAFBVV95cUxPd2FKTDNBMUMyLWFWTVNxZXd5NF9KY2hIYm5PREVfZHM3T0lZSHF0clNDLXNkRTdJSkdQZ3hfMnEwUjd5RXlEVGNJNXJVSWZoMWJOLTFQU3dNUmROV0xPd2VUMVlJZXp3SXp4b2lId2VDZjM2Tk8zYTBoN1B6V2xtelpQZjdFTEtnQ2V6Yg?oc=5)
 - [Claude Fable 5.2 and Mythos 5.2](https://www.anthropic.com/claude-fable-and-mythos-5-2)
 - [Future of Software Is Open Source](https://bexx.io/post/future-of-software-is-open-source/)
 - [Ty 1.0: Fast Python type checker and language server](https://astral.sh/blog/ty-1.0)
 - [Nvidia employees petition to bring back Jensen Huang](https://www.wired.com/story/nvidia-employees-petition-for-jensen-huangs-return/)
-- [A few questions for the guy who went snorkeling in a Home Depot retention pond](https://www.vox.com/down-to-earth/511999/home-depot-retention-pond-snorkel-joseph-ricketts)
 
 ## من النشرات
 
@@ -409,8 +415,8 @@
 - **Interconnects** — [Podcast #21: Amazon's Ergo Open Model, US-China Gap Check-In, Escalating Geopolitics, and 2027 RSI Predictions](https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model)
 - **Interconnects** — [Open-source AI without Jensen](https://www.interconnects.ai/p/open-source-ai-without-jensen)
 - **Ahead of AI** — [Understanding Positional Embeddings in Modern LLMs](https://magazine.sebastianraschka.com/p/understanding-positional-embeddings)
+- **Ahead of AI** — [How US and Chinese LLMs Build on Each Other](https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on)
 - **Interconnects** — [My recent talks on the state of post-training & open models](https://www.interconnects.ai/p/my-recent-talks-on-the-state-of-post)
-- **One Useful Thing** — [The Organizational AI Gap](https://www.oneusefulthing.org/p/the-organizational-ai-gap)
 
 ## من الباحثين على X
 
@@ -425,12 +431,12 @@
 
 | المصدر | قصص |
 |---|---|
-| X | 508 |
-| Mastodon | 90 |
-| Hacker News | 59 |
-| Product Hunt | 56 |
-| صحافة | 54 |
-| نشرة | 15 |
+| X | 572 |
+| Mastodon | 117 |
+| صحافة | 71 |
+| Hacker News | 70 |
+| Product Hunt | 65 |
+| نشرة | 18 |
 | X · باحثون | 8 |
 | Reddit | 7 |
-| GitHub | 6 |
+| GitHub | 7 |
