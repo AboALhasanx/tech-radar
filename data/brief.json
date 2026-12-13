@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T21:33:56.433814+00:00",
+  "generated_at": "2026-12-13T20:32:35.009016+00:00",
   "days": 3,
   "stories": [
     {
@@ -44,6 +44,26 @@
       "ar": "قدمت TechRepublic دليلاً شاملاً يوضح الميزات المتاحة للمستخدمين في الخطة المجانية من أداة Canva Cora.",
       "meta": {
         "query": "\"free tier\" OR \"free plan\" OR \"open source alternative\" when:7d"
+      }
+    },
+    {
+      "id": "79df96c00ed26937",
+      "title": "Your coding agent can't really refactor code because it only sees text, not symbols. Serena gives agents IDE-level symbol tools over MCP, so cross-file renames and refactors happen safely. Explore it here:",
+      "title_ar": "Serena تمنح وكلاء البرمجة أدوات رموز بمستوى IDE عبر MCP لإجراء إعادة هيكلة آمنة",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5GOUV6OTJiVFZDSUNteFRjeFJzSExaRjNnVVZmZ3JYU0tKRHhGNDJhU3JtVjBCMVJ6XzdRWkNvaDFhMDRPMUl6b1BKdFh0ZFMwUF8zdnJiM3pqWTE4RkN5Rl80UkVZdw?oc=5",
+      "topic": "harness",
+      "sources": [
+        "x"
+      ],
+      "topics": [
+        "harness"
+      ],
+      "days": 1,
+      "score": 100.01,
+      "taste": 0.665,
+      "ar": "تقدم أداة Serena للوكلاء البرمجيين إمكانية الوصول إلى أدوات رموز (Symbols) بمستوى برامج تطوير المتكاملة (IDE) عبر بروتوكول MCP، مما يتيح إجراء عمليات إعادة تسمية وإعادة هيكلة عبر الملفات بشكل آمن بدلاً من التعامل مع النص فقط.",
+      "meta": {
+        "query": "site:x.com (harness OR \"coding agent\" OR skill OR \"agent skills\") when:3d"
       }
     },
     {
@@ -391,26 +411,6 @@
       "meta": {
         "query": "site:x.com (\"open source\" OR \"open-source\" OR \"self-hosted\") when:3d"
       }
-    },
-    {
-      "id": "d2855d4f04fb9202",
-      "title": "Now you can connect your agent to any other from @Fetch_ai's 3M+ agent library FOR FREE. Devs: just add ASI:One to your stack. Its chat completions API works with the client code you already have. (1) point it at (2) pick a model: asi",
-      "title_ar": "اتصل وكيلك بأي وكيل آخر من مكتبة Fetch_ai المجانية عبر ASI:One",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE00LTFCU1NCX1VMYXY3VUxrZWtVMzJvUGFlWjhPbW0tdFM1bVJwWHBEaDJHdHBaYjZFcG5DRk5JWjNJY0JLSE9nVndHblVOSktKb1E1eGFwajVXWXBhcGc?oc=5",
-      "topic": "agents",
-      "sources": [
-        "x"
-      ],
-      "topics": [
-        "agents"
-      ],
-      "days": 1,
-      "score": 90.38,
-      "taste": 0.827,
-      "ar": "أصبح بإمكان المطورين ربط وكلاءهم مع أكثر من 3 ملايين وكيل في مكتبة Fetch_ai مجاناً باستخدام واجهة برمجة تطبيقات ASI:One، والتي تعمل مع أكواد العملاء الحالية.",
-      "meta": {
-        "query": "site:x.com (agent OR agents OR agentic OR MCP) when:3d"
-      }
     }
   ],
   "shelves": {
@@ -433,6 +433,26 @@
         "ar": "",
         "meta": {
           "outlet": "Interconnects"
+        }
+      },
+      {
+        "id": "736ec04c41408deb",
+        "title": "How US and Chinese LLMs Build on Each Other",
+        "title_ar": "",
+        "url": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on",
+        "topic": "research",
+        "sources": [
+          "newsletter"
+        ],
+        "topics": [
+          "research"
+        ],
+        "days": 1,
+        "score": 73.22,
+        "taste": 0.387,
+        "ar": "",
+        "meta": {
+          "outlet": "Ahead of AI"
         }
       },
       {
@@ -476,6 +496,26 @@
         }
       },
       {
+        "id": "b35b31c9f2de38b2",
+        "title": "Advice for new people in ML",
+        "title_ar": "",
+        "url": "https://www.interconnects.ai/p/advice-for-new-people-in-ml",
+        "topic": "research",
+        "sources": [
+          "newsletter"
+        ],
+        "topics": [
+          "research"
+        ],
+        "days": 1,
+        "score": 52.13,
+        "taste": 0.243,
+        "ar": "",
+        "meta": {
+          "outlet": "Interconnects"
+        }
+      },
+      {
         "id": "c85e9d7dd64e1f57",
         "title": "How big is the open model economy today?",
         "title_ar": "",
@@ -490,26 +530,6 @@
         "days": 1,
         "score": 47.08,
         "taste": 0.725,
-        "ar": "",
-        "meta": {
-          "outlet": "Interconnects"
-        }
-      },
-      {
-        "id": "a472c2a4d6132584",
-        "title": "RSI's human factors",
-        "title_ar": "",
-        "url": "https://www.interconnects.ai/p/rsis-human-factors",
-        "topic": "research",
-        "sources": [
-          "newsletter"
-        ],
-        "topics": [
-          "research"
-        ],
-        "days": 1,
-        "score": 46.7,
-        "taste": 0.452,
         "ar": "",
         "meta": {
           "outlet": "Interconnects"
