@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T20:32:35.009016+00:00",
+  "generated_at": "2026-12-16T16:26:54.239311+00:00",
   "days": 3,
   "stories": [
     {
@@ -24,6 +24,26 @@
         "points": 872,
         "comments": 368,
         "hn_url": "https://news.ycombinator.com/item?id=50718402"
+      }
+    },
+    {
+      "id": "ea5428531dc16e70",
+      "title": "is fastest coding agent desktop app. with hermes-agent, antigravity, claude code, codex, pi, omh, deepseek-harness, OmO, devin, etc.",
+      "title_ar": "تطبيق سطح مكتب لوكلاء البرمجة الأسرع يدعم Hermes-Agent وClaude Code وCodex",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE54eEg3NlJGRHZQaDV1bDRJeXBSZkpZeTlkWm1ESjNYZTl2ZXBMTHhmeGJoMGhFZE4tZkg3TjNGR2ZVZDBWajlFNmRlUEdSeXZOUkNYV0hNNVZvNjQ?oc=5",
+      "topic": "harness",
+      "sources": [
+        "x"
+      ],
+      "topics": [
+        "harness"
+      ],
+      "days": 1,
+      "score": 108.31,
+      "taste": 0.892,
+      "ar": "يُروج لتطبيق سطح مكتب يُصنَّف كأحد الأسرع في تشغيل وكلاء البرمجة، ويدعم عدة أدوات مثل Hermes-Agent وClaude Code وCodex. التفاصيل التقنية المحددة حول الأداء غير متوفرة في النص.",
+      "meta": {
+        "query": "site:x.com (harness OR \"coding agent\" OR skill OR \"agent skills\") when:3d"
       }
     },
     {
@@ -69,7 +89,7 @@
     {
       "id": "473e3474a03873d9",
       "title": "Me when my coding agent recommends using the most expensive model",
-      "title_ar": "",
+      "title_ar": "بديل مفتوح المصدر لـ SkyDive يظهر خلال أقل من 24 ساعة",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ROUlQWGlzWENCQkVjNU1oOWpKUk1xXy1jYzY0a0ZXcnU4VUtXTXpCMG8tYUcyT1gzT1owSnhMbW1TSjUyUlVVUlZoLTA5QVBKeDY5T3NlT1pNOEg0Wi1HZHlRUQ?oc=5",
       "topic": "harness",
       "sources": [
@@ -81,7 +101,7 @@
       "days": 1,
       "score": 99.47,
       "taste": 0.968,
-      "ar": "",
+      "ar": "أُطلق بديل مفتوح المصدر لبرنامج SkyDive في وقت قياسي (أقل من 24 ساعة)، مما يبرز سرعة تطوير البرمجيات بمساعدة الذكاء الاصطناعي. التفاصيل التقنية للبديل غير مذكورة.",
       "meta": {
         "query": "site:x.com (harness OR \"coding agent\" OR skill OR \"agent skills\") when:3d"
       }
@@ -109,7 +129,7 @@
     {
       "id": "a9b3d42cfc6f37b2",
       "title": "Build a custom model. Set new benchmarks. Release open weights. @adaption_ai x @Hack_Culture's Adaptive Intelligence Challenge is live: → ₹6 Lakh+ prize pool → ₹50K weekly challenges → Free credits to build → 100% online, open globally Closes D",
-      "title_ar": "",
+      "title_ar": "تحدي Adaption AI للذكاء التكيفي: جوائز تصل إلى 6 لakh روبية وتحديات أسبوعية",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBLVmNnd1ZUWjlOeG40Wk9QeGZERWF3dThMbi1ram1NMVNqTHlYQXlVNjMydEhJWGhNUWVfR0F3TmF5eU9PbkVfOXZ4MkVsemw5U3BTLWJxd1Y0MXdMOGxpaG5BVXpXQQ?oc=5",
       "topic": "free",
       "sources": [
@@ -121,7 +141,7 @@
       "days": 1,
       "score": 98.7,
       "taste": 0.893,
-      "ar": "",
+      "ar": "أُطلق تحدي \"Adaptive Intelligence Challenge\" من قبل Adaption AI وHack Culture، ويهدف إلى بناء نماذج مخصصة وإطلاق أوزان مفتوحة. يشمل التحدي جوائز مالية وتحديات أسبوعية، وهو متاح عالمياً عبر الإنترنت.",
       "meta": {
         "query": "site:x.com (\"free tier\" OR \"free credits\" OR \"free trial\" OR \"no API key\" OR \"free plan\") when:7d"
       }
@@ -169,6 +189,26 @@
       }
     },
     {
+      "id": "d142b8d5cef19a12",
+      "title": "Not even 24 hours and a Free Open Source alternative of SkyDive is already out. AI is crazy, you can ship massive software overnight!",
+      "title_ar": "",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9zTTlZUWVLWEd0dE1wNTNLYllGWkZKQUZ0eHl6Tk1CZVR1VGJSOGJVSnlMX19mV2xUaEJucy0wQTkxdmVES1dpU1lOU0x1cm16aEJfUVlRWTNkdWVpdEVOMUtfYw?oc=5",
+      "topic": "opensource",
+      "sources": [
+        "x"
+      ],
+      "topics": [
+        "opensource"
+      ],
+      "days": 1,
+      "score": 98.05,
+      "taste": 0.948,
+      "ar": "",
+      "meta": {
+        "query": "site:x.com (\"open source\" OR \"open-source\" OR \"self-hosted\") when:3d"
+      }
+    },
+    {
       "id": "5a25dce3d7f15375",
       "title": "$DXY Open source code for the ATR trailing stop in the post below",
       "title_ar": "كود مفتوح المصدر لوقف الخسارة المتتبع ATR",
@@ -209,6 +249,28 @@
       }
     },
     {
+      "id": "e032b8998979b35f",
+      "title": "Developers build an open-source OS that runs AI agents inside an Nvidia GPU — GCPU ditches CPU round-trips to run Bash, Git, and Python in VRAM, claims sandboxes 130x faster than on a CPU",
+      "title_ar": "مطوّرون يبنون نظام تشغيل مفتوح المصدر يشغّل وكلاء الذكاء الاصطناعي داخل GPU من Nvidia",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9KVnJORFBCZUFnZnIwMmZ3ZkI4NTNlRVJ4MmJXRzFqVjAyX1pTbDVfbm1rZ3JhWV9NLUxZUGVfb2VHdjU5d1ZKaDdDU1EtbVhObWFOa0hnMEdVekotbVlMVWR1RQ?oc=5",
+      "topic": "opensource",
+      "sources": [
+        "news",
+        "x"
+      ],
+      "topics": [
+        "dev",
+        "opensource"
+      ],
+      "days": 1,
+      "score": 96.28,
+      "taste": 0.501,
+      "ar": "طوّر فريق نظام تشغيل مفتوح المصدر باسم GCPU يعمل داخل ذاكرة GPU من Nvidia، مما يتيح تشغيل Bash وGit وPython مباشرة في الذاكرة الموحدة (VRAM). يدّعي النظام تحقيق سرعة أعلى بنسبة 130 مرة مقارنة بتشغيلها على المعالج المركزي (CPU) بفضل تقليل التبادل بين المكونات.",
+      "meta": {
+        "query": "site:x.com (\"open source\" OR \"open-source\" OR \"self-hosted\") when:3d"
+      }
+    },
+    {
       "id": "3a7fc957adbc0041",
       "title": "Testing Whether an Agent Skill Actually Helps The other day, I asked how you test new Agent Skills and MCP servers. Most replies sounded familiar. Everyone suggested an eval framework, with varying degrees of folks actually running evals. In",
       "title_ar": "اختبار ما إذا كانت مهارة الوكيل (Agent Skill) تساعد فعلياً",
@@ -224,6 +286,26 @@
       "score": 96.18,
       "taste": 0.634,
       "ar": "ناقش الكاتب طرق اختبار فعالية المهارات الجديدة لوكلاء الذكاء الاصطناعي وخوادم MCP، مشيراً إلى أن معظم التوصيات تدور حول أطر التقييم (eval frameworks) مع تفاوت في تطبيقها فعلياً.",
+      "meta": {
+        "query": "site:x.com (harness OR \"coding agent\" OR skill OR \"agent skills\") when:3d"
+      }
+    },
+    {
+      "id": "45546c6438a94d46",
+      "title": "MATT POCOCK'S AGENT SKILLS FOR REAL ENGINEERING, NOT VIBE CODING. Skills For Real Engineers is the set he uses every day with Claude Code, Codex and other coding agents: > /grill-me gets the agent to question you before it builds anything > /",
+      "title_ar": "",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9OY1BDU24xVHBRNXhJaW10MjlSVF94QVdTZC1Kb3FIcHFPeG82WlVCQllXa2Qzb1lQRVZwcm5ycVBVeE9ud090VEVtcjdUMF9sb3BDTzJsblBObVh4X1E?oc=5",
+      "topic": "harness",
+      "sources": [
+        "x"
+      ],
+      "topics": [
+        "harness"
+      ],
+      "days": 1,
+      "score": 95.72,
+      "taste": 0.646,
+      "ar": "",
       "meta": {
         "query": "site:x.com (harness OR \"coding agent\" OR skill OR \"agent skills\") when:3d"
       }
@@ -329,88 +411,6 @@
       "meta": {
         "query": "site:x.com (harness OR \"coding agent\" OR skill OR \"agent skills\") when:3d"
       }
-    },
-    {
-      "id": "75a6c9cd929cc0b3",
-      "title": "Meet EISPATCH a free, open-source visual prompt composer for AI agents. Break down complex prompts. Connect MCPs, skills, plugins and subagents. Edit, approve and dispatch. Now available for Antigravity. Built for everyone, by FrameWire",
-      "title_ar": "تعرّف على EISPATCH، محرر بصري مجاني ومفتوح المصدر لأوامر وكلاء الذكاء الاصطناعي",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4yNmJyTFhBbkhYNGx3c3NOR2pUbmVsZ3pMdmdPMW9SR1R5YjJ2S0o4aTA1cWpBcWxFTzA4d05Va0pJaHh3QWxZc3JsWFBlSXY1ZW5sQXFpVmhEZlI0SzhwOTZ0b2ZDSDNG?oc=5",
-      "topic": "opensource",
-      "sources": [
-        "x"
-      ],
-      "topics": [
-        "opensource"
-      ],
-      "days": 1,
-      "score": 93.07,
-      "taste": 0.823,
-      "ar": "أطلقت شركة FrameWire أداة EISPATCH المجانية والمفتوحة المصدر، التي تتيح للمستخدمين تصميم وتعديل أوامر معقدة لوكلاء الذكاء الاصطناعي وربطهم بمكونات مثل MCPs والإضافات، وهي متاحة الآن لمنصة Antigravity.",
-      "meta": {
-        "query": "site:x.com (\"open source\" OR \"open-source\" OR \"self-hosted\") when:3d"
-      }
-    },
-    {
-      "id": "e8445d0822cf1434",
-      "title": "5 apps/sites coders must know about - Manage parallel AI coding agents - Free AI coding agent skills - Browser automation for AI agents ponytail.dev- Token-saving AI coding skill",
-      "title_ar": "5 تطبيقات ومواقع يجب على المبرمجين معرفتها لإدارة وكلاء الذكاء الاصطناعي",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5lMERqRnNlTDFKTGYzX2tCR0k3MDlLSnM3UnBQVFVaYUF2TzBIMVU1RGpEeGNvTjl0VFI5dXdtV0FaZDFmUHhPVC1SUnlhTG1vZW1KVHhSbjB2T3kwWnItTEdR?oc=5",
-      "topic": "devtools",
-      "sources": [
-        "x"
-      ],
-      "topics": [
-        "devtools"
-      ],
-      "days": 1,
-      "score": 92.76,
-      "taste": 0.881,
-      "ar": "قائمة بأدوات مهمة للمطورين تشمل إدارة وكلاء البرمجة المتوازيين، ومهارات مجانية لوكلاء الذكاء الاصطناعي، وأتمتة المتصفح، ومهارات لتوفير الرموز (Tokens).",
-      "meta": {
-        "query": "site:x.com (developer OR coding OR IDE OR compiler) when:3d"
-      }
-    },
-    {
-      "id": "224096a5afab3620",
-      "title": "Ty 1.0: Fast Python type checker and language server",
-      "title_ar": "",
-      "url": "https://astral.sh/blog/ty-1.0",
-      "topic": "dev",
-      "sources": [
-        "hackernews"
-      ],
-      "topics": [
-        "dev"
-      ],
-      "days": 1,
-      "score": 91.43,
-      "taste": 0.899,
-      "ar": "",
-      "meta": {
-        "points": 403,
-        "comments": 96,
-        "hn_url": "https://news.ycombinator.com/item?id=50717444"
-      }
-    },
-    {
-      "id": "fca35699e5a15b88",
-      "title": "LFG! MORE OPEN SOURCE! Great job @JeffBezos @amazon @ajassy!",
-      "title_ar": "",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1xdDd4elNIanlKRlpmbUlsN2FTTjZWbXhpWVdrNW1LMDhtQWo4YWpfV1RJU0xEOVNnMWpCN29LR3FvQlpteEZWYklMbjVjaDllZklrX2tsUDhmZw?oc=5",
-      "topic": "opensource",
-      "sources": [
-        "x"
-      ],
-      "topics": [
-        "opensource"
-      ],
-      "days": 1,
-      "score": 91.11,
-      "taste": 0.848,
-      "ar": "",
-      "meta": {
-        "query": "site:x.com (\"open source\" OR \"open-source\" OR \"self-hosted\") when:3d"
-      }
     }
   ],
   "shelves": {
@@ -456,6 +456,26 @@
         }
       },
       {
+        "id": "ed86357ab2650bef",
+        "title": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty",
+        "title_ar": "",
+        "url": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
+        "topic": "research",
+        "sources": [
+          "newsletter"
+        ],
+        "topics": [
+          "research"
+        ],
+        "days": 1,
+        "score": 71.27,
+        "taste": 0.434,
+        "ar": "",
+        "meta": {
+          "outlet": "Interconnects"
+        }
+      },
+      {
         "id": "fc5f805c35b9ff79",
         "title": "My recent talks on the state of post-training & open models",
         "title_ar": "",
@@ -496,10 +516,10 @@
         }
       },
       {
-        "id": "b35b31c9f2de38b2",
-        "title": "Advice for new people in ML",
+        "id": "480a0368e37e074d",
+        "title": "Can you trust Hugging Face downloads as a metric of success?",
         "title_ar": "",
-        "url": "https://www.interconnects.ai/p/advice-for-new-people-in-ml",
+        "url": "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads",
         "topic": "research",
         "sources": [
           "newsletter"
@@ -508,28 +528,8 @@
           "research"
         ],
         "days": 1,
-        "score": 52.13,
-        "taste": 0.243,
-        "ar": "",
-        "meta": {
-          "outlet": "Interconnects"
-        }
-      },
-      {
-        "id": "c85e9d7dd64e1f57",
-        "title": "How big is the open model economy today?",
-        "title_ar": "",
-        "url": "https://www.interconnects.ai/p/how-well-can-we-measure-open-model",
-        "topic": "research",
-        "sources": [
-          "newsletter"
-        ],
-        "topics": [
-          "research"
-        ],
-        "days": 1,
-        "score": 47.08,
-        "taste": 0.725,
+        "score": 64.5,
+        "taste": 0.246,
         "ar": "",
         "meta": {
           "outlet": "Interconnects"

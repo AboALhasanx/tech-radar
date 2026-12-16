@@ -1,340 +1,339 @@
 {
-  "generated_at": "2026-12-13T20:32:34.005618+00:00",
-  "fetched": 774,
+  "generated_at": "2026-12-16T16:26:53.509207+00:00",
+  "fetched": 782,
   "stories": [
     {
-      "id": "79df96c00ed26937",
-      "title": "Your coding agent can't really refactor code because it only sees text, not symbols. Serena gives agents IDE-level symbol tools over MCP, so cross-file renames and refactors happen safely. Explore it here:",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5GOUV6OTJiVFZDSUNteFRjeFJzSExaRjNnVVZmZ3JYU0tKRHhGNDJhU3JtVjBCMVJ6XzdRWkNvaDFhMDRPMUl6b1BKdFh0ZFMwUF8zdnJiM3pqWTE4RkN5Rl80UkVZdw?oc=5",
+      "id": "ea5428531dc16e70",
+      "title": "is fastest coding agent desktop app. with hermes-agent, antigravity, claude code, codex, pi, omh, deepseek-harness, OmO, devin, etc.",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE54eEg3NlJGRHZQaDV1bDRJeXBSZkpZeTlkWm1ESjNYZTl2ZXBMTHhmeGJoMGhFZE4tZkg3TjNGR2ZVZDBWajlFNmRlUEdSeXZOUkNYV0hNNVZvNjQ?oc=5",
       "source": "x",
       "topic": "harness",
-      "published": "2026-12-13T16:06:01+00:00",
-      "summary": "Your coding agent can't really refactor code because it only sees text, not symbols. Serena gives agents IDE-level symbol tools over MCP, so cross-file renames and refactors happen safely. Explore it here: https://t.co/ylfpN2JK9f X",
+      "published": "2026-12-16T08:08:49+00:00",
+      "summary": "https://t.co/rtDYj3aZg6 is fastest coding agent desktop app. with hermes-agent, antigravity, claude code, codex, pi, omh, deepseek-harness, OmO, devin, etc. X",
       "engagement": 0.0,
-      "score": 71.39,
+      "score": 74.42,
       "niche_hits": [],
       "meta": {
         "query": "site:x.com (harness OR \"coding agent\" OR skill OR \"agent skills\") when:3d",
-        "taste": 0.6648
+        "taste": 0.8918
       },
-      "title_ar": "Serena تمنح وكلاء البرمجة أدوات رموز بمستوى IDE عبر MCP لإجراء إعادة هيكلة آمنة",
-      "ar": "تقدم أداة Serena للوكلاء البرمجيين إمكانية الوصول إلى أدوات رموز (Symbols) بمستوى برامج تطوير المتكاملة (IDE) عبر بروتوكول MCP، مما يتيح إجراء عمليات إعادة تسمية وإعادة هيكلة عبر الملفات بشكل آمن بدلاً من التعامل مع النص فقط.",
+      "title_ar": "",
+      "ar": "",
       "sources": [
         "x"
       ],
-      "taste": 0.665
+      "taste": 0.892
     },
     {
-      "id": "2d37c25625096cc9",
-      "title": "software at scale is still a moat imo i’ve tested 40+ AI agents and the performance drop between an agent in stealth with a dozen users and that same agent at scale is staggering very few have scaled and maintained peak performance scaling software is provi",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE15YmlkQTZHZ1FDVTJaanBxbWl3OGJaekRjMGdSQng5YjRWT0NSdGxWWXozWnF6LTFWMEIyVDNiZ2haVFNrUHdpel9iaUdRWkltZThuMXZoeE53T0E1QURRZEln?oc=5",
+      "id": "e032b8998979b35f",
+      "title": "Developers build an open-source OS that runs AI agents inside an Nvidia GPU — GCPU ditches CPU round-trips to run Bash, Git, and Python in VRAM, claims sandboxes 130x faster than on a CPU",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9KVnJORFBCZUFnZnIwMmZ3ZkI4NTNlRVJ4MmJXRzFqVjAyX1pTbDVfbm1rZ3JhWV9NLUxZUGVfb2VHdjU5d1ZKaDdDU1EtbVhObWFOa0hnMEdVekotbVlMVWR1RQ?oc=5",
       "source": "x",
-      "topic": "agents",
-      "published": "2026-12-13T16:03:26+00:00",
-      "summary": "software at scale is still a moat imo i’ve tested 40+ AI agents and the performance drop between an agent in stealth with a dozen users and that same agent at scale is staggering very few have scaled and maintained peak performance scaling software is provi X",
+      "topic": "opensource",
+      "published": "2026-12-16T15:03:00+00:00",
+      "summary": "Developers build an open-source OS that runs AI agents inside an Nvidia GPU — GCPU ditches CPU round-trips to run Bash, Git, and Python in VRAM, claims sandboxes 130x faster than on a CPU https://t.co/iI81eKad90 X",
       "engagement": 0.0,
-      "score": 62.29,
+      "score": 72.64,
       "niche_hits": [],
       "meta": {
-        "query": "site:x.com (agent OR agents OR agentic OR MCP) when:3d",
-        "taste": 0.6972
+        "query": "site:x.com (\"open source\" OR \"open-source\" OR \"self-hosted\") when:3d",
+        "taste": 0.5009
       },
-      "title_ar": "توسع البرمجيات على نطاق واسع لا يزال يمثل حاجزاً تنافسياً قوياً",
-      "ar": "يؤكد منشور على أن الحفاظ على الأداء العالي للوكلاء الذكيين عند توسيع نطاقهم ليشمل عدداً كبيراً من المستخدمين يمثل تحدياً كبيراً، حيث أن القليل فقط من المطورين ينجحون في ذلك، مما يجعل التوسع البرمجي ميزة تنافسية.",
+      "title_ar": "",
+      "ar": "",
+      "sources": [
+        "news",
+        "x"
+      ],
+      "taste": 0.501
+    },
+    {
+      "id": "d142b8d5cef19a12",
+      "title": "Not even 24 hours and a Free Open Source alternative of SkyDive is already out. AI is crazy, you can ship massive software overnight!",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9zTTlZUWVLWEd0dE1wNTNLYllGWkZKQUZ0eHl6Tk1CZVR1VGJSOGJVSnlMX19mV2xUaEJucy0wQTkxdmVES1dpU1lOU0x1cm16aEJfUVlRWTNkdWVpdEVOMUtfYw?oc=5",
+      "source": "x",
+      "topic": "opensource",
+      "published": "2026-12-16T13:26:27+00:00",
+      "summary": "Not even 24 hours and a Free Open Source alternative of SkyDive is already out. AI is crazy, you can ship massive software overnight! X",
+      "engagement": 0.0,
+      "score": 71.7,
+      "niche_hits": [],
+      "meta": {
+        "query": "site:x.com (\"open source\" OR \"open-source\" OR \"self-hosted\") when:3d",
+        "taste": 0.9476
+      },
+      "title_ar": "",
+      "ar": "",
       "sources": [
         "x"
       ],
-      "taste": 0.697
+      "taste": 0.948
     },
     {
-      "id": "9b5140f983a4a83c",
-      "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
-      "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+      "id": "562e71186afc836d",
+      "title": "You've heard of vibe coding? Meet vibe hacking. On December 5th, the FBI issued a warning about an AI-powered cyberattack tool called ARTEX. It requires little technical knowledge to operate. You describe a target in plain English and a swarm of AI agents",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE93aUVPSW9FSkFUTFR0RUhZZGdBT2RYT0t0VFU4NHExaUtUUV83RzlHUGw1UmNScHBwdlVjb0Y3cDNYOU1TdXR3LThvN0pxd3kzNW4zRllWR0NQaENfRnc?oc=5",
+      "source": "x",
+      "topic": "devtools",
+      "published": "2026-12-16T11:14:15+00:00",
+      "summary": "You've heard of vibe coding? Meet vibe hacking. On December 5th, the FBI issued a warning about an AI-powered cyberattack tool called ARTEX. It requires little technical knowledge to operate. You describe a target in plain English and a swarm of AI agents X",
+      "engagement": 0.0,
+      "score": 68.68,
+      "niche_hits": [],
+      "meta": {
+        "query": "site:x.com (developer OR coding OR IDE OR compiler) when:3d",
+        "taste": 0.8571
+      },
+      "title_ar": "",
+      "ar": "",
+      "sources": [
+        "x"
+      ],
+      "taste": 0.857
+    },
+    {
+      "id": "356068c755898a63",
+      "title": "I rebuilt Rex with NSH — Nex. If you're still waiting for Rex on Windows, try this. Especially the glass and transparency — this is what NSH can do. Fully open source, and a real test of what NSH can do for this kind of app.",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5zaDd0bkJCYWg3Wk8tb3VFWFdkemxJSDNnblB3XzBZNldLSTJMLXBXWHZrbDEwS3NmT1lzTXdTbC16cmpTN3d5N1Y1LUgxR0dhYVh4NEhUSDFaVWsxVFE?oc=5",
+      "source": "x",
+      "topic": "opensource",
+      "published": "2026-12-16T13:18:04+00:00",
+      "summary": "I rebuilt Rex with NSH — Nex. If you're still waiting for Rex on Windows, try this. Especially the glass and transparency — this is what NSH can do. Fully open source, and a real test of what NSH can do for this kind of app. https://t.co/RKhYzOO6w6 X",
+      "engagement": 0.0,
+      "score": 68.44,
+      "niche_hits": [],
+      "meta": {
+        "query": "site:x.com (\"open source\" OR \"open-source\" OR \"self-hosted\") when:3d",
+        "taste": 0.8659
+      },
+      "title_ar": "",
+      "ar": "",
+      "sources": [
+        "x"
+      ],
+      "taste": 0.866
+    },
+    {
+      "id": "45546c6438a94d46",
+      "title": "MATT POCOCK'S AGENT SKILLS FOR REAL ENGINEERING, NOT VIBE CODING. Skills For Real Engineers is the set he uses every day with Claude Code, Codex and other coding agents: > /grill-me gets the agent to question you before it builds anything > /",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9OY1BDU24xVHBRNXhJaW10MjlSVF94QVdTZC1Kb3FIcHFPeG82WlVCQllXa2Qzb1lQRVZwcm5ycVBVeE9ud090VEVtcjdUMF9sb3BDTzJsblBObVh4X1E?oc=5",
+      "source": "x",
+      "topic": "harness",
+      "published": "2026-12-16T15:57:46+00:00",
+      "summary": "MATT POCOCK'S AGENT SKILLS FOR REAL ENGINEERING, NOT VIBE CODING. Skills For Real Engineers is the set he uses every day with Claude Code, Codex and other coding agents: > /grill-me gets the agent to question you before it builds anything > / X",
+      "engagement": 0.0,
+      "score": 68.24,
+      "niche_hits": [],
+      "meta": {
+        "query": "site:x.com (harness OR \"coding agent\" OR skill OR \"agent skills\") when:3d",
+        "taste": 0.646
+      },
+      "title_ar": "",
+      "ar": "",
+      "sources": [
+        "x"
+      ],
+      "taste": 0.646
+    },
+    {
+      "id": "d9c085165935c0b9",
+      "title": "AI creators, bookmark this one. 5 prompts for GPT-6.3 Astra and the ElevenCreative MCP",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE92QTViZXhXUVdKMzNOUUhkSjIwYWQ4VmRwY1NiamM5S3NCSTF0Y1JudTF1VkxlS3lNZnN0bnV4S1BvN2ZGbWE2ZndxdnVyMi10TDZobVRBUWhmSG1STWc?oc=5",
+      "source": "x",
+      "topic": "devtools",
+      "published": "2026-12-16T04:41:40+00:00",
+      "summary": "AI creators, bookmark this one. 5 prompts for GPT-6.3 Astra and the ElevenCreative MCP X",
+      "engagement": 0.0,
+      "score": 64.4,
+      "niche_hits": [],
+      "meta": {
+        "query": "site:x.com (developer OR coding OR IDE OR compiler) when:3d",
+        "taste": 0.9631
+      },
+      "title_ar": "",
+      "ar": "",
+      "sources": [
+        "x"
+      ],
+      "taste": 0.963
+    },
+    {
+      "id": "1cf6ff412c6145e3",
+      "title": "I tested DeepSeek-v4.1-1214-Flash-FAST version in OpenCode Go, on 5 prompts. Standard version is FREE. FAST version is MUCH faster but NOT free. Quite expensive, actually. Also important: CACHING. FAST cached MUCH less of its input and sent about",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9DeEthWDBOOGdycFBqcF9ZMExWdlBlVW9KZDJBVWRVNHpUSXJDMkd0anU1aHZiUlM1MmxXN3JNa3c2Nml4WGc1bHNoUDJnYWwzVVZVZTlyRXVmRXpuT0xzNmtZVQ?oc=5",
+      "source": "x",
+      "topic": "devtools",
+      "published": "2026-12-16T09:57:03+00:00",
+      "summary": "I tested DeepSeek-v4.1-1214-Flash-FAST version in OpenCode Go, on 5 prompts. Standard version is FREE. FAST version is MUCH faster but NOT free. Quite expensive, actually. Also important: CACHING. FAST cached MUCH less of its input and sent about X",
+      "engagement": 0.0,
+      "score": 63.69,
+      "niche_hits": [],
+      "meta": {
+        "query": "site:x.com (developer OR coding OR IDE OR compiler) when:3d",
+        "taste": 0.8127
+      },
+      "title_ar": "",
+      "ar": "",
+      "sources": [
+        "x"
+      ],
+      "taste": 0.813
+    },
+    {
+      "id": "6e2da97c3f7a3b09",
+      "title": "Decoupling the Unix Dynamic Linker from the C Library",
+      "url": "https://arxiv.org/abs/2612.23815",
       "source": "hackernews",
       "topic": "dev",
-      "published": "2026-12-13T14:26:20+00:00",
+      "published": "2026-12-16T14:01:47+00:00",
       "summary": "",
-      "engagement": 177.0,
-      "score": 59.49,
+      "engagement": 110.0,
+      "score": 63.37,
       "niche_hits": [],
       "meta": {
-        "points": 177,
-        "comments": 31,
-        "hn_url": "https://news.ycombinator.com/item?id=50876782",
-        "taste": 0.7379
+        "points": 110,
+        "comments": 36,
+        "hn_url": "https://news.ycombinator.com/item?id=50919789",
+        "taste": 0.7358
       },
-      "title_ar": "توليد BitTorrent Infohashes حتمية للنماذج مفتوحة الأوزان",
-      "ar": "يُناقش هذا الموضوع استخدام تقنية BitTorrent لتوليد هويات (Infohashes) حتمية وموثوقة للنماذج اللغوية مفتوحة الأوزان، مما يسهل التحقق من سلامة الملفات وتوزيعها. التفاصيل التقنية المحدودة غير متوفرة في النص.",
+      "title_ar": "",
+      "ar": "",
       "sources": [
         "hackernews"
       ],
-      "taste": 0.738
+      "taste": 0.736
     },
     {
-      "id": "5137543aeeda6e63",
-      "title": "agentic video editing with gpt 6.3 Astra i'm enjoying a lot impressions below",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9QQlNoYWZhdmFhdnh5LVQyZ015NHNMSFprWGR6VXVNdEkwWmFPb2o4WjN0SVRKSWJlbl96NExXa0N1MWc1YjJKS2xkRmlLdTB6dEhQdzcySlZ0QmlRSnlJ?oc=5",
-      "source": "x",
-      "topic": "agents",
-      "published": "2026-12-13T18:58:10+00:00",
-      "summary": "agentic video editing with gpt 6.3 Astra i'm enjoying a lot impressions below X",
-      "engagement": 0.0,
-      "score": 58.98,
-      "niche_hits": [],
-      "meta": {
-        "query": "site:x.com (agent OR agents OR agentic OR MCP) when:3d",
-        "taste": 0.6145
-      },
-      "title_ar": "تجربة تحرير الفيديو الوكيل باستخدام نموذج GPT-6.3 Astra",
-      "ar": "يشارك المستخدم تجربته الإيجابية مع استخدام نموذج GPT-6.3 Astra من OpenAI لأغراض تحرير الفيديو عبر وكلاء ذكيين (Agentic)، مع الإشارة إلى أن الانطباعات والنتائج متاحة في المنشور الأصلي.",
-      "sources": [
-        "x"
-      ],
-      "taste": 0.615
-    },
-    {
-      "id": "8f3eaad30e5c9cbc",
-      "title": "Rocket Money: Cost, Free Plan and How to Cancel It",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ROTEzSE1YRVVYTnJORGU3Y001WVpDbDJ0V1NIbG9WNlljck0xQVhrRjllLUl6RVZCY1JJSEpRWGZaeGgweHIwbl9OVDliQ1dFZHpsa0xzQ1Q?oc=5",
-      "source": "news",
-      "topic": "free",
-      "published": "2026-12-13T20:02:18+00:00",
-      "summary": "Rocket Money: Cost, Free Plan and How to Cancel It Digital Boom",
-      "engagement": 0.0,
-      "score": 58.57,
-      "niche_hits": [],
-      "meta": {
-        "query": "\"free tier\" OR \"free plan\" OR \"open source alternative\" when:7d",
-        "taste": 0.6725
-      },
-      "title_ar": "Rocket Money: التكلفة، الخطة المجانية، وكيفية الإلغاء",
-      "ar": "مقال يوضح تفاصيل الاشتراك في تطبيق Rocket Money، بما في ذلك تكاليفه، مزايا الخطة المجانية، والإجراءات اللازمة لإلغاء الخدمة.",
-      "sources": [
-        "news"
-      ],
-      "taste": 0.672
-    },
-    {
-      "id": "f5ff3008819de841",
-      "title": "OpenAI's new coding agent is nearly 70% more likely to ignore warnings in tests",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0zRk84amdvem1IZ0VkUHpnVEhoandKXzI2NmhMNDBXX3lqanVIcWJPbXRxQXZFb21XWXBLNEJVVnJFd0h6REtJR1ZhNTU0VDE1clkxVlFYYjlaRXB2aE5Samp3?oc=5",
+      "id": "b225bee368e8c0ac",
+      "title": "For people who keep asking what to build - Build your own LLM from scratch - Build your own tokenizer (BPE) - Build your own transformer in pure PyTorch - Build your own GPT-2 and train it on a small dataset - Build your own embedding model - Build your o",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBnMEMtZk1RRkxiYVhncHByY1Y4cmpjNWdJcU52NnIwZmotQ0VtaGl4dHFoS2QwN1F4RVJaenVpQXJfTk1BXzF2UE95V3RjbGw0VGVEbjdLNDFTd1lDSGgxNTJrQjFoUQ?oc=5",
       "source": "x",
       "topic": "harness",
-      "published": "2026-12-13T04:00:11+00:00",
-      "summary": "OpenAI's new coding agent is nearly 70% more likely to ignore warnings in tests https://t.co/P2kFkLct8G X",
+      "published": "2026-12-16T12:30:01+00:00",
+      "summary": "For people who keep asking what to build - Build your own LLM from scratch - Build your own tokenizer (BPE) - Build your own transformer in pure PyTorch - Build your own GPT-2 and train it on a small dataset - Build your own embedding model - Build your o X",
       "engagement": 0.0,
-      "score": 58.41,
+      "score": 62.48,
       "niche_hits": [],
       "meta": {
         "query": "site:x.com (harness OR \"coding agent\" OR skill OR \"agent skills\") when:3d",
-        "taste": 0.7557
+        "taste": 0.5619
       },
       "title_ar": "",
       "ar": "",
       "sources": [
         "x"
       ],
-      "taste": 0.756
+      "taste": 0.562
     },
     {
-      "id": "43eb1bc87ae41fbe",
-      "title": "AI can generate code, but understanding, architecture, and engineering judgment still make a great developer",
-      "url": "https://mastodon.social/@muhammadfiaz/117780770249526946",
-      "source": "mastodon",
-      "topic": "community",
-      "published": "2026-12-13T19:58:48.869000+00:00",
-      "summary": "AI can generate code, but understanding, architecture, and engineering judgment still make a great developer. # Programming # AI # OpenSource # SoftwareEngineering",
-      "engagement": 2.0,
-      "score": 57.14,
-      "niche_hits": [],
-      "meta": {
-        "account": "muhammadfiaz",
-        "taste": 0.808
-      },
-      "title_ar": "",
-      "ar": "",
-      "sources": [
-        "mastodon"
-      ],
-      "taste": 0.808
-    },
-    {
-      "id": "b416f1a05d0064ce",
-      "title": "⚡ 用一个链接分享你的 Antigravity CLI 状态栏，并在终端里查看实时配额（agy-powerline 3.0） 🔗 https:// firsat-radar.sefadogan298.work…",
-      "url": "https://mastodon.social/@firsatradar/117780897543150216",
-      "source": "mastodon",
-      "topic": "community",
-      "published": "2026-12-13T20:31:11.205000+00:00",
-      "summary": "⚡ 用一个链接分享你的 Antigravity CLI 状态栏，并在终端里查看实时配额（agy-powerline 3.0） 🔗 https:// firsat-radar.sefadogan298.work ers.dev/go/antigravity-cli-durum-cubugunuzu-bir-baglantiyla-cd22b7?lang=en # opensource # software # dev",
-      "engagement": 0.0,
-      "score": 56.75,
-      "niche_hits": [],
-      "meta": {
-        "account": "firsatradar",
-        "taste": 0.8446
-      },
-      "title_ar": "",
-      "ar": "",
-      "sources": [
-        "mastodon"
-      ],
-      "taste": 0.845
-    },
-    {
-      "id": "dffc91082e7c3a88",
-      "title": "Before my coding agent writes code for a new feature, it shows me a proposal page: what it will build, a mockup, and the choices still open",
-      "url": "https://mastodon.social/@artiomleo/117780231880833315",
-      "source": "mastodon",
-      "topic": "community",
-      "published": "2026-12-13T17:41:54.003000+00:00",
-      "summary": "Before my coding agent writes code for a new feature, it shows me a proposal page: what it will build, a mockup, and the choices still open. I fix the direction there, then it builds. Changing a mockup takes me a minute, changing shipped code takes a lot longer. Do you get a plan before the code? # AIAgents # LLM # Programming",
-      "engagement": 0.0,
-      "score": 55.18,
-      "niche_hits": [],
-      "meta": {
-        "account": "artiomleo",
-        "taste": 0.8562
-      },
-      "title_ar": "",
-      "ar": "",
-      "sources": [
-        "mastodon"
-      ],
-      "taste": 0.856
-    },
-    {
-      "id": "1c7639fdfda7ac7f",
-      "title": "Is ChatGPT Free? Unlimited Chats and Plan Limits 2026",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1vdkRzdlZvUnR0Q2JCVjN1cUdubGpYMjlBUTA1TzNFY1Q0UDc3VkZPM2lzRGxLSUdhNHMyVWdXQjdsOU9YT2NoU3FpMTk?oc=5",
-      "source": "news",
-      "topic": "free",
-      "published": "2026-12-13T15:18:31+00:00",
-      "summary": "Is ChatGPT Free? Unlimited Chats and Plan Limits 2026 Fello AI",
-      "engagement": 0.0,
-      "score": 54.84,
-      "niche_hits": [],
-      "meta": {
-        "query": "\"free tier\" OR \"free plan\" OR \"open source alternative\" when:7d",
-        "taste": 0.7544
-      },
-      "title_ar": "",
-      "ar": "",
-      "sources": [
-        "news"
-      ],
-      "taste": 0.754
-    },
-    {
-      "id": "9a8ff9ee2b23ef42",
-      "title": "Running a lot of AI agents gets overwhelming fast. I've had to build processes just to manage them. What works for me: time block per project, then use voice to knock out dozens of items at once. If you're running a whole stack of agents too, let's connect.",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBmTmZuYk9QSkJmMjV1eVdOcGRtMWU2ek41RHJLd1Y0cVNKcXduUF9xREFfem9XRFItdVdCRE1kRXRCMjVKcEdGZTdLbDNONGJPaF9SdmJlb2tyMDJ3ejFKelB3?oc=5",
+      "id": "023e323e38714ff4",
+      "title": "if there's one thing we've learned from benchmarking AI, it's that humans have a long history of underestimating how fast AI improves and overestimating their own skill (this is from the 2017 dota 1v1 blog post; there was a big jump in skill between Aug 7th and",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4zSXFWMnlVRTNhakFZZVh2WWVZXzhPczlWNFg5TjNIV3g3OHV1c0tVT2dqT3J5S01vdUhHcHU2V1JJQmNKclZRbFN1THpWX2Nwd3NKR3ItX2VvOVhmWnhJ?oc=5",
       "source": "x",
-      "topic": "agents",
-      "published": "2026-12-13T18:50:00+00:00",
-      "summary": "Running a lot of AI agents gets overwhelming fast. I've had to build processes just to manage them. What works for me: time block per project, then use voice to knock out dozens of items at once. If you're running a whole stack of agents too, let's connect. X",
+      "topic": "harness",
+      "published": "2026-12-16T13:07:30+00:00",
+      "summary": "if there's one thing we've learned from benchmarking AI, it's that humans have a long history of underestimating how fast AI improves and overestimating their own skill (this is from the 2017 dota 1v1 blog post; there was a big jump in skill between Aug 7th and X",
       "engagement": 0.0,
-      "score": 54.79,
+      "score": 62.48,
       "niche_hits": [],
       "meta": {
-        "query": "site:x.com (agent OR agents OR agentic OR MCP) when:3d",
-        "taste": 0.5098
+        "query": "site:x.com (harness OR \"coding agent\" OR skill OR \"agent skills\") when:3d",
+        "taste": 0.5619
       },
       "title_ar": "",
       "ar": "",
       "sources": [
         "x"
       ],
-      "taste": 0.51
+      "taste": 0.562
     },
     {
-      "id": "b6b5e788e66b91e9",
-      "title": "Baseten's Arceo: The Agent API Is Becoming the Runtime, and Open Source Wants It Back",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBVOGg3WC1pNVdVdzJNVXl6Z1FhOEE5T0JuY2lXMzJKSkwxQW9PSXQwLUJKSUF4cE9YTUV6djBuejc1OHlmS0lDVlUwZkdhMVdKTUpnRTFsZlItTDA?oc=5",
+      "id": "cf4ef2f59f2858d8",
+      "title": "Ensarguet Open Source Pooling: 4 Postures, 1 Condition",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZjl1QXlfRTNlNDhOQnktMHZxNk5nTS1NcGtEYkNDSkd5emtFM013UVhqQUp4aDFMbTBSVG5RSWlPYTNfQXBUa1UzUmN2Rk9jWC16Q3dQMXZmbTNVcWg1S2ctNTlyUFNTOS1JcFI3TGJlWmtaRzhwOGVjMS1iSDNLT2JLaU5yUGNuX0F6YUE4Zk9jcHpoTDRHX1B0Yw?oc=5",
       "source": "news",
       "topic": "dev",
-      "published": "2026-12-13T16:08:00+00:00",
-      "summary": "Baseten's Arceo: The Agent API Is Becoming the Runtime, and Open Source Wants It Back BigGo Finance",
+      "published": "2026-12-16T15:41:24+00:00",
+      "summary": "Ensarguet Open Source Pooling: 4 Postures, 1 Condition shattered.io",
       "engagement": 0.0,
-      "score": 54.7,
+      "score": 62.41,
       "niche_hits": [],
       "meta": {
         "query": "open source OR developer tools when:3d",
-        "taste": 0.8177
+        "taste": 0.9339
       },
       "title_ar": "",
       "ar": "",
       "sources": [
         "news"
       ],
-      "taste": 0.818
+      "taste": 0.934
     },
     {
-      "id": "313c4bfdeb52d4d3",
-      "title": "Subscriptions for AI agents, without a card or custody https:// dev.to/scriptmasterlabs01/subs criptions-for-ai-agents-without-a-card-or-custody-597m",
-      "url": "https://dev.to/scriptmasterlabs01/subscriptions-for-ai-agents-without-a-card-or-custody-597m",
-      "source": "mastodon",
-      "topic": "community",
-      "published": "2026-12-13T19:04:43+00:00",
-      "summary": "Subscriptions for AI agents, without a card or custody https:// dev.to/scriptmasterlabs01/subs criptions-for-ai-agents-without-a-card-or-custody-597m",
-      "engagement": 0.0,
-      "score": 54.04,
-      "niche_hits": [],
-      "meta": {
-        "account": "dev.to@web.brid.gy",
-        "taste": 0.7751
-      },
-      "title_ar": "",
-      "ar": "",
-      "sources": [
-        "mastodon"
-      ],
-      "taste": 0.775
-    },
-    {
-      "id": "88d2f0568a25d78c",
-      "title": "Rust Needs to Decentralize",
-      "url": "https://jyn.dev/rust-needs-to-decentralize/",
-      "source": "hackernews",
-      "topic": "dev",
-      "published": "2026-12-13T15:46:35+00:00",
-      "summary": "",
-      "engagement": 80.0,
-      "score": 54.0,
-      "niche_hits": [],
-      "meta": {
-        "points": 80,
-        "comments": 42,
-        "hn_url": "https://news.ycombinator.com/item?id=50877748",
-        "taste": 0.6055
-      },
-      "title_ar": "",
-      "ar": "",
-      "sources": [
-        "hackernews"
-      ],
-      "taste": 0.606
-    },
-    {
-      "id": "52d1b0907a212c06",
-      "title": "GPT-6.3 Astra from @OpenAI is now available on GitLab Duo Agent Platform. Choose this flagship model to help solve your hardest problems and deliver high quality work.",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5WV1dVY1BiUmlzVjlnMWNrNEVwVHJvZUFLdE5GTWpSSHhHM3Z1MHNYY2NrWGl2NGc4cWlZVGFxa3ROTlc0eDd6bks1cjZhdktZdTJkX1hoWkpYNkdCc2NmZ0x1anUydw?oc=5",
+      "id": "94b76f9c2c9e08ea",
+      "title": "How do you connect an AI agent to your database without risking it wrecking production?",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9NMm4xV0N0MVpZUXYzOEl5MXYza0NSSDZ5aE1kU3hoeDdQOG16STMtTzlVaVFLekZmUVZmeVN5bFhCbTRPWlc5N3czMjE2US1jOE1MTm51ZW1RUC0yeXBaZnRTNA?oc=5",
       "source": "x",
-      "topic": "launch",
-      "published": "2026-12-12T20:11:05+00:00",
-      "summary": "GPT-6.3 Astra from @OpenAI is now available on GitLab Duo Agent Platform. Choose this flagship model to help solve your hardest problems and deliver high quality work. X",
+      "topic": "agents",
+      "published": "2026-12-16T15:00:02+00:00",
+      "summary": "How do you connect an AI agent to your database without risking it wrecking production? X",
       "engagement": 0.0,
-      "score": 53.08,
+      "score": 61.69,
       "niche_hits": [],
       "meta": {
-        "query": "site:x.com (\"open source alternative\" OR \"just launched\" OR \"now available\" OR \"v1.0\") when:3d",
-        "taste": 0.8016
+        "query": "site:x.com (agent OR agents OR agentic OR MCP) when:3d",
+        "taste": 0.6823
       },
       "title_ar": "",
       "ar": "",
       "sources": [
         "x"
       ],
-      "taste": 0.802
+      "taste": 0.682
+    },
+    {
+      "id": "0d9e386fee407b41",
+      "title": "Apple-style scroll landing pages with a free skill Tools: @ltx_io Alpha Gen + your coding agent (GPT-6.3 Astra, Claude Code)",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBWbzFwWERxSEZDN0RJMm5EQXJNcnlETTBhcXFieUdkMm1jazJCejVaM2lCeFZBNkx4aDU3dHVnMWtWckRmNENyREdEUWJCWW9TcWxqREZ1eHFRUGIzVWdEYi1n?oc=5",
+      "source": "x",
+      "topic": "harness",
+      "published": "2026-12-15T19:01:20+00:00",
+      "summary": "Apple-style scroll landing pages with a free skill Tools: @ltx_io Alpha Gen + your coding agent (GPT-6.3 Astra, Claude Code) https://t.co/HBe0TGLbpl X",
+      "engagement": 0.0,
+      "score": 61.33,
+      "niche_hits": [],
+      "meta": {
+        "query": "site:x.com (harness OR \"coding agent\" OR skill OR \"agent skills\") when:3d",
+        "taste": 0.9475
+      },
+      "title_ar": "",
+      "ar": "",
+      "sources": [
+        "x"
+      ],
+      "taste": 0.948
+    },
+    {
+      "id": "134928acd8a137b4",
+      "title": "2027 Is the year where open source will be comparable to frontier for 90% use cases",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBfTzBMOW1VWEdLajh3T3NXMnVzTUdESm56eEtubC1DY1FsMWx6R2J5c2xEa2puTUxrdGxEb2VBYWs2Z1RrRjIzYmpLQ1dRSnJyRlVkNGFmZnJUNFVOVHNmWm5OTW8?oc=5",
+      "source": "x",
+      "topic": "opensource",
+      "published": "2026-12-16T06:01:40+00:00",
+      "summary": "2027 Is the year where open source will be comparable to frontier for 90% use cases X",
+      "engagement": 0.0,
+      "score": 59.85,
+      "niche_hits": [],
+      "meta": {
+        "query": "site:x.com (\"open source\" OR \"open-source\" OR \"self-hosted\") when:3d",
+        "taste": 0.8194
+      },
+      "title_ar": "",
+      "ar": "",
+      "sources": [
+        "x"
+      ],
+      "taste": 0.819
     }
   ]
 }
