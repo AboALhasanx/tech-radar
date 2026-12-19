@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T16:26:54.239311+00:00",
+  "generated_at": "2026-12-19T11:11:13.612635+00:00",
   "days": 3,
   "stories": [
     {
@@ -24,6 +24,26 @@
         "points": 872,
         "comments": 368,
         "hn_url": "https://news.ycombinator.com/item?id=50718402"
+      }
+    },
+    {
+      "id": "327c6736d0b1e766",
+      "title": "Kimi K3.1 Pro Fast and GLM-5.3 Fast are now available in OpenCode API",
+      "title_ar": "نموذجا Kimi K3.1 Pro Fast و GLM-5.3 Fast يتوفّران الآن في واجهة OpenCode API",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1JWDktZ0drVS1sVm40dFl1Y3ZtbU9WOUNWa2c2VGZvU3ZZMXBTVEh5QkdtLWl0VXlBVllyWFl6WGpvaUI2VTJ0R0ZLOWQ2bXN2MlI2T3dNSkh1aXB4Smc?oc=5",
+      "topic": "launch",
+      "sources": [
+        "x"
+      ],
+      "topics": [
+        "launch"
+      ],
+      "days": 1,
+      "score": 110.79,
+      "taste": 0.905,
+      "ar": "أصبحت الإصدارات السريعة من نماذج Kimi K3.1 Pro و GLM-5.3 متاحة للاستخدام عبر واجهة برمجة التطبيقات (API) الخاصة بمنصة OpenCode، مما يتيح للمطورين الوصول إليها مباشرة.",
+      "meta": {
+        "query": "site:x.com (\"open source alternative\" OR \"just launched\" OR \"now available\" OR \"v1.0\") when:3d"
       }
     },
     {
@@ -104,6 +124,26 @@
       "ar": "أُطلق بديل مفتوح المصدر لبرنامج SkyDive في وقت قياسي (أقل من 24 ساعة)، مما يبرز سرعة تطوير البرمجيات بمساعدة الذكاء الاصطناعي. التفاصيل التقنية للبديل غير مذكورة.",
       "meta": {
         "query": "site:x.com (harness OR \"coding agent\" OR skill OR \"agent skills\") when:3d"
+      }
+    },
+    {
+      "id": "9b8b651eea7cc83e",
+      "title": "Only 6% of US households are spending for AI. 94% use some kind of free tier. And I guess they also haven’t heard of agentic AI and use AI as a better way of googleing. We are so far ahead here.",
+      "title_ar": "6% فقط من الأسر الأمريكية تدفع مقابل خدمات الذكاء الاصطناعي، بينما يعتمد 94% على الباقات المجانية",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1pbGw2dUVoUnhqUHpRb3JpZi1TcEU3S2gxdnJrMXQ4eVhDM0RkQVlONVpNakgxSm43SDhTSHROQXh2c3RZSzdWaENfYUFxM2F5bm9MdUJFbmFzZGtsX1c4NnpB?oc=5",
+      "topic": "free",
+      "sources": [
+        "x"
+      ],
+      "topics": [
+        "free"
+      ],
+      "days": 1,
+      "score": 99.13,
+      "taste": 0.695,
+      "ar": "أشار منشور إلى أن الغالبية العظمى من المستخدمين الأمريكيين (94%) يعتمدون على الباقات المجانية للذكاء الاصطناعي، وغالباً ما يستخدمونه كبديل محسّن لمحركات البحث بدلاً من الاعتماد على تقنيات الذكاء الاصطناعي الوكيل (Agentic AI) المدفوعة.",
+      "meta": {
+        "query": "site:x.com (\"free tier\" OR \"free credits\" OR \"free trial\" OR \"no API key\" OR \"free plan\") when:7d"
       }
     },
     {
@@ -353,63 +393,23 @@
       }
     },
     {
-      "id": "37a28e494199d672",
-      "title": "Announcing NitroUI: A next-generation framework to build native mobile apps with React and JavaScript.",
-      "title_ar": "إعلان عن NitroUI: إطار عمل من الجيل التالي لبناء تطبيقات جوال أصلية باستخدام React وJavaScript",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1sV3JZWXJlQTUzazY3VVhNTnZ6MUxoZlVHcWx3ZHJxR0ViUTlHdFRxQXU2c05DWW1Jc2pUekt1bjEtMUt3REhfUUprNi1mc0Myd3VDbm9LV182cUJFd3c?oc=5",
-      "topic": "mobile",
+      "id": "8f01fde0b0770e20",
+      "title": "Introducing INTELLECT-4 - natively trained as a RLM (recursive language model) + Long-horizon coding & knowledge work + Multi-agent orchestration + 284B total / 13B active parameters + Open weights MIT License Free in Prime Agent. Traces will help trai",
+      "title_ar": "إطلاق نموذج INTELLECT-4 مفتوح الأوزان مع دعم البرمجة طويلة المدى وتنسيق الوكلاء المتعددين",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5FT3kwTWt2QnFBNmFZUjU1bm53LWZkcGxGNnNyR3ZRTWN1UnFUdEluUmJQZ1ZvUGcwb0NhRGhkWUUzVG1ZaVliYXVMeGZxbzBYTTJZLXB4UmtFYWFUUEtvVlowek5mZw?oc=5",
+      "topic": "agents",
       "sources": [
         "x"
       ],
       "topics": [
-        "mobile"
+        "agents"
       ],
       "days": 1,
-      "score": 94.5,
-      "taste": 0.949,
-      "ar": "تم الإعلان عن إطار عمل NitroUI الجديد، الذي يمكّن المطورين من بناء تطبيقات جوال أصلية (Native) باستخدام تقنيتي React وJavaScript.",
+      "score": 95.03,
+      "taste": 0.919,
+      "ar": "تم تقديم نموذج INTELLECT-4 الذي تم تدريبه أصلاً كنموذج لغة تكراري (RLM)، ويتميز بدعم البرمجة طويلة المدى وتنسيق الوكلاء المتعددين، مع أوزان مفتوحة تحت رخصة MIT ومتاح مجاناً في Prime Agent.",
       "meta": {
-        "query": "site:x.com (Flutter OR \"React Native\" OR Expo OR Android) when:7d"
-      }
-    },
-    {
-      "id": "20e56ae8014edc18",
-      "title": "Notion's free plan is getting too restrictive, so I found a better open-source alternative",
-      "title_ar": "",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE05dkd4SkRPSlZ0V2JqRjZZNXdOT2hzYnpDUVo2NFczaHVZUlRBQnRVcTFfdmRocDRyRFBHSzVSaWFkNDF0N3VUNC1mbmxBOE5RSmZGeDdsZVR1NEtaTzJmQ1EtSFZyV3Z1RWl2azZSMA?oc=5",
-      "topic": "free",
-      "sources": [
-        "x"
-      ],
-      "topics": [
-        "free"
-      ],
-      "days": 1,
-      "score": 94.27,
-      "taste": 0.713,
-      "ar": "",
-      "meta": {
-        "query": "site:x.com (\"free tier\" OR \"free credits\" OR \"free trial\" OR \"no API key\" OR \"free plan\") when:7d"
-      }
-    },
-    {
-      "id": "c8a2055483f945ea",
-      "title": "Every package, model, MCP server, and skill an AI agent loads becomes part of its supply chain. The AI SafetyCheck Hub from @enkryptai by Anaconda scans those components before teams trust them. Learn more:",
-      "title_ar": "AI SafetyCheck Hub من Anaconda يفحص مكونات سلسلة توريد وكلاء الذكاء الاصطناعي",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1sUXdOWU1oQk1OSGNvQ3ZzSE5zaHlqMS1aeWt5NWVDSldCMUNVNEJmdXgteUVNem9OQ2JMblFtdHUzWFV2c0pxYS1UakxhRUNEM0QtU3hSbC1hLVkySDlmOU5B?oc=5",
-      "topic": "harness",
-      "sources": [
-        "x"
-      ],
-      "topics": [
-        "harness"
-      ],
-      "days": 1,
-      "score": 93.83,
-      "taste": 0.641,
-      "ar": "أطلقت Anaconda أداة AI SafetyCheck Hub لفحص الحزم والنماذج وخوادم MCP والمهارات التي يحمّلها وكلاء الذكاء الاصطناعي، لضمان أمان سلسلة التوريد قبل اعتمادها من قبل الفرق.",
-      "meta": {
-        "query": "site:x.com (harness OR \"coding agent\" OR skill OR \"agent skills\") when:3d"
+        "query": "site:x.com (agent OR agents OR agentic OR MCP) when:3d"
       }
     }
   ],
