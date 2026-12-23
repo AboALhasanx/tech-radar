@@ -1,10 +1,26 @@
-# tech-radar
+# Tech Radar
 
-Free, keyless discovery of what is actually moving in tech — built to answer one
-question on every run: **what changed, and what deserves a closer look?**
+<p align="center">
+  <strong>Free, keyless discovery of what is actually moving in tech.</strong>
+  <br>
+  رادار تقني يرصد التغييرات ويجمعها من مصادر عامة.
+  <br>
+  <a href="https://aboalhasanx.github.io/tech-radar/">Live radar</a> ·
+  <a href="https://aboalhasanx.github.io/tech-radar/feed.xml">RSS feed</a>
+</p>
+
+Built to answer one question on every run: **what changed, and what deserves a closer look?**
 
 No X API key. No paid news API. No server. It runs on a stock Python install and
-a GitHub Actions cron.
+a GitHub Actions schedule.
+
+<p align="center">
+  <a href="#sources">Sources</a> ·
+  <a href="#how-ranking-works">Ranking</a> ·
+  <a href="#output">Output</a> ·
+  <a href="#tests">Tests</a> ·
+  <a href="#limits-stated-plainly">Limits</a>
+</p>
 
 ```bash
 python main.py            # collect → rank → digest/brief-YYYY-MM-DD.md
