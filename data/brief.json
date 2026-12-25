@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T11:11:13.612635+00:00",
+  "generated_at": "2026-12-25T12:47:12.852005+00:00",
   "days": 3,
   "stories": [
     {
@@ -231,7 +231,7 @@
     {
       "id": "d142b8d5cef19a12",
       "title": "Not even 24 hours and a Free Open Source alternative of SkyDive is already out. AI is crazy, you can ship massive software overnight!",
-      "title_ar": "",
+      "title_ar": "بديل مفتوح المصدر مجاني لـ SkyDive يظهر في أقل من 24 ساعة بفضل الذكاء الاصطناعي",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9zTTlZUWVLWEd0dE1wNTNLYllGWkZKQUZ0eHl6Tk1CZVR1VGJSOGJVSnlMX19mV2xUaEJucy0wQTkxdmVES1dpU1lOU0x1cm16aEJfUVlRWTNkdWVpdEVOMUtfYw?oc=5",
       "topic": "opensource",
       "sources": [
@@ -243,7 +243,30 @@
       "days": 1,
       "score": 98.05,
       "taste": 0.948,
-      "ar": "",
+      "ar": "أُطلق بديل مفتوح المصدر مجاني لبرنامج SkyDive في وقت قياسي لم يتجاوز 24 ساعة، مما يبرز قدرة الذكاء الاصطناعي على تسريع تطوير البرمجيات الضخمة وإطلاقها خلال ليلة واحدة.",
+      "meta": {
+        "query": "site:x.com (\"open source\" OR \"open-source\" OR \"self-hosted\") when:3d"
+      }
+    },
+    {
+      "id": "cf55ed8548ab25d4",
+      "title": "OpenAI Skydive already has a free, open-source alternative, and it works with local LLMs, Claude, and Gemini",
+      "title_ar": "بديل مفتوح المصدر ومجاني لـ OpenAI Skydive يدعم نماذج محلية وClaude وGemini",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1iRXNhdGFvZjF5ZlliakxxZ3h3cHhXQTBJX2RISF9BTTRXcTRUWmlZRmxhdWVrY3FjRFZuRURCQ1NOWUsybUVEWTcyM2hseHg5VTZOZy0yQkdHSU1FQUU2RWU2TTQ?oc=5",
+      "topic": "opensource",
+      "sources": [
+        "news",
+        "x"
+      ],
+      "topics": [
+        "dev",
+        "free",
+        "opensource"
+      ],
+      "days": 1,
+      "score": 97.82,
+      "taste": 0.555,
+      "ar": "ظهر بديل مجاني ومفتوح المصدر لأداة OpenAI Skydive، ويتميز بدعمه للعمل مع النماذج اللغوية المحلية بالإضافة إلى نماذج Claude وGemini.",
       "meta": {
         "query": "site:x.com (\"open source\" OR \"open-source\" OR \"self-hosted\") when:3d"
       }
@@ -333,7 +356,7 @@
     {
       "id": "45546c6438a94d46",
       "title": "MATT POCOCK'S AGENT SKILLS FOR REAL ENGINEERING, NOT VIBE CODING. Skills For Real Engineers is the set he uses every day with Claude Code, Codex and other coding agents: > /grill-me gets the agent to question you before it builds anything > /",
-      "title_ar": "",
+      "title_ar": "مهارات Matt Pocock للوكلاء البرمجيين: هندسة حقيقية بدلاً من البرمجة الحدسية",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9OY1BDU24xVHBRNXhJaW10MjlSVF94QVdTZC1Kb3FIcHFPeG82WlVCQllXa2Qzb1lQRVZwcm5ycVBVeE9ud090VEVtcjdUMF9sb3BDTzJsblBObVh4X1E?oc=5",
       "topic": "harness",
       "sources": [
@@ -345,7 +368,7 @@
       "days": 1,
       "score": 95.72,
       "taste": 0.646,
-      "ar": "",
+      "ar": "قدّم Matt Pocock مجموعة من المهارات المصممة لاستخدامها مع وكلاء البرمجة مثل Claude Code وCodex، تهدف إلى تعزيز الهندسة البرمجية الحقيقية بدلاً من الاعتماد على البرمجة الحدسية (Vibe Coding)، وتشمل أوامر تجعل الوكيل يطرح أسئلة قبل بدء البناء.",
       "meta": {
         "query": "site:x.com (harness OR \"coding agent\" OR skill OR \"agent skills\") when:3d"
       }
@@ -391,26 +414,6 @@
         "comments": 120,
         "hn_url": "https://news.ycombinator.com/item?id=50757204"
       }
-    },
-    {
-      "id": "8f01fde0b0770e20",
-      "title": "Introducing INTELLECT-4 - natively trained as a RLM (recursive language model) + Long-horizon coding & knowledge work + Multi-agent orchestration + 284B total / 13B active parameters + Open weights MIT License Free in Prime Agent. Traces will help trai",
-      "title_ar": "إطلاق نموذج INTELLECT-4 مفتوح الأوزان مع دعم البرمجة طويلة المدى وتنسيق الوكلاء المتعددين",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5FT3kwTWt2QnFBNmFZUjU1bm53LWZkcGxGNnNyR3ZRTWN1UnFUdEluUmJQZ1ZvUGcwb0NhRGhkWUUzVG1ZaVliYXVMeGZxbzBYTTJZLXB4UmtFYWFUUEtvVlowek5mZw?oc=5",
-      "topic": "agents",
-      "sources": [
-        "x"
-      ],
-      "topics": [
-        "agents"
-      ],
-      "days": 1,
-      "score": 95.03,
-      "taste": 0.919,
-      "ar": "تم تقديم نموذج INTELLECT-4 الذي تم تدريبه أصلاً كنموذج لغة تكراري (RLM)، ويتميز بدعم البرمجة طويلة المدى وتنسيق الوكلاء المتعددين، مع أوزان مفتوحة تحت رخصة MIT ومتاح مجاناً في Prime Agent.",
-      "meta": {
-        "query": "site:x.com (agent OR agents OR agentic OR MCP) when:3d"
-      }
     }
   ],
   "shelves": {
@@ -418,7 +421,7 @@
       {
         "id": "ca736531097e2947",
         "title": "Podcast #21: Amazon's Ergo Open Model, US-China Gap Check-In, Escalating Geopolitics, and 2027 RSI Predictions",
-        "title_ar": "",
+        "title_ar": "بودكاست #21: نموذج Amazon Ergo المفتوح، الفجوة بين الولايات المتحدة والصين، والتوترات الجيوسياسية",
         "url": "https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model",
         "topic": "research",
         "sources": [
@@ -430,7 +433,7 @@
         "days": 1,
         "score": 88.29,
         "taste": 0.603,
-        "ar": "",
+        "ar": "يتناول هذا البودكاست نموذج Amazon Ergo المفتوح، ويقيّم الفجوة التقنية بين الولايات المتحدة والصين، ويستعرض تصاعد التوترات الجيوسياسية مع تقديم توقعات لمؤشر RSI لعام 2027.",
         "meta": {
           "outlet": "Interconnects"
         }
@@ -438,7 +441,7 @@
       {
         "id": "736ec04c41408deb",
         "title": "How US and Chinese LLMs Build on Each Other",
-        "title_ar": "",
+        "title_ar": "كيف تبني نماذج اللغة الكبيرة الأمريكية والصينية على بعضها البعض",
         "url": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on",
         "topic": "research",
         "sources": [
@@ -450,7 +453,7 @@
         "days": 1,
         "score": 73.22,
         "taste": 0.387,
-        "ar": "",
+        "ar": "يستكشف هذا الخبر العلاقة التبادلية بين نماذج اللغة الكبيرة (LLMs) في الولايات المتحدة والصين، موضحاً كيف تستفيد كل دولة من تطورات الأخرى في بناء نماذجها.",
         "meta": {
           "outlet": "Ahead of AI"
         }
@@ -458,7 +461,7 @@
       {
         "id": "ed86357ab2650bef",
         "title": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty",
-        "title_ar": "",
+        "title_ar": "أحدث المخرجات المفتوحة (#26): وصول DeepSeek الجديد، وتصدر Thinking Machines، وظهور Qwen 4",
         "url": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
         "topic": "research",
         "sources": [
@@ -470,7 +473,7 @@
         "days": 1,
         "score": 71.27,
         "taste": 0.434,
-        "ar": "",
+        "ar": "يغطي هذا التقرير أحدث التطورات في النماذج المفتوحة، بما في ذلك إصدار DeepSeek الجديد، وتصدر شركة Thinking Machines، وظهور نموذج Qwen 4 وسط حالة من عدم اليقين التنظيمي المحيط بالنماذج المفتوحة.",
         "meta": {
           "outlet": "Interconnects"
         }
@@ -478,7 +481,7 @@
       {
         "id": "fc5f805c35b9ff79",
         "title": "My recent talks on the state of post-training & open models",
-        "title_ar": "",
+        "title_ar": "محاضراتي الأخيرة حول حالة ما بعد التدريب والنماذج المفتوحة",
         "url": "https://www.interconnects.ai/p/my-recent-talks-on-the-state-of-post",
         "topic": "research",
         "sources": [
@@ -490,7 +493,7 @@
         "days": 1,
         "score": 71.21,
         "taste": 0.358,
-        "ar": "",
+        "ar": "يشارك الكاتب ملخصات لمحاضراته الأخيرة التي تتناول الوضع الحالي لتقنيات ما بعد التدريب (Post-training) وتطور النماذج المفتوحة في مجال الذكاء الاصطناعي.",
         "meta": {
           "outlet": "Interconnects"
         }

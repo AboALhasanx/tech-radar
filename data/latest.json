@@ -1,338 +1,339 @@
 {
-  "generated_at": "2026-12-19T11:11:13.499634+00:00",
-  "fetched": 758,
+  "generated_at": "2026-12-25T12:47:12.144613+00:00",
+  "fetched": 710,
   "stories": [
     {
-      "id": "327c6736d0b1e766",
-      "title": "Kimi K3.1 Pro Fast and GLM-5.3 Fast are now available in OpenCode API",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1JWDktZ0drVS1sVm40dFl1Y3ZtbU9WOUNWa2c2VGZvU3ZZMXBTVEh5QkdtLWl0VXlBVllyWFl6WGpvaUI2VTJ0R0ZLOWQ2bXN2MlI2T3dNSkh1aXB4Smc?oc=5",
+      "id": "f6868a2c1f8ee955",
+      "title": "X AI ALGORITHM UPDATE 🚨 A small open source X algorithm update on Christmas Eve, with one live change for anyone who replies under big accounts: replies under accounts with more than 75K followers now go to X's dedicated reply spam AI. It used to b",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9ndFpfbmpfdmJYZzJoV0szQ1FkbHBPYzRDNDExMTh3T3pqbWpqaEhxemNxYnNoeTFfOEtFSXhaNmNPOFQ4eVFUTVNVOC1XY2VLSWxra3VFODdHQ3M5amdJbnRTYw?oc=5",
+      "source": "x",
+      "topic": "opensource",
+      "published": "2026-12-25T07:15:51+00:00",
+      "summary": "X AI ALGORITHM UPDATE 🚨 A small open source X algorithm update on Christmas Eve, with one live change for anyone who replies under big accounts: replies under accounts with more than 75K followers now go to X's dedicated reply spam AI. It used to b X",
+      "engagement": 0.0,
+      "score": 67.77,
+      "niche_hits": [],
+      "meta": {
+        "query": "site:x.com (\"open source\" OR \"open-source\" OR \"self-hosted\") when:3d",
+        "taste": 0.8493
+      },
+      "title_ar": "تحديث خوارزمية X: تغيير في معالجة الردود تحت الحسابات الكبيرة",
+      "ar": "أجرت منصة X تحديثاً صغيراً على خوارزميتها المفتوحة المصدر، حيث أصبحت الردود تحت الحسابات التي يتجاوز متابعوها 75 ألفاً تمر عبر نظام ذكاء اصطناعي مخصص لكشف الرسائل المزعجة بدلاً من الطريقة السابقة.",
+      "sources": [
+        "x"
+      ],
+      "taste": 0.849
+    },
+    {
+      "id": "cf55ed8548ab25d4",
+      "title": "OpenAI Skydive already has a free, open-source alternative, and it works with local LLMs, Claude, and Gemini",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1iRXNhdGFvZjF5ZlliakxxZ3h3cHhXQTBJX2RISF9BTTRXcTRUWmlZRmxhdWVrY3FjRFZuRURCQ1NOWUsybUVEWTcyM2hseHg5VTZOZy0yQkdHSU1FQUU2RWU2TTQ?oc=5",
+      "source": "x",
+      "topic": "opensource",
+      "published": "2026-12-24T18:00:16+00:00",
+      "summary": "OpenAI Skydive already has a free, open-source alternative, and it works with local LLMs, Claude, and Gemini https://t.co/HQX3IYV7Mv X",
+      "engagement": 0.0,
+      "score": 66.57,
+      "niche_hits": [],
+      "meta": {
+        "query": "site:x.com (\"open source\" OR \"open-source\" OR \"self-hosted\") when:3d",
+        "taste": 0.1774
+      },
+      "title_ar": "بديل مفتوح المصدر ومجاني لـ OpenAI Skydive يدعم نماذج محلية وClaude وGemini",
+      "ar": "ظهر بديل مجاني ومفتوح المصدر لأداة OpenAI Skydive، ويتميز بدعمه للعمل مع النماذج اللغوية المحلية بالإضافة إلى نماذج Claude وGemini.",
+      "sources": [
+        "news",
+        "x"
+      ],
+      "taste": 0.555
+    },
+    {
+      "id": "674f5ba4d33b73ad",
+      "title": "Acode is a free, open-source editor for Android and iOS that previews your website in a browser and runs an Alpine Linux terminal. Explore it here:",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1BeWpja2dHNFVITGtWalA3VGtnZ09oMzdiMFhKUlZIaXlEZWEzVUNYYzNKMjdGSHhWTFRLaVhJVzhmSmdKLUF3SXBxdjJabXdRNVpZREw4Z2RPUWthWjR6ak42Skl3Zw?oc=5",
+      "source": "x",
+      "topic": "opensource",
+      "published": "2026-12-25T09:39:01+00:00",
+      "summary": "Acode is a free, open-source editor for Android and iOS that previews your website in a browser and runs an Alpine Linux terminal. Explore it here: https://t.co/KSeilW0NkY X",
+      "engagement": 0.0,
+      "score": 66.47,
+      "niche_hits": [],
+      "meta": {
+        "query": "site:x.com (\"open source\" OR \"open-source\" OR \"self-hosted\") when:3d",
+        "taste": 0.8618
+      },
+      "title_ar": "Acode: محرر مفتوح المصدر مجاني لأجهزة Android وiOS مع دعم للمعاينة والتيرمينال",
+      "ar": "Acode هو محرر أكواد مجاني ومفتوح المصدر يعمل على أنظمة Android وiOS، ويتيح للمستخدمين معاينة مواقعهم في المتصفح وتشغيل طرفية Alpine Linux.",
+      "sources": [
+        "x"
+      ],
+      "taste": 0.862
+    },
+    {
+      "id": "1d1805f8d0b43a74",
+      "title": "This is the truth. These open models are far more benchmaxxed than most of the frontier and it's not talked about more because people will flame you for saying anything negative about open source. I know a bunch of \"local LLM\" people from X, and they sure a",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBkUU10eWNWclQwaG5hWWxSNmp3bG9kanVPcTFLUlhCRk5BRWdmY2pwcGxOeGtReXZyc1VzNk40dXdhWjZ1UnVnUjBoSEtLWi1HTDZ3Y0JZUnpNUUhCZGVQTFlYOA?oc=5",
+      "source": "x",
+      "topic": "opensource",
+      "published": "2026-12-25T05:54:17+00:00",
+      "summary": "This is the truth. These open models are far more benchmaxxed than most of the frontier and it's not talked about more because people will flame you for saying anything negative about open source. I know a bunch of \"local LLM\" people from X, and they sure a X",
+      "engagement": 0.0,
+      "score": 59.63,
+      "niche_hits": [],
+      "meta": {
+        "query": "site:x.com (\"open source\" OR \"open-source\" OR \"self-hosted\") when:3d",
+        "taste": 0.6592
+      },
+      "title_ar": "نقد للنماذج المفتوحة: تركيز مفرط على تحسين نتائج الاختبارات (Benchmaxxing)",
+      "ar": "أشار منشور إلى أن النماذج المفتوحة تركز بشكل مفرط على تحسين نتائج الاختبارات المعيارية مقارنة بالنماذج الرائدة، وهو موضوع نادراً ما يُناقش خوفاً من الانتقادات الموجهة لمجتمع المصادر المفتوحة.",
+      "sources": [
+        "x"
+      ],
+      "taste": 0.659
+    },
+    {
+      "id": "39925a9d159d0d16",
+      "title": "The same coding task can cost 16 cents or $6.98. Fireworks just published its Specialized Intelligence Index, where DeepSeek V4.1 Flash solved 80% of DeepSWE tasks, slightly more than GPT-6.3 Astra at 77.8%. Across 12 benchmarks, 10 different models t",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBKWGVhYTVERnJGa3RmZUxWNDN2ZXRicVZJZDFmclJZOWwzWWdzTkJKZzhET0N3WEZOU1RQRHlfUTRmUmRJMUhIRFFyT28ycURwZmlhUlJ6bV9YUUJLMnFZ?oc=5",
+      "source": "x",
+      "topic": "devtools",
+      "published": "2026-12-25T02:54:46+00:00",
+      "summary": "The same coding task can cost 16 cents or $6.98. Fireworks just published its Specialized Intelligence Index, where DeepSeek V4.1 Flash solved 80% of DeepSWE tasks, slightly more than GPT-6.3 Astra at 77.8%. Across 12 benchmarks, 10 different models t X",
+      "engagement": 0.0,
+      "score": 58.12,
+      "niche_hits": [],
+      "meta": {
+        "query": "site:x.com (developer OR coding OR IDE OR compiler) when:3d",
+        "taste": 0.8021
+      },
+      "title_ar": "فجوة تكلفة البرمجة: DeepSeek V4.1 Flash يتفوق قليلاً على GPT-6.3 Astra في كفاءة التكلفة",
+      "ar": "كشفت Fireworks عن مؤشر ذكاء متخصص يظهر أن نفس مهمة البرمجة قد تتراوح تكلفتها بين 16 سنتاً و6.98 دولاراً، حيث حل DeepSeek V4.1 Flash 80% من المهام مقابل 77.8% لـ GPT-6.3 Astra.",
+      "sources": [
+        "x"
+      ],
+      "taste": 0.802
+    },
+    {
+      "id": "4ed7a3b8e7bbfcb2",
+      "title": "Afterlight Engineering Releases Open Maker, a Free Open Source Alternative to Claude 3D Builds",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNLWR2Qk9PWkVVaHZjc1BURnAwbWRKaXZDSXJ6cE5jUFY4dUxKVENQaS1pdEJrTUtvRE9IdzRIVFpycTFScFlOT1YwR1A4c29YWjNaUU41ajhqdlk5Y2owRU5LMWswN1UtY1JXbUdlcVRWTEVlZ0YyYmJ1dTZJdGFTaGlkQTJBZkNkX0VJaTNla2pNYUNWMTU2UGhpWllodmowRlkyMWVNYWExTHFVTjBTUS1BYm9LU0k4UkxDZURuYw?oc=5",
+      "source": "news",
+      "topic": "free",
+      "published": "2026-12-25T09:55:33+00:00",
+      "summary": "Afterlight Engineering Releases Open Maker, a Free Open Source Alternative to Claude 3D Builds https://3dprinting.com/",
+      "engagement": 0.0,
+      "score": 58.03,
+      "niche_hits": [],
+      "meta": {
+        "query": "\"free tier\" OR \"free plan\" OR \"open source alternative\" when:7d",
+        "taste": 0.7057
+      },
+      "title_ar": "إطلاق Open Maker: بديل مفتوح المصدر ومجاني لبناء نماذج ثلاثية الأبعاد بواسطة Claude",
+      "ar": "أطلقت شركة Afterlight Engineering أداة Open Maker، وهي بديل مجاني ومفتوح المصدر لبناء النماذج ثلاثية الأبعاد التي كانت تعتمد سابقاً على تقنيات Claude.",
+      "sources": [
+        "news"
+      ],
+      "taste": 0.706
+    },
+    {
+      "id": "6998ada6b96cbed2",
+      "title": "Hy4.1 Flash by @TencentHunyuan is now available on Intelligence! Hy4.1 Flash is Tencent’s new 220B MoE open-weight model (12B active) for computer use and single-prompt SVG animations. We gave it and Hy4 Flash the same alpine gondola prompt. In t",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9feXJCMUxhT1A5M0hjblQ3eXpLSHVjdkVDZWpDcUdrT1N5RWZ3R2I0QzZsWUFFY0REN1dyVW96SzU1M3B1LXo2c1l2Wk9YTkFRUFllSjgxNktlZVBtbnNPRlZoQXAzT2d4WkpncWJqLVdWdw?oc=5",
       "source": "x",
       "topic": "launch",
-      "published": "2026-12-19T07:44:16+00:00",
-      "summary": "Kimi K3.1 Pro Fast and GLM-5.3 Fast are now available in OpenCode API X",
+      "published": "2026-12-24T22:05:38+00:00",
+      "summary": "Hy4.1 Flash by @TencentHunyuan is now available on Intelligence! Hy4.1 Flash is Tencent’s new 220B MoE open-weight model (12B active) for computer use and single-prompt SVG animations. We gave it and Hy4 Flash the same alpine gondola prompt. In t X",
       "engagement": 0.0,
-      "score": 76.2,
+      "score": 57.37,
       "niche_hits": [],
       "meta": {
         "query": "site:x.com (\"open source alternative\" OR \"just launched\" OR \"now available\" OR \"v1.0\") when:3d",
-        "taste": 0.905
+        "taste": 0.7382
       },
-      "title_ar": "نموذجا Kimi K3.1 Pro Fast و GLM-5.3 Fast يتوفّران الآن في واجهة OpenCode API",
-      "ar": "أصبحت الإصدارات السريعة من نماذج Kimi K3.1 Pro و GLM-5.3 متاحة للاستخدام عبر واجهة برمجة التطبيقات (API) الخاصة بمنصة OpenCode، مما يتيح للمطورين الوصول إليها مباشرة.",
+      "title_ar": "",
+      "ar": "",
       "sources": [
         "x"
       ],
-      "taste": 0.905
+      "taste": 0.738
     },
     {
-      "id": "9b8b651eea7cc83e",
-      "title": "Only 6% of US households are spending for AI. 94% use some kind of free tier. And I guess they also haven’t heard of agentic AI and use AI as a better way of googleing. We are so far ahead here.",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1pbGw2dUVoUnhqUHpRb3JpZi1TcEU3S2gxdnJrMXQ4eVhDM0RkQVlONVpNakgxSm43SDhTSHROQXh2c3RZSzdWaENfYUFxM2F5bm9MdUJFbmFzZGtsX1c4NnpB?oc=5",
-      "source": "x",
-      "topic": "free",
-      "published": "2026-12-19T09:00:38+00:00",
-      "summary": "Only 6% of US households are spending for AI. 94% use some kind of free tier. And I guess they also haven’t heard of agentic AI and use AI as a better way of googleing. We are so far ahead here. X",
-      "engagement": 0.0,
-      "score": 70.2,
-      "niche_hits": [],
-      "meta": {
-        "query": "site:x.com (\"free tier\" OR \"free credits\" OR \"free trial\" OR \"no API key\" OR \"free plan\") when:7d",
-        "taste": 0.695
-      },
-      "title_ar": "6% فقط من الأسر الأمريكية تدفع مقابل خدمات الذكاء الاصطناعي، بينما يعتمد 94% على الباقات المجانية",
-      "ar": "أشار منشور إلى أن الغالبية العظمى من المستخدمين الأمريكيين (94%) يعتمدون على الباقات المجانية للذكاء الاصطناعي، وغالباً ما يستخدمونه كبديل محسّن لمحركات البحث بدلاً من الاعتماد على تقنيات الذكاء الاصطناعي الوكيل (Agentic AI) المدفوعة.",
-      "sources": [
-        "x"
-      ],
-      "taste": 0.695
-    },
-    {
-      "id": "8f01fde0b0770e20",
-      "title": "Introducing INTELLECT-4 - natively trained as a RLM (recursive language model) + Long-horizon coding & knowledge work + Multi-agent orchestration + 284B total / 13B active parameters + Open weights MIT License Free in Prime Agent. Traces will help trai",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5FT3kwTWt2QnFBNmFZUjU1bm53LWZkcGxGNnNyR3ZRTWN1UnFUdEluUmJQZ1ZvUGcwb0NhRGhkWUUzVG1ZaVliYXVMeGZxbzBYTTJZLXB4UmtFYWFUUEtvVlowek5mZw?oc=5",
+      "id": "06aa112f9932586b",
+      "title": "I claimed that coding agents don't universally write better code than humans, and here's what I learned. Reading comprehension is apparently still hard for many humans, even in the age of AI. Lots of people replied that I was living under a rock and wouldn't ge",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB1dWFnUDFYYUFxVUJRTGxCNkFtc0RpbTBWY3VNclpUeU1wV0xiRld2bGVUOC03WE42RlNEbkJKd3BuTmgxSy01NDBocW16ZF9abi1jMjFiSU1zay1F?oc=5",
       "source": "x",
       "topic": "agents",
-      "published": "2026-12-19T04:18:43+00:00",
-      "summary": "Introducing INTELLECT-4 - natively trained as a RLM (recursive language model) + Long-horizon coding & knowledge work + Multi-agent orchestration + 284B total / 13B active parameters + Open weights MIT License Free in Prime Agent. Traces will help trai X",
+      "published": "2026-12-25T06:37:43+00:00",
+      "summary": "I claimed that coding agents don't universally write better code than humans, and here's what I learned. Reading comprehension is apparently still hard for many humans, even in the age of AI. Lots of people replied that I was living under a rock and wouldn't ge X",
       "engagement": 0.0,
-      "score": 69.73,
+      "score": 57.32,
       "niche_hits": [],
       "meta": {
         "query": "site:x.com (agent OR agents OR agentic OR MCP) when:3d",
-        "taste": 0.9191
-      },
-      "title_ar": "إطلاق نموذج INTELLECT-4 مفتوح الأوزان مع دعم البرمجة طويلة المدى وتنسيق الوكلاء المتعددين",
-      "ar": "تم تقديم نموذج INTELLECT-4 الذي تم تدريبه أصلاً كنموذج لغة تكراري (RLM)، ويتميز بدعم البرمجة طويلة المدى وتنسيق الوكلاء المتعددين، مع أوزان مفتوحة تحت رخصة MIT ومتاح مجاناً في Prime Agent.",
-      "sources": [
-        "x"
-      ],
-      "taste": 0.919
-    },
-    {
-      "id": "b1fca5d629903102",
-      "title": "I totally agree with the \"coding agent brainrot\" problem. But this is also a broader problem with AI: - You're being bombarded with a lot of information generated by AI, more than you can read - In addition to the volume, the quality of the text is subpar and often h",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAxYWQxMG0zRDBpWnB2aWRlcmdCZjRVWkdweXdwYVdJMnQ5akVZejhOS1lZb1lzY0JmUkdsN3lYV0daZ1ByOGIzemg4ODBadFhRN1ZxbkZ6cFdGaVhCRWZR?oc=5",
-      "source": "x",
-      "topic": "harness",
-      "published": "2026-12-19T07:59:21+00:00",
-      "summary": "I totally agree with the \"coding agent brainrot\" problem. But this is also a broader problem with AI: - You're being bombarded with a lot of information generated by AI, more than you can read - In addition to the volume, the quality of the text is subpar and often h X",
-      "engagement": 0.0,
-      "score": 66.02,
-      "niche_hits": [],
-      "meta": {
-        "query": "site:x.com (harness OR \"coding agent\" OR skill OR \"agent skills\") when:3d",
-        "taste": 0.5905
-      },
-      "title_ar": "مشكلة \"تدهور أداء وكلاء البرمجة\" تعكس تحدياً أوسع في جودة ومحتوى الذكاء الاصطناعي",
-      "ar": "يرى كاتب المنشور أن مشكلة تدهور أداء وكلاء البرمجة هي جزء من تحدٍّ أوسع، حيث يواجه المستخدمون كميات هائلة من المحتوى المولّد بالذكاء الاصطناعي الذي غالباً ما يكون منخفض الجودة وغير كافٍ للقراءة.",
-      "sources": [
-        "x"
-      ],
-      "taste": 0.591
-    },
-    {
-      "id": "58fc15cf56478875",
-      "title": "An open-source, native Teams desktop app for Windows, Linux and macOS, written in Rust.",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9JSEpSbU9JTU1kZVhUS2NNbVpheGgyaFc3RmhscTZwSEUzT0xJakdqdVhmTGhib3RtNzlkeWQxeXA5Ul9DeVBQczZVRllfTVR2RWFRcjhCMDR5aXd4bzdKTk1TTlk2UQ?oc=5",
-      "source": "x",
-      "topic": "opensource",
-      "published": "2026-12-19T07:42:01+00:00",
-      "summary": "An open-source, native Teams desktop app for Windows, Linux and macOS, written in Rust. X",
-      "engagement": 0.0,
-      "score": 64.31,
-      "niche_hits": [],
-      "meta": {
-        "query": "site:x.com (\"open source\" OR \"open-source\" OR \"self-hosted\") when:3d",
-        "taste": 0.8078
-      },
-      "title_ar": "تطبيق سطح مكتب مفتوح المصدر لـ Microsoft Teams مكتوب بلغة Rust",
-      "ar": "تم الإعلان عن تطبيق سطح مكتب أصلي ومفتوح المصدر لخدمة Microsoft Teams، يعمل على أنظمة Windows وLinux وmacOS، وقد تم تطويره باستخدام لغة البرمجة Rust.",
-      "sources": [
-        "x"
-      ],
-      "taste": 0.808
-    },
-    {
-      "id": "050b8149c12282c1",
-      "title": "Releasing 16,380 new coding-agent trials across 4 harnesses. Scores are in the video. What stood out across 1.4M logged model calls on the @huggingface Harness Leaderboard (v0.1.19): • Bionic (@lmstudio, @yagilb): `run_python` runs in a Pyodide WebA",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBVNWxjRG94ZnVESHFENENwUERmcnRUN2R0YV9MVEktY0RQNmI5NFlYRnNMZzlDNkU4a0U1OEJKdFczRUtsOWp6V09FSG9pOC1ieWV6ZjdlREpWakRXUl9xbGtR?oc=5",
-      "source": "x",
-      "topic": "devtools",
-      "published": "2026-12-18T17:09:39+00:00",
-      "summary": "Releasing 16,380 new coding-agent trials across 4 harnesses. Scores are in the video. What stood out across 1.4M logged model calls on the @huggingface Harness Leaderboard (v0.1.19): • Bionic (@lmstudio, @yagilb): `run_python` runs in a Pyodide WebA X",
-      "engagement": 0.0,
-      "score": 62.5,
-      "niche_hits": [],
-      "meta": {
-        "query": "site:x.com (developer OR coding OR IDE OR compiler) when:3d",
-        "taste": 0.7917
+        "taste": 0.5796
       },
       "title_ar": "",
       "ar": "",
       "sources": [
         "x"
       ],
-      "taste": 0.792
+      "taste": 0.58
     },
     {
-      "id": "d15b3f00a791cbb9",
-      "title": "🧵Everything you need to get started ↓ Expo Simulators Expo skills for your coding agents The open source demo app from @rami__maalouf",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5pNmNmSEdoeTA4N2wxUEMzX2E1MzE0WjBwNWVVQjdJOXdSaTdKUEJDcmhhVXFOQnY1alRNOURzQXV0RDl4UHF1SnNZelhsMXFsdV9kTEU0TEk?oc=5",
+      "id": "8145983cc91abe88",
+      "title": "Last gift of 2026: Hy4.1 flash, now free on OpenCode and WorkBuddy. Open source carried us through 2026. In 2027 the pelican will get a better bike 😉",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5WX184Zk8yRlIzVHhlTUg2SENRLWNYSTdMWUFyVjBBTkdSLTJUeFdlVmdQbHJkbzdRNU10Z1JKRVMxYVViR1BvMUhQLVhSek9xTzlCSkRiZ3NsbEVEQ1VCS0FqU1pNdw?oc=5",
       "source": "x",
-      "topic": "mobile",
-      "published": "2026-12-18T21:08:40+00:00",
-      "summary": "🧵Everything you need to get started ↓ Expo Simulators https://t.co/vlussT3afS Expo skills for your coding agents https://t.co/6PoRfQxrUE The open source demo app from @rami__maalouf https://t.co/PHuxuV0hUJ X",
+      "topic": "ai",
+      "published": "2026-12-25T07:46:08+00:00",
+      "summary": "Last gift of 2026: Hy4.1 flash, now free on OpenCode and WorkBuddy. Open source carried us through 2026. In 2027 the pelican will get a better bike 😉 X",
       "engagement": 0.0,
-      "score": 62.44,
+      "score": 57.01,
       "niche_hits": [],
       "meta": {
-        "query": "site:x.com (Flutter OR \"React Native\" OR Expo OR Android) when:7d",
-        "taste": 0.8883
+        "query": "site:x.com (AI OR LLM OR \"language model\" OR OpenAI OR Anthropic) when:3d",
+        "taste": 0.5802
       },
       "title_ar": "",
       "ar": "",
       "sources": [
         "x"
       ],
-      "taste": 0.888
+      "taste": 0.58
     },
     {
-      "id": "550f5b152a1e19b5",
-      "title": "Ask HN: How can one help improve open models?",
-      "url": "https://news.ycombinator.com/item?id=50960937",
-      "source": "hackernews",
-      "topic": "dev",
-      "published": "2026-12-19T03:07:18+00:00",
-      "summary": "",
-      "engagement": 257.0,
-      "score": 61.91,
-      "niche_hits": [],
-      "meta": {
-        "points": 257,
-        "comments": 82,
-        "hn_url": "https://news.ycombinator.com/item?id=50960937",
-        "taste": 0.836
-      },
-      "title_ar": "",
-      "ar": "",
-      "sources": [
-        "hackernews"
-      ],
-      "taste": 0.836
-    },
-    {
-      "id": "2652efaa36cf024e",
-      "title": "We can debate about open weight, open source licenses at length @IsForAt @Scobleizer, but the demand is showing up for @MistralAI new open weight models.",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1tTzRYX3BnWjE0Sko4anRkR1pSTkMyZDhuSVdpaGNSZTVRcW1xTjQyM3BETU1pZUxLcDFhekY3OTN4Ykk1M294Z196NldydlhwX1VpUHdOYzdSYlBNS3c?oc=5",
-      "source": "x",
-      "topic": "opensource",
-      "published": "2026-12-19T10:24:30+00:00",
-      "summary": "We can debate about open weight, open source licenses at length @IsForAt @Scobleizer, but the demand is showing up for @MistralAI new open weight models. X",
-      "engagement": 0.0,
-      "score": 61.89,
-      "niche_hits": [],
-      "meta": {
-        "query": "site:x.com (\"open source\" OR \"open-source\" OR \"self-hosted\") when:3d",
-        "taste": 0.7022
-      },
-      "title_ar": "",
-      "ar": "",
-      "sources": [
-        "x"
-      ],
-      "taste": 0.702
-    },
-    {
-      "id": "6ea1d368eacc0968",
-      "title": "Running a 35B coding model locally on a 12 GB GPU, with up to 500K context and coding quality matching the FP8 server baseline on our internal benchmark. Nice work, @junie_ai 💚",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1NSnl1LXR1OTRGdXVKNlYtMjJPVllhNUI1WmhnQnVSc2ZaelVlallDX19tYUhqVU11d01KS1dDSExKRXRBYlNOTXNRS3E3S1pVUXVvWEZ6NFJpcEFvLUJj?oc=5",
-      "source": "x",
-      "topic": "devtools",
-      "published": "2026-12-19T08:35:50+00:00",
-      "summary": "Running a 35B coding model locally on a 12 GB GPU, with up to 500K context and coding quality matching the FP8 server baseline on our internal benchmark. Nice work, @junie_ai 💚 X",
-      "engagement": 0.0,
-      "score": 60.08,
-      "niche_hits": [],
-      "meta": {
-        "query": "site:x.com (developer OR coding OR IDE OR compiler) when:3d",
-        "taste": 0.6796
-      },
-      "title_ar": "",
-      "ar": "",
-      "sources": [
-        "x"
-      ],
-      "taste": 0.68
-    },
-    {
-      "id": "56edf4cc45daf373",
-      "title": "Your AI coding agent shouldn't have to search endlessly for one answer. 👀 Algolia DocSearch MCP gives AI agents fast, direct access to trusted documentation, with fewer tool calls, less token waste, and answers in milliseconds. ⚡ Take a closer look at the tec",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5KZ3oxbDZSUGZpdDJmd05KLVNCWmpCemllT2Jhc0k1S2JwaHVyVVBMeXlhamo2U25YdWVHdnVnZklZSEFucUlueWFNVUVNVmZxdmFQRExIR0xZVkR2?oc=5",
-      "source": "x",
-      "topic": "harness",
-      "published": "2026-12-18T09:22:00+00:00",
-      "summary": "Your AI coding agent shouldn't have to search endlessly for one answer. 👀 Algolia DocSearch MCP gives AI agents fast, direct access to trusted documentation, with fewer tool calls, less token waste, and answers in milliseconds. ⚡ Take a closer look at the tec X",
-      "engagement": 0.0,
-      "score": 59.37,
-      "niche_hits": [],
-      "meta": {
-        "query": "site:x.com (harness OR \"coding agent\" OR skill OR \"agent skills\") when:3d",
-        "taste": 0.9264
-      },
-      "title_ar": "",
-      "ar": "",
-      "sources": [
-        "x"
-      ],
-      "taste": 0.926
-    },
-    {
-      "id": "c5a2ec81575b9694",
-      "title": "🚀 New open-source tool added to WikiTD! Meet Wrappli, a tool for turning websites into independent Android applications",
-      "url": "https://mastodon.social/@wikitd/117812450153837083",
+      "id": "b4fe61b34414a444",
+      "title": "Blog post: \"Springer Nature as Single Point of Failure\" https:// doi.org/10.59350/b2swm-fqm74 # openscience # openaccess # springerNature…",
+      "url": "https://social.edu.nl/@egonw/117846358373014909",
       "source": "mastodon",
       "topic": "community",
-      "published": "2026-12-19T10:15:25.834000+00:00",
-      "summary": "🚀 New open-source tool added to WikiTD! Meet Wrappli, a tool for turning websites into independent Android applications. 📱 On-device app creation 🔒 Isolated user sessions 🎨 Customizable appearance 🛡️ Ad and tracker blocking 🌐 Per-app VPN compatibility 🔓 No Google Play Services required Discover more: 🔗 https:// wikitd.com/latest # Wrappli # Android # FOSS # OpenSource # Privacy # WebDevelopment # ",
-      "engagement": 0.0,
-      "score": 58.62,
+      "published": "2026-12-25T09:58:44+00:00",
+      "summary": "Blog post: \"Springer Nature as Single Point of Failure\" https:// doi.org/10.59350/b2swm-fqm74 # openscience # openaccess # springerNature \"But there is a big problem now. We cannot access Springer Nature literature now. Not even the Open Access articles. And where are the backups? Now, if you are “lucky”, we published closed access and you can download your free, rightfull version-of-record, Sprin",
+      "engagement": 17.0,
+      "score": 56.41,
       "niche_hits": [],
       "meta": {
-        "account": "wikitd",
-        "taste": 0.861
+        "account": "egonw@social.edu.nl",
+        "taste": 0.7649
       },
       "title_ar": "",
       "ar": "",
       "sources": [
         "mastodon"
       ],
-      "taste": 0.861
+      "taste": 0.765
     },
     {
-      "id": "1791608da9be9327",
-      "title": "Introducing Gemini Helium, built for coding, computer use, and parallel subagents. • 1M context window • 5 thinking levels in API with minimal mode • Automatic video processing by default • $1.50 input / $7.50 output per 1M tokens + free tier try it out in Antigra",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1sQ2VNTldkV1VIN2o3cFBzYXdZcFRNUHdjRmZoOU42MzFscFdBOHlKZV9felQwZEhYalNzay1nU2NLUnM3WlRBalg0ZmtNTHdnQTBTUkZOV21lQjdmcnAzZkhma0VsZw?oc=5",
-      "source": "x",
-      "topic": "free",
-      "published": "2026-12-18T16:34:55+00:00",
-      "summary": "Introducing Gemini Helium, built for coding, computer use, and parallel subagents. • 1M context window • 5 thinking levels in API with minimal mode • Automatic video processing by default • $1.50 input / $7.50 output per 1M tokens + free tier try it out in Antigra X",
-      "engagement": 0.0,
-      "score": 58.44,
-      "niche_hits": [],
-      "meta": {
-        "query": "site:x.com (\"free tier\" OR \"free credits\" OR \"free trial\" OR \"no API key\" OR \"free plan\") when:7d",
-        "taste": 0.8095
-      },
-      "title_ar": "",
-      "ar": "",
-      "sources": [
-        "x"
-      ],
-      "taste": 0.809
-    },
-    {
-      "id": "29f96fddb8a6757a",
-      "title": "Today we’re releasing Muse Glimmer 1.5, our 30B open-weights model that delivers best-in-class agentic and coding performance. You can run it locally on a supported Mac or PC with a single consumer GPU. Muse Glimmer 1.5 is built on the same efficient ar",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB6MFcwUTFxT1FteGptUlFuN3czbUhacGFORW1QYm9Da1hoaFJZTFlKN0hNSmJUYmdWaUFGQzVENUJjZ3JsZ0tPT25FelJHbk8xdEVKbkYwaTkwZ01jU3c?oc=5",
-      "source": "x",
-      "topic": "ai",
-      "published": "2026-12-18T21:16:08+00:00",
-      "summary": "Today we’re releasing Muse Glimmer 1.5, our 30B open-weights model that delivers best-in-class agentic and coding performance. You can run it locally on a supported Mac or PC with a single consumer GPU. Muse Glimmer 1.5 is built on the same efficient ar X",
-      "engagement": 0.0,
-      "score": 58.39,
-      "niche_hits": [],
-      "meta": {
-        "query": "site:x.com (AI OR LLM OR \"language model\" OR OpenAI OR Anthropic) when:3d",
-        "taste": 0.8582
-      },
-      "title_ar": "",
-      "ar": "",
-      "sources": [
-        "x"
-      ],
-      "taste": 0.858
-    },
-    {
-      "id": "6119162ad6e6bb6d",
-      "title": "Open source isn’t just a green graph; it’s a habit. 🚀",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBJbW1WcUkyYkJKZmZINUJuWlMyR1AtSkNEbmpYQlFaQzdTN240TzhndVJwTjNoa1ozNnlvVmJWTWNWdWQ4TmFmV0hoWnY3bEh2SDhYU05waTRvVlNDYlNqRFNB?oc=5",
+      "id": "0bfa88bd5e39fcbb",
+      "title": "We'll probably have to create an open source GitHub for agents to support our work.",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9vZUlwa05lc05nVXVMU29KR0dYTVEwMExqSVFfemdXN2JTSEN3UTBvcXVad2FheEs4QV9nUnZrYzA0WjA3eTdhUEFjeVhnZnY1ejVfOTNGc3QtemNp?oc=5",
       "source": "x",
       "topic": "opensource",
-      "published": "2026-12-18T20:34:54+00:00",
-      "summary": "Open source isn’t just a green graph; it’s a habit. 🚀 X",
+      "published": "2026-12-24T20:17:22+00:00",
+      "summary": "We'll probably have to create an open source GitHub for agents to support our work. X",
       "engagement": 0.0,
-      "score": 57.77,
+      "score": 55.44,
       "niche_hits": [],
       "meta": {
         "query": "site:x.com (\"open source\" OR \"open-source\" OR \"self-hosted\") when:3d",
-        "taste": 0.9005
+        "taste": 0.8353
       },
       "title_ar": "",
       "ar": "",
       "sources": [
         "x"
       ],
-      "taste": 0.9
+      "taste": 0.835
+    },
+    {
+      "id": "fbfc715a010ac080",
+      "title": "Windows 3.1 source code from OS/2 leaked",
+      "url": "https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code",
+      "source": "hackernews",
+      "topic": "dev",
+      "published": "2026-12-25T04:43:34+00:00",
+      "summary": "",
+      "engagement": 117.0,
+      "score": 55.43,
+      "niche_hits": [],
+      "meta": {
+        "points": 117,
+        "comments": 26,
+        "hn_url": "https://news.ycombinator.com/item?id=51046210",
+        "taste": 0.7228
+      },
+      "title_ar": "",
+      "ar": "",
+      "sources": [
+        "hackernews"
+      ],
+      "taste": 0.723
+    },
+    {
+      "id": "a9046df7922e377d",
+      "title": "2026 had a lot of Free Libre # OpenSource (#FLOSS) software close their issue trackers, contribs or their entire project down",
+      "url": "https://mastodon.nl/@berkes/117846979399467401",
+      "source": "mastodon",
+      "topic": "community",
+      "published": "2026-12-25T12:36:40+00:00",
+      "summary": "2026 had a lot of Free Libre # OpenSource (#FLOSS) software close their issue trackers, contribs or their entire project down. Attempting to deal with the influx of # AI generated contributions, and, most importantly, AI supported security issues. Volunteers simply burning out from the sheer volume of influx. Ironically, the solution is also AI. Whether an agent, or a human (+agent) finds a vulner",
+      "engagement": 2.0,
+      "score": 54.44,
+      "niche_hits": [],
+      "meta": {
+        "account": "berkes@mastodon.nl",
+        "taste": 0.6645
+      },
+      "title_ar": "",
+      "ar": "",
+      "sources": [
+        "mastodon"
+      ],
+      "taste": 0.664
+    },
+    {
+      "id": "1b6df206b53dad3a",
+      "title": "🚀 Dawarich 1.26.2 is out! This release: 4 new features, 6 fixes, 3 improvements 📦 docker pull freikin/dawarich:1.26.2 📋 Changelog: https://…",
+      "url": "https://mastodon.social/@dawarich/117846904664100440",
+      "source": "mastodon",
+      "topic": "community",
+      "published": "2026-12-25T12:17:39.944000+00:00",
+      "summary": "🚀 Dawarich 1.26.2 is out! This release: 4 new features, 6 fixes, 3 improvements 📦 docker pull freikin/dawarich:1.26.2 📋 Changelog: https:// github.com/Freika/dawarich/rel eases/tag/1.26.2 # Dawarich # SelfHosted # LocationTracking # Privacy # OpenSource",
+      "engagement": 1.0,
+      "score": 53.48,
+      "niche_hits": [],
+      "meta": {
+        "account": "dawarich",
+        "taste": 0.739
+      },
+      "title_ar": "",
+      "ar": "",
+      "sources": [
+        "mastodon"
+      ],
+      "taste": 0.739
+    },
+    {
+      "id": "ec848c543f60de82",
+      "title": "This model didn't impress me at all while benchmarking. Will any of you actually use it when it's open weight?",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5uaC1RQ3ZPTF9DU21XeWMySWJpUWE2dU52ZHh6d2Ria2NwbWdrd1c1QzFyU21taWZ3MkEtdEVjSE1YQjRNNHFXSzF1MF9TVmxXSFoxalB3enpvd0tleG5zVmZGbw?oc=5",
+      "source": "x",
+      "topic": "devtools",
+      "published": "2026-12-24T18:00:57+00:00",
+      "summary": "This model didn't impress me at all while benchmarking. Will any of you actually use it when it's open weight? X",
+      "engagement": 0.0,
+      "score": 52.89,
+      "niche_hits": [],
+      "meta": {
+        "query": "site:x.com (developer OR coding OR IDE OR compiler) when:3d",
+        "taste": 0.935
+      },
+      "title_ar": "",
+      "ar": "",
+      "sources": [
+        "x"
+      ],
+      "taste": 0.935
     }
   ]
 }
